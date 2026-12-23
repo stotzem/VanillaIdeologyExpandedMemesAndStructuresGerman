@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: shintao slab (medium) -->
+    <VME_TaoistSlab_Medium.label>shintaoistische Platte (mittel)</VME_TaoistSlab_Medium.label>
+    <!-- EN: A stone bas relief of shintao imagery for decorating a floor. -->
+    <VME_TaoistSlab_Medium.description>Ein steinernes Flachrelief mit shintaoistischen Motiven. Dient zur Dekoration eines Bodens.</VME_TaoistSlab_Medium.description>
+    <!-- EN: shintao slab (broad) -->
+    <VME_TaoistSlab_Broad.label>shintaoistische Platte (breit)</VME_TaoistSlab_Broad.label>
+    <!-- EN: A stone bas relief of shintao imagery for decorating a floor. -->
+    <VME_TaoistSlab_Broad.description>Ein steinernes Flachrelief mit shintaoistischen Motiven. Dient zur Dekoration eines Bodens.</VME_TaoistSlab_Broad.description>
+    <!-- EN: esotericism slab (medium) -->
+    <VME_EsotericismSlab_Medium.label>esoterische Platte (mittel)</VME_EsotericismSlab_Medium.label>
+    <!-- EN: A stone bas relief of esoteric imagery for decorating a floor. -->
+    <VME_EsotericismSlab_Medium.description>Ein steinernes Flachrelief mit esoterischen Motiven. Dient zur Dekoration eines Bodens.</VME_EsotericismSlab_Medium.description>
+    <!-- EN: esotericism slab (broad) -->
+    <VME_EsotericismSlab_Broad.label>esoterische Platte (breit)</VME_EsotericismSlab_Broad.label>
+    <!-- EN: A stone bas relief of esoteric imagery for decorating a floor. -->
+    <VME_EsotericismSlab_Broad.description>Ein steinernes Flachrelief mit esoterischen Motiven. Dient zur Dekoration eines Bodens.</VME_EsotericismSlab_Broad.description>
+    <!-- EN: eldritch slab (medium) -->
+    <VME_EldritchSlab_Medium.label>eldritche Platte (mittel)</VME_EldritchSlab_Medium.label>
+    <!-- EN: A stone bas relief of eldritch imagery for decorating a floor. -->
+    <VME_EldritchSlab_Medium.description>Ein steinernes Flachrelief mit eldritchen Motiven. Dient zur Dekoration eines Bodens.</VME_EldritchSlab_Medium.description>
+    <!-- EN: eldritch slab (broad) -->
+    <VME_EldritchSlab_Broad.label>eldritche Platte (breit)</VME_EldritchSlab_Broad.label>
+    <!-- EN: A stone bas relief of eldritch imagery for decorating a floor. -->
+    <VME_EldritchSlab_Broad.description>Ein steinernes Flachrelief mit eldritchen Motiven. Dient zur Dekoration eines Bodens.</VME_EldritchSlab_Broad.description>
+    <!-- EN: serketist slab (medium) -->
+    <VME_SerketistSlab_Medium.label>serketistische Platte (mittel)</VME_SerketistSlab_Medium.label>
+    <!-- EN: A stone bas relief of serketist imagery for decorating a floor. -->
+    <VME_SerketistSlab_Medium.description>Ein steinernes Flachrelief mit serketistischen Motiven. Dient zur Dekoration eines Bodens.</VME_SerketistSlab_Medium.description>
+    <!-- EN: serketist slab (broad) -->
+    <VME_SerketistSlab_Broad.label>serketistische Platte (breit)</VME_SerketistSlab_Broad.label>
+    <!-- EN: A stone bas relief of serketist imagery for decorating a floor. -->
+    <VME_SerketistSlab_Broad.description>Ein steinernes Flachrelief mit serketistischen Motiven. Dient zur Dekoration eines Bodens.</VME_SerketistSlab_Broad.description>
+</LanguageData>

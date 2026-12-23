@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: missing alcohol -->
+    <VME_Alcohol_Demanded.stages.0.label>Alkohol fehlt</VME_Alcohol_Demanded.stages.0.label>
+    <!-- EN: I could use a drink. -->
+    <VME_Alcohol_Demanded.stages.0.description>Ich könnte einen Drink vertragen.</VME_Alcohol_Demanded.stages.0.description>
+    <!-- EN: no alcohol -->
+    <VME_Alcohol_Demanded.stages.1.label>kein Alkohol</VME_Alcohol_Demanded.stages.1.label>
+    <!-- EN: I really want a drink right now. -->
+    <VME_Alcohol_Demanded.stages.1.description>Ich will jetzt wirklich einen Drink.</VME_Alcohol_Demanded.stages.1.description>
+    <!-- EN: needs alcohol -->
+    <VME_Alcohol_Demanded.stages.2.label>braucht Alkohol</VME_Alcohol_Demanded.stages.2.label>
+    <!-- EN: I need a drink, something strong. -->
+    <VME_Alcohol_Demanded.stages.2.description>Ich brauche einen Drink, etwas Starkes.</VME_Alcohol_Demanded.stages.2.description>
+    <!-- EN: craves alcohol -->
+    <VME_Alcohol_Demanded.stages.3.label>giert nach Alkohol</VME_Alcohol_Demanded.stages.3.label>
+    <!-- EN: I’d kill for a drop of alcohol. -->
+    <VME_Alcohol_Demanded.stages.3.description>Für einen Tropfen Alkohol würde ich töten.</VME_Alcohol_Demanded.stages.3.description>
+    <!-- EN: demands alcohol -->
+    <VME_Alcohol_Demanded.stages.4.label>fordert Alkohol</VME_Alcohol_Demanded.stages.4.label>
+    <!-- EN: I'm losing my mind without alcohol. -->
+    <VME_Alcohol_Demanded.stages.4.description>Ohne Alkohol verliere ich den Verstand.</VME_Alcohol_Demanded.stages.4.description>
+    <!-- EN: missing alcohol -->
+    <VME_Alcohol_Desired.stages.0.label>Alkohol fehlt</VME_Alcohol_Desired.stages.0.label>
+    <!-- EN: It's been a while since I've had a drink. -->
+    <VME_Alcohol_Desired.stages.0.description>Mein letzter Drink ist schon eine Weile her.</VME_Alcohol_Desired.stages.0.description>
+    <!-- EN: desiring a drink -->
+    <VME_Alcohol_Desired.stages.1.label>sehnt sich nach einem Drink</VME_Alcohol_Desired.stages.1.label>
+    <!-- EN: What this colony needs is a bar so we can take a few drinks with our friends after a day of hard work. -->
+    <VME_Alcohol_Desired.stages.1.description>Was diese Kolonie braucht, ist eine Bar, damit wir nach einem harten Arbeitstag mit Freunden ein paar Drinks nehmen können.</VME_Alcohol_Desired.stages.1.description>
+    <!-- EN: wanting a drink -->
+    <VME_Alcohol_Desired.stages.2.label>will einen Drink</VME_Alcohol_Desired.stages.2.label>
+    <!-- EN: Hard work is fine, but I'd really appreciate relaxing with some strong spirits or a beer. -->
+    <VME_Alcohol_Desired.stages.2.description>Harte Arbeit ist ja gut und schön, aber ich würde mich wirklich gern mit ein paar starken Schnäpsen oder einem Bier entspannen.</VME_Alcohol_Desired.stages.2.description>
+    <!-- EN: wanting a drink -->
+    <VME_Alcohol_Desired.stages.3.label>will einen Drink</VME_Alcohol_Desired.stages.3.label>
+    <!-- EN: Hard work is fine, but I'd really appreciate relaxing with some strong spirits or a beer. -->
+    <VME_Alcohol_Desired.stages.3.description>Harte Arbeit ist ja gut und schön, aber ich würde mich wirklich gern mit ein paar starken Schnäpsen oder einem Bier entspannen.</VME_Alcohol_Desired.stages.3.description>
+    <!-- EN: wanting a drink -->
+    <VME_Alcohol_Desired.stages.4.label>will einen Drink</VME_Alcohol_Desired.stages.4.label>
+    <!-- EN: Hard work is fine, but I'd really appreciate relaxing with some strong spirits or a beer. -->
+    <VME_Alcohol_Desired.stages.4.description>Harte Arbeit ist ja gut und schön, aber ich würde mich wirklich gern mit ein paar starken Schnäpsen oder einem Bier entspannen.</VME_Alcohol_Desired.stages.4.description>
+    <!-- EN: consumed alcohol -->
+    <VME_Alcohol_MildAbstinence.stages.0.label>Alkohol getrunken</VME_Alcohol_MildAbstinence.stages.0.label>
+    <!-- EN: I drank a bit of alcohol. Not a big deal, but I feel a bit woozy. -->
+    <VME_Alcohol_MildAbstinence.stages.0.description>Ich habe ein bisschen Alkohol getrunken. Keine große Sache, aber mir ist etwas schummrig.</VME_Alcohol_MildAbstinence.stages.0.description>
+    <!-- EN: abstained from alcohol -->
+    <VME_Alcohol_MildAbstinence.stages.1.label>auf Alkohol verzichtet</VME_Alcohol_MildAbstinence.stages.1.label>
+    <!-- EN: I haven't consumed alcohol lately. -->
+    <VME_Alcohol_MildAbstinence.stages.1.description>Ich habe in letzter Zeit keinen Alkohol getrunken.</VME_Alcohol_MildAbstinence.stages.1.description>
+</LanguageData>

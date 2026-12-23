@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: chanter -->
+    <VME_InsectoidHymnRitualBehaviour.roles.0.label>Vorsänger</VME_InsectoidHymnRitualBehaviour.roles.0.label>
+    <!-- EN: Participants -->
+    <VME_InsectoidHymnRitualBehaviour.spectatorsLabel>Teilnehmer</VME_InsectoidHymnRitualBehaviour.spectatorsLabel>
+    <!-- EN: participate -->
+    <VME_InsectoidHymnRitualBehaviour.spectatorGerund>teilnehmen</VME_InsectoidHymnRitualBehaviour.spectatorGerund>
+</LanguageData>

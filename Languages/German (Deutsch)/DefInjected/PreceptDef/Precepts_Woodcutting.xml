@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: high -->
+    <VME_WoodcuttingYield_High.label>hoch</VME_WoodcuttingYield_High.label>
+    <!-- EN: Woodcutting is so important that we do it with great focus and respect, and we get more resources because of that..\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Woodcutting yield: +10%. -->
+    <VME_WoodcuttingYield_High.description>Das Holzfällen ist so wichtig, dass wir es mit großer Hingabe und Achtung betreiben und dadurch mehr Holz gewinnen.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Holzertrag: +10%.</VME_WoodcuttingYield_High.description>
+</LanguageData>

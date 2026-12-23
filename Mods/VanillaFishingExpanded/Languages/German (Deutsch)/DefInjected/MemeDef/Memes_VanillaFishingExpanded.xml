@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: fishing culture -->
+    <VME_Angler.label>Fischereikultur</VME_Angler.label>
+    <!-- EN: Serene and therapeutic, placid lakes and lapping shores are criminally underappreciated. With a little time or simple engineering rivers and oceans alike can leave our bellies full of tasty fish. -->
+    <VME_Angler.description>Ruhig und heilsam: Stille Seen und plätschernde Ufer werden sträflich unterschätzt. Mit etwas Zeit oder einfacher Technik können Flüsse und Ozeane gleichermaßen unsere Bäuche mit leckerem Fisch füllen.</VME_Angler.description>
+    <!-- EN:
+        <li>memeAdjective-&gt;piscatorial</li>
+        <li>memeAdjective-&gt;coastal</li>
+        <li>memeAdjective-&gt;seafaring</li>
+        <li>memeAdjective-&gt;angling</li>
+        <li>memeHyphenPrefix-&gt;fish</li>
+        <li>memeHyphenPrefix-&gt;river</li>
+        <li>memeHyphenPrefix-&gt;sea</li>
+        <li>memeConcept-&gt;fishing</li>
+    -->
+    <VME_Angler.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;fischend</li>
+        <li>memeAdjective-&gt;küstennah</li>
+        <li>memeAdjective-&gt;seefahrend</li>
+        <li>memeAdjective-&gt;anglerisch</li>
+        <li>memeComPrefix-&gt;Fisch</li>
+        <li>memeComPrefix-&gt;Fluss</li>
+        <li>memeComPrefix-&gt;See</li>
+        <li>memeHyphenPrefix-&gt;ichthy</li>
+        <li>memeHyphenPrefix-&gt;aqua</li>
+        <li>memeConcept-&gt;Fischerei</li>
+        <li>memeConceptGender-&gt;|F|Fischerei</li>
+        <li>memeConceptGenGender-&gt;|F|Fischerei</li>
+    </VME_Angler.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_Anglers)        -&gt;[deity0_name] spoke to all [deity0_possessive] followers and told them: "Again, the kingdom of heaven is like a dragnet cast into the sea, and gathering fish of every kind."</li>
+        <li>episode(uses=1,tag=meme_Anglers)  -&gt;[deity0_name] said to all the [memberNamePlural], "Follow Me, and I will make you fishers of men."</li>
+        <li>intro(tag=meme_Anglers)           -&gt;[memberNamePlural] built a great [altarName] on the [place_summary] [place_name], and great angling competitions took place there every year.</li>
+        <li>conflict(tag=meme_Anglers)        -&gt;An envious [foeLeader], seeking to deny the will of [deity0_name], told [foeLeader_possessive] [foeSoldiers] to poison the lakes and seas surrounding the [altarName].</li>
+        <li>founderJoin(tag=meme_Anglers)     -&gt;[deity0_name] blessed a [place_job] named [founderName] with [deity0_possessive] divine intelligence and [founder_pronoun] built a great water purifier, and the waters once again teamed with thousands of fish.</li>
+        <li>victory(tag=meme_Anglers)         -&gt;The [foeSoldiers] and the [foeLeader] were humiliated and thwarted, and they had to leave the [memberNamePlural] alone.</li>
+        <li>setup(tag=meme_Anglers)           -&gt;Our founder [founderName] was the greatest angler to have lived. No fish was big enough for [founderName_objective].</li>
+        <li>story(uses=1,tag=meme_Anglers)    -&gt;[founderName] taught us that fishing is a state of mind. [founderName_pronoun] always said that the charm of fishing is that it is the pursuit of what is elusive but attainable, a perpetual series of occasions for hope.</li>
+        <li>lessonIntro(tag=meme_Anglers)         -&gt;I've spent as much of my life fishing as decency allowed, and sometimes I don't let even that get in my way. I have learned that</li>
+        <li>lesson(tag=meme_Anglers)              -&gt;fishing is a hard job. Fishing at night. Rain. Day, night. You have to be wise and smart. And quick.</li>
+        <li>lessonReinforcement(tag=meme_Anglers) -&gt;After a day's fishing, I'll know the solution to something or have good ideas that were not accessible before.</li>
+        <li>archistBasis(tag=meme_Anglers)    -&gt;The archotechs filled the oceans and the rivers with wondrous plenty, accessible to anyone with the knowledge to take advantage of it.</li>
+        <li>archistFact(tag=meme_Anglers)     -&gt;Archotechs value resourcefulness above other things, and we must accept the bounty of the waters as their gift.</li>
+        <li>archistProphecy(tag=meme_Anglers) -&gt;[inTheEnd], the archotechs will be the greatest anglers, and their catch will be the ones worthy of transcendence.</li>
+        <li>animistFact(tag=meme_Anglers)     -&gt;The spirits of fish provide us with the greatest bounty: the teeming life present in rivers and oceans.</li>
+        <li>serketistProphecy(tag=meme_Anglers)-&gt;[itIsSaid] we will learn the ways of insects to find food whenever it's needed, by exploiting the greatest bounty: the teeming life present in rivers and oceans.</li>
+        <li>chthonianProphecy(tag=meme_Anglers)-&gt;Ph'nglui mglw'nafh [deity0_name] [place_name] wgah'nagl fhtagn.</li>
+        <li>esotericismProphecy(tag=meme_Anglers)-&gt;We will discern what is hidden behind these secrets, perhaps by divining the entrails of dead fish.</li>
+        <li>eschatologismFact(tag=meme_Anglers)-&gt;Like the slippery fish that hide beyond the abyssal depths, we will strike from the darkness and we will be unstoppable.</li>
+        <li>introMemo(tag=meme_Anglers)-&gt;Good news! In this year's company-wide raffle we are again including as a prize a two weeks, all expenses paid fishing trip! I know you are as excited as I am, so get those tickets as soon as possible!</li>
+    -->
+    <VME_Angler.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_Anglers)-&gt;[deity0_name] sprach zu allen Anhängern: "Wiederum gleicht das Himmelreich einem Netz, das ins Meer geworfen wurde und Fische aller Art fing."</li>
+        <li>episode(uses=1,tag=meme_Anglers)-&gt;[deity0_name] sprach zu allen [members_dat]: "Folgt mir nach, und ich werde euch zu Menschenfischern machen."</li>
+        <li>intro(tag=meme_Anglers)-&gt;Die [members_nom] errichteten auf [place_summary_dat_def] [place_name] ein großes Heiligtum namens [altarName], und jedes Jahr fanden dort große Angelwettbewerbe statt.</li>
+        <li>conflict(tag=meme_Anglers)-&gt;[ein_Anfuehrer] voller Neid, der den Willen von [deity0_name] leugnen wollte, befahl den eigenen Soldaten, die Seen und Meere rund um [altarName] zu vergiften.</li>
+        <li>founderJoin(tag=meme_Anglers)-&gt;[deity0_name] segnete [einen_Arbeiter] namens [founderName] mit göttlicher Klugheit. [founderName] baute einen großen Wasserreiniger, und die Gewässer wimmelten wieder von Tausenden Fischen.</li>
+        <li>victory(tag=meme_Anglers)-&gt;Die feindlichen Soldaten und [der_Anfuehrer] wurden gedemütigt und vereitelt und mussten die [members_acc] in Ruhe lassen.</li>
+        <li>setup(tag=meme_Anglers)-&gt;[founderName], [unser_Gruender], war der größte Angler, der je gelebt hat. Kein Fisch war groß genug für [founderName].</li>
+        <li>story(uses=1,tag=meme_Anglers)-&gt;[founderName] lehrte uns, dass Angeln eine Geisteshaltung ist, und sagte stets, der Reiz des Angelns liege darin, dass es die Jagd nach etwas Flüchtigem, aber Erreichbarem ist, eine endlose Reihe von Anlässen zur Hoffnung.</li>
+        <li>lessonIntro(tag=meme_Anglers)-&gt;Ich habe so viel meines Lebens mit Angeln verbracht, wie der Anstand erlaubte, und manchmal lasse ich mich nicht einmal davon aufhalten. Ich habe gelernt, dass</li>
+        <li>lesson(tag=meme_Anglers)-&gt;Fischen eine harte Arbeit ist. Fischen bei Nacht. Regen. Tag und Nacht. Man muss weise und klug sein. Und schnell</li>
+        <li>lessonReinforcement(tag=meme_Anglers)-&gt;Nach einem Tag beim Angeln kenne ich die Lösung für etwas oder habe gute Ideen, die mir vorher nicht zugänglich waren.</li>
+        <li>archistBasis(tag=meme_Anglers)-&gt;Die Archotechs füllten Ozeane und Flüsse mit wundersamer Fülle, zugänglich für alle, die wissen, wie man sie nutzt.</li>
+        <li>archistFact(tag=meme_Anglers)-&gt;Die Archotechs schätzen Findigkeit über alles, und wir müssen den Reichtum der Gewässer als ihr Geschenk annehmen.</li>
+        <li>archistProphecy(tag=meme_Anglers)-&gt;[inTheEnd] werden die Archotechs die größten Angler sein, und ihr Fang wird der Transzendenz würdig sein.</li>
+        <li>animistFact(tag=meme_Anglers)-&gt;Die Geister der Fische schenken uns den größten Reichtum: das wimmelnde Leben in Flüssen und Ozeanen.</li>
+        <li>serketistProphecy(tag=meme_Anglers)-&gt;[itIsSaid], dass wir von den Insekten lernen werden, stets Nahrung zu finden, wenn sie gebraucht wird, indem wir den größten Reichtum nutzen: das wimmelnde Leben in Flüssen und Ozeanen.</li>
+        <li>chthonianProphecy(tag=meme_Anglers)-&gt;Ph'nglui mglw'nafh [deity0_name] [place_name] wgah'nagl fhtagn.</li>
+        <li>esotericismProphecy(tag=meme_Anglers)-&gt;Wir werden ergründen, was sich hinter diesen Geheimnissen verbirgt, vielleicht durch Weissagung aus den Eingeweiden toter Fische.</li>
+        <li>eschatologismFact(tag=meme_Anglers)-&gt;Wie die glitschigen Fische, die sich jenseits der abgründigen Tiefen verbergen, werden wir aus der Dunkelheit zuschlagen und unaufhaltsam sein.</li>
+        <li>introMemo(tag=meme_Anglers)-&gt;Gute Nachrichten! Bei der diesjährigen firmenweiten Tombola gibt es wieder als Preis einen zweiwöchigen Angelurlaub, alle Kosten inklusive! Ich weiß, ihr seid genauso aufgeregt wie ich, also besorgt euch so schnell wie möglich eure Lose!</li>
+        <li>unser_Gruender(founder_gender!=Female)-&gt;unser Gründer</li>
+        <li>unser_Gruender(founder_gender==Female)-&gt;unsere Gründerin</li>
+    </VME_Angler.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Angler -->
+    <VME_Angler.symbolPacks.0.ideoName>|N|Anglertum</VME_Angler.symbolPacks.0.ideoName>
+    <!-- EN: fishing -->
+    <VME_Angler.symbolPacks.0.theme>des Angelns</VME_Angler.symbolPacks.0.theme>
+    <!-- EN: angling -->
+    <VME_Angler.symbolPacks.0.adjective>anglerisch</VME_Angler.symbolPacks.0.adjective>
+    <!-- EN: angler -->
+    <VME_Angler.symbolPacks.0.member>Angler</VME_Angler.symbolPacks.0.member>
+</LanguageData>

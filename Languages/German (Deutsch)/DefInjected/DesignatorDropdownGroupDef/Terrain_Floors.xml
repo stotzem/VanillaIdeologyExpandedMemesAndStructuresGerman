@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: corporate fine stone tiles -->
+    <VME_Floor_CorporateFineStoneTiles.label>korporative feine Steinfliesen</VME_Floor_CorporateFineStoneTiles.label>
+    <!-- EN: shintao fine stone tiles -->
+    <VME_Floor_ShintaoFineStoneTiles.label>shintaoistische feine Steinfliesen</VME_Floor_ShintaoFineStoneTiles.label>
+    <!-- EN: shintao carpets -->
+    <VME_Floor_ShintaoCarpet.label>shintaoistische Teppiche</VME_Floor_ShintaoCarpet.label>
+    <!-- EN: shintao fine carpets -->
+    <VME_Floor_ShintaoCarpetFine.label>feine shintaoistische Teppiche</VME_Floor_ShintaoCarpetFine.label>
+</LanguageData>

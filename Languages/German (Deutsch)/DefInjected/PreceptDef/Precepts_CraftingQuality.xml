@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: increased -->
+    <VME_CraftingQuality_Increased.label>erhöht</VME_CraftingQuality_Increased.label>
+    <!-- EN: We pride ourselves in our work, and take no shortcuts in achieving perfection.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Increases quality of items created on a worktable by 1, up to Legendary. -->
+    <VME_CraftingQuality_Increased.description>Wir sind stolz auf unsere Arbeit und nehmen auf dem Weg zur Perfektion keine Abkürzungen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Erhöht die Qualität von Gegenständen, die an einer Werkbank hergestellt werden, um 1, bis maximal legendär.</VME_CraftingQuality_Increased.description>
+    <!-- EN: decreased -->
+    <VME_CraftingQuality_Decreased.label>verringert</VME_CraftingQuality_Decreased.label>
+    <!-- EN: We don't care about artisanal work. Why create something when you can buy it or steal it from others?\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Decreases quality of items created on a worktable by 1, down to Awful. -->
+    <VME_CraftingQuality_Decreased.description>Handwerkskunst ist uns egal. Warum etwas herstellen, wenn man es kaufen oder anderen stehlen kann?\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Verringert die Qualität von Gegenständen, die an einer Werkbank hergestellt werden, um 1, bis minimal übel.</VME_CraftingQuality_Decreased.description>
+</LanguageData>

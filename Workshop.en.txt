@@ -1,0 +1,5 @@
+German translation of Vanilla Ideology Expanded - Memes and Structures by Oskar Potocki.
+
+[h2]Contributing[/h2]
+Found a wrong, missing or awkward translation? Open an issue or a pull request on [url=https://github.com/stotzem/VanillaIdeologyExpandedMemesAndStructuresGerman]GitHub[/url], or leave a comment below.
+Please use the terms of the official German RimWorld translation.

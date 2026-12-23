@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: A prisoner of the colony will be locked in a cage, and set fire, killing the prisoner in the process. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <VME_WickerManBurningOutcome.description>Ein Gefangener der Kolonie wird in einen Käfig gesperrt und angezündet, wobei er stirbt. Je nach Qualität des Rituals erhalten die Teilnehmer für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.</VME_WickerManBurningOutcome.description>
+    <!-- EN: participant count -->
+    <VME_WickerManBurningOutcome.comps.0.label>Teilnehmerzahl</VME_WickerManBurningOutcome.comps.0.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <VME_WickerManBurningOutcome.comps.1.label>Sozialer Eindruck von {PAWN_labelShort}</VME_WickerManBurningOutcome.comps.1.label>
+    <!-- EN: speaker's social impact -->
+    <VME_WickerManBurningOutcome.comps.1.labelAbstract>Sozialer Eindruck des Redners</VME_WickerManBurningOutcome.comps.1.labelAbstract>
+    <!-- EN: Terrible -->
+    <VME_WickerManBurningOutcome.outcomeChances.0.label>Schrecklich</VME_WickerManBurningOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! The prisoner rattled the cage all the time and it smelled like rotten bacon. -->
+    <VME_WickerManBurningOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Der Gefangene rüttelte die ganze Zeit am Käfig, und es roch nach verdorbenem Speck.</VME_WickerManBurningOutcome.outcomeChances.0.description>
+    <!-- EN: Lackluster -->
+    <VME_WickerManBurningOutcome.outcomeChances.1.label>Glanzlos</VME_WickerManBurningOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was lackluster. The prisoner just burned to death too fast, and the fire didn't even lift our spirits much. -->
+    <VME_WickerManBurningOutcome.outcomeChances.1.description>Das Ritual '{0}' war glanzlos. Der Gefangene verbrannte einfach zu schnell, und das Feuer hob unsere Stimmung kaum.</VME_WickerManBurningOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <VME_WickerManBurningOutcome.outcomeChances.2.label>Gut</VME_WickerManBurningOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. The anguished cries of the prisoner will resonate with us for a long time, another soul consumed by the flames. -->
+    <VME_WickerManBurningOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Die gequälten Schreie des Gefangenen werden noch lange in uns nachhallen, eine weitere Seele, von den Flammen verzehrt.</VME_WickerManBurningOutcome.outcomeChances.2.description>
+    <!-- EN: Glorious -->
+    <VME_WickerManBurningOutcome.outcomeChances.3.label>Glorreich</VME_WickerManBurningOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was glorious! We will forever remember the thrashing of the prisoner, the frightened crescendo of screams as another soul was consumed by the holy flames. -->
+    <VME_WickerManBurningOutcome.outcomeChances.3.description>Das Ritual '{0}' war glorreich! Wir werden uns für immer an das Zappeln des Gefangenen erinnern, an das verängstigte Crescendo der Schreie, als eine weitere Seele von den heiligen Flammen verzehrt wurde.</VME_WickerManBurningOutcome.outcomeChances.3.description>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Violent conversion has a 50% chance of either completely converting the participant to your ideoligion or just being executed. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <VME_ViolentConversionRitualOutcome.description>Die gewaltsame Bekehrung hat eine Chance von 50 %, den Gefangenen vollständig zu deiner Ideologie zu bekehren, andernfalls wird er hingerichtet. Je nach Qualität des Rituals erhalten die Teilnehmer für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.</VME_ViolentConversionRitualOutcome.description>
+    <!-- EN: participant count -->
+    <VME_ViolentConversionRitualOutcome.comps.0.label>Teilnehmerzahl</VME_ViolentConversionRitualOutcome.comps.0.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <VME_ViolentConversionRitualOutcome.comps.1.label>Sozialer Eindruck von {PAWN_labelShort}</VME_ViolentConversionRitualOutcome.comps.1.label>
+    <!-- EN: speaker's social impact -->
+    <VME_ViolentConversionRitualOutcome.comps.1.labelAbstract>Sozialer Eindruck des Redners</VME_ViolentConversionRitualOutcome.comps.1.labelAbstract>
+    <!-- EN: started at altar or ideogram -->
+    <VME_ViolentConversionRitualOutcome.comps.2.label>an Altar/Ideogramm gestartet</VME_ViolentConversionRitualOutcome.comps.2.label>
+    <!-- EN: an altar or an ideogram -->
+    <VME_ViolentConversionRitualOutcome.comps.2.expectedThingLabelTip>einem Altar oder Ideogramm</VME_ViolentConversionRitualOutcome.comps.2.expectedThingLabelTip>
+    <!-- EN: Awkward -->
+    <VME_ViolentConversionRitualOutcome.outcomeChances.0.label>Peinlich</VME_ViolentConversionRitualOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was awkward. The speech dragged on and it was a fruitless back-and-forth argument. The words were vague and unconvincing. -->
+    <VME_ViolentConversionRitualOutcome.outcomeChances.0.description>Das Ritual '{0}' war peinlich. Die Rede zog sich hin und war ein fruchtloses Hin und Her. Die Worte waren vage und wenig überzeugend.</VME_ViolentConversionRitualOutcome.outcomeChances.0.description>
+    <!-- EN: Satisfying -->
+    <VME_ViolentConversionRitualOutcome.outcomeChances.1.label>Befriedigend</VME_ViolentConversionRitualOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was satisfying. The speech was stirring and enjoyable to listen to. -->
+    <VME_ViolentConversionRitualOutcome.outcomeChances.1.description>Das Ritual '{0}' war befriedigend. Die Rede war aufrüttelnd und angenehm anzuhören.</VME_ViolentConversionRitualOutcome.outcomeChances.1.description>
+    <!-- EN: Spectacular -->
+    <VME_ViolentConversionRitualOutcome.outcomeChances.2.label>Spektakulär</VME_ViolentConversionRitualOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was spectacular! Surely our beliefs will prevail over any others! -->
+    <VME_ViolentConversionRitualOutcome.outcomeChances.2.description>Das Ritual '{0}' war spektakulär! Unser Glaube wird sich gewiss gegen alle anderen durchsetzen!</VME_ViolentConversionRitualOutcome.outcomeChances.2.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: craved -->
+    <VME_Sweets_Craved.label>ersehnt</VME_Sweets_Craved.label>
+    <!-- EN: Desserts and treats shouldn’t be withheld, sugary confections should be eaten at least every couple days.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Bear in mind this precept has a minimum expectation required. Moderate expectations or higher are needed for the "Desserts" need to show up.\n\n - Desserts that increase the need: Chocolate (15%), Simple dessert (30%), Fine dessert (40%), Lavish dessert (50%), Gourmet dessert (75%) -->
+    <VME_Sweets_Craved.description>Desserts und Leckereien sollte man niemandem vorenthalten. Zuckrige Süßspeisen sollten mindestens alle paar Tage gegessen werden.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Dieses Gebot setzt Mindesterwartungen voraus. Das Bedürfnis "Desserts" erscheint erst ab mäßigen Erwartungen.\n\n - Desserts, die das Bedürfnis erfüllen: Schokolade (15 %), einfaches Dessert (30 %), leckeres Dessert (40 %), üppiges Dessert (50 %), Gourmet-Dessert (75 %)</VME_Sweets_Craved.description>
+    <!-- EN: impartial -->
+    <VME_Sweets_Impartial.label>gleichgültig</VME_Sweets_Impartial.label>
+    <!-- EN: Sweets aren’t that great, they can easily be left behind. -->
+    <VME_Sweets_Impartial.description>Süßigkeiten sind gar nicht so toll, auf die kann man leicht verzichten.</VME_Sweets_Impartial.description>
+</LanguageData>

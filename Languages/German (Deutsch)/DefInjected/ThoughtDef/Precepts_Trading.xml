@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: recently traded -->
+    <VME_Trading_Required.stages.0.label>kürzlich gehandelt</VME_Trading_Required.stages.0.label>
+    <!-- EN: We traded recently, that's good. -->
+    <VME_Trading_Required.stages.0.description>Wir haben kürzlich gehandelt. Das ist gut.</VME_Trading_Required.stages.0.description>
+    <!-- EN: no recent trades -->
+    <VME_Trading_Required.stages.1.label>lange nicht gehandelt</VME_Trading_Required.stages.1.label>
+    <!-- EN: We haven't traded in a while. -->
+    <VME_Trading_Required.stages.1.description>Wir haben schon eine Weile nicht mehr gehandelt.</VME_Trading_Required.stages.1.description>
+</LanguageData>

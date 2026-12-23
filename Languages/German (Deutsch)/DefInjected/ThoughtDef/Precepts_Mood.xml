@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: stars are aligned -->
+    <VME_Mood_DictatedByStars.stages.0.label>die Sterne stehen günstig</VME_Mood_DictatedByStars.stages.0.label>
+    <!-- EN: The stars smile upon me. -->
+    <VME_Mood_DictatedByStars.stages.0.description>Die Sterne lächeln mir zu.</VME_Mood_DictatedByStars.stages.0.description>
+    <!-- EN: stars are perfect -->
+    <VME_Mood_DictatedByStars.stages.1.label>die Sterne stehen perfekt</VME_Mood_DictatedByStars.stages.1.label>
+    <!-- EN: The stars tell a story of success. -->
+    <VME_Mood_DictatedByStars.stages.1.description>Die Sterne erzählen eine Geschichte des Erfolgs.</VME_Mood_DictatedByStars.stages.1.description>
+    <!-- EN: stars are excellent -->
+    <VME_Mood_DictatedByStars.stages.2.label>die Sterne stehen hervorragend</VME_Mood_DictatedByStars.stages.2.label>
+    <!-- EN: The stars tell me that my fate is comfortably in their hands. -->
+    <VME_Mood_DictatedByStars.stages.2.description>Die Sterne sagen mir, dass mein Schicksal in ihren Händen gut aufgehoben ist.</VME_Mood_DictatedByStars.stages.2.description>
+    <!-- EN: stars are good -->
+    <VME_Mood_DictatedByStars.stages.3.label>die Sterne stehen gut</VME_Mood_DictatedByStars.stages.3.label>
+    <!-- EN: The stars tell me all is fine. -->
+    <VME_Mood_DictatedByStars.stages.3.description>Die Sterne sagen mir, dass alles in Ordnung ist.</VME_Mood_DictatedByStars.stages.3.description>
+    <!-- EN: stars are indifferent -->
+    <VME_Mood_DictatedByStars.stages.4.label>die Sterne sind gleichgültig</VME_Mood_DictatedByStars.stages.4.label>
+    <!-- EN: The stars have told me nothing. -->
+    <VME_Mood_DictatedByStars.stages.4.description>Die Sterne haben mir nichts gesagt.</VME_Mood_DictatedByStars.stages.4.description>
+    <!-- EN: stars are bad -->
+    <VME_Mood_DictatedByStars.stages.5.label>die Sterne stehen schlecht</VME_Mood_DictatedByStars.stages.5.label>
+    <!-- EN: The stars tell me to be worried. -->
+    <VME_Mood_DictatedByStars.stages.5.description>Die Sterne sagen mir, dass ich mir Sorgen machen sollte.</VME_Mood_DictatedByStars.stages.5.description>
+    <!-- EN: stars are not on my side -->
+    <VME_Mood_DictatedByStars.stages.6.label>die Sterne sind nicht auf meiner Seite</VME_Mood_DictatedByStars.stages.6.label>
+    <!-- EN: The stars are cold and distant. -->
+    <VME_Mood_DictatedByStars.stages.6.description>Die Sterne sind kalt und fern.</VME_Mood_DictatedByStars.stages.6.description>
+    <!-- EN: stars are a bad omen -->
+    <VME_Mood_DictatedByStars.stages.7.label>die Sterne sind ein böses Omen</VME_Mood_DictatedByStars.stages.7.label>
+    <!-- EN: The stars tell me to be afraid. -->
+    <VME_Mood_DictatedByStars.stages.7.description>Die Sterne sagen mir, dass ich mich fürchten sollte.</VME_Mood_DictatedByStars.stages.7.description>
+    <!-- EN: stars are aligned… against me -->
+    <VME_Mood_DictatedByStars.stages.8.label>die Sterne stehen günstig … gegen mich</VME_Mood_DictatedByStars.stages.8.label>
+    <!-- EN: The stars have aligned against me, they threaten my very life. -->
+    <VME_Mood_DictatedByStars.stages.8.description>Die Sterne haben sich gegen mich verschworen. Sie bedrohen mein Leben.</VME_Mood_DictatedByStars.stages.8.description>
+    <!-- EN: rejoice -->
+    <VME_Mood_Shared.stages.0.label>Freude</VME_Mood_Shared.stages.0.label>
+    <!-- EN: Everyone is in good mood, as am I. -->
+    <VME_Mood_Shared.stages.0.description>Alle sind guter Stimmung, und ich auch.</VME_Mood_Shared.stages.0.description>
+    <!-- EN: grieve -->
+    <VME_Mood_Shared.stages.1.label>Trauer</VME_Mood_Shared.stages.1.label>
+    <!-- EN: Everyone is in bad mood, as am I. -->
+    <VME_Mood_Shared.stages.1.description>Alle sind schlechter Stimmung, und ich auch.</VME_Mood_Shared.stages.1.description>
+    <!-- EN: bad mood -->
+    <VME_Mood_LowExpectations.stages.0.label>schlechte Stimmung</VME_Mood_LowExpectations.stages.0.label>
+    <!-- EN: I'm just generally having a bad mood. The Rim is a hostile place. -->
+    <VME_Mood_LowExpectations.stages.0.description>Ich bin einfach grundsätzlich schlecht gelaunt. Der Rand ist ein feindseliger Ort.</VME_Mood_LowExpectations.stages.0.description>
+    <!-- EN: good mood -->
+    <VME_Mood_HighExpectations.stages.0.label>gute Stimmung</VME_Mood_HighExpectations.stages.0.label>
+    <!-- EN: I'm just generally having a good mood. The Rim is an amazing place. -->
+    <VME_Mood_HighExpectations.stages.0.description>Ich bin einfach grundsätzlich gut gelaunt. Der Rand ist ein großartiger Ort.</VME_Mood_HighExpectations.stages.0.description>
+</LanguageData>

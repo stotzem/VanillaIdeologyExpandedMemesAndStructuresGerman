@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: ancient system rack -->
+    <VME_AncientSystemRack.label>antikes Regalsystem</VME_AncientSystemRack.label>
+    <!-- EN: An ancient rack unit packed with unidentifiable devices. Valuable parts are missing, and everything else is degraded to uselessness. -->
+    <VME_AncientSystemRack.description>Eine antike Regaleinheit, vollgepackt mit unbekannten Geräten. Wertvolle Teile fehlen. Der Rest ist verrottet und nicht mehr zu gebrauchen.</VME_AncientSystemRack.description>
+    <!-- EN: ancient equipment blocks -->
+    <VME_AncientEquipmentBlocks.label>antike Ausrüstungsblöcke</VME_AncientEquipmentBlocks.label>
+    <!-- EN: A collection of ancient equipment blocks of unknown function. Valuable parts are missing, and everything else is degraded to uselessness. -->
+    <VME_AncientEquipmentBlocks.description>Eine Sammlung antiker Ausrüstungsblöcke mit unbekannter Funktion. Wertvolle Teile fehlen. Der Rest ist verrottet und nicht mehr zu gebrauchen.</VME_AncientEquipmentBlocks.description>
+    <!-- EN: ancient machine -->
+    <VME_AncientMachine.label>antike Maschine</VME_AncientMachine.label>
+    <!-- EN: A large ancient machine case filled with unknown machinery. Valuable parts are missing, and everything else is degraded to uselessness. -->
+    <VME_AncientMachine.description>Ein großes antikes Maschinengehäuse, das mit unbekannten Gerätschaften gefüllt war. Wertvolle Teile fehlen. Der Rest ist verrottet und nicht mehr zu gebrauchen.</VME_AncientMachine.description>
+    <!-- EN: ancient storage cylinder -->
+    <VME_AncientStorageCylinder.label>antiker Lagerzylinder</VME_AncientStorageCylinder.label>
+    <!-- EN: An ancient device that looks like it once stored some kind of fluid. Valuable parts are missing, and everything else is degraded to uselessness. -->
+    <VME_AncientStorageCylinder.description>Ein antikes Gerät, das den Anschein erweckt, als hätte es einst eine Art Flüssigkeit enthalten. Wertvolle Teile fehlen. Der Rest ist verrottet und nicht mehr zu gebrauchen.</VME_AncientStorageCylinder.description>
+    <!-- EN: ancient lamp -->
+    <VME_AncientLamp.label>antike Lampe</VME_AncientLamp.label>
+    <!-- EN: An ancient self-powered lamp. Its internal power supply is badly depleted, but it still emits a weak glow. -->
+    <VME_AncientLamp.description>Eine antike, energieautarke Lampe. Obwohl ihre interne Stromversorgung fast erschöpft ist, gibt sie noch ein schwaches Licht ab.</VME_AncientLamp.description>
+    <!-- EN: ancient bed -->
+    <VME_AncientBed.label>antikes Bett</VME_AncientBed.label>
+    <!-- EN: An old, rotted mattress on a rusty frame. Though uncomfortable, it can still be used, but it's too dilapidated to restore. -->
+    <VME_AncientBed.description>Eine alte, verrottete Matratze auf einem rostigen Gestell. Man kann darauf schlafen, aber es ist unbequem. Das Bett ist zu marode, um es wieder auf Vordermann zu bringen.</VME_AncientBed.description>
+    <!-- EN: ancient display bank -->
+    <VME_AncientDisplayBank.label>antike Bildschirme</VME_AncientDisplayBank.label>
+    <!-- EN: An ancient computer interface. Valuable parts are missing, and everything else is degraded to uselessness. -->
+    <VME_AncientDisplayBank.description>Ein antikes Computer-Interface. Wertvolle Teile fehlen. Der Rest ist verrottet und nicht mehr zu gebrauchen.</VME_AncientDisplayBank.description>
+    <!-- EN: ancient locker bank -->
+    <VME_AncientLockerBank.label>antike Spinde</VME_AncientLockerBank.label>
+    <!-- EN: An ancient, rusted bank of lockers. All of the lockers have been forced open with nothing valuable left behind. -->
+    <VME_AncientLockerBank.description>Antike, verrostete Spinde, die schon vor langer Zeit aufgebrochen und restlos leergeräumt wurden.</VME_AncientLockerBank.description>
+    <!-- EN: ancient crate -->
+    <VME_AncientCrate.label>antike Kiste</VME_AncientCrate.label>
+    <!-- EN: An ancient, broken crate. Any valuables it once contained have degraded to uselessness. -->
+    <VME_AncientCrate.description>Eine antike, zerbrochene Kiste. Jegliche Wertsachen, die sie einst enthielt, sind verrottet und nicht mehr zu gebrauchen.</VME_AncientCrate.description>
+    <!-- EN: ancient military crate -->
+    <VME_AncientMilitaryCrate.label>antike Militärkiste</VME_AncientMilitaryCrate.label>
+    <!-- EN: An ancient, military-looking crate. It was broken long ago and any valuables it once contained were looted. -->
+    <VME_AncientMilitaryCrate.description>Eine antike, militärisch aussehende Kiste, die bereits vor langer Zeit aufgebrochen wurde. Jegliche Wertsachen, die sie einst enthielt, wurden längst geplündert.</VME_AncientMilitaryCrate.description>
+    <!-- EN: ancient spacer crate -->
+    <VME_AncientSpacerCrate.label>antike Raumfahrerkiste</VME_AncientSpacerCrate.label>
+    <!-- EN: An ancient, broken crate. Any valuables it once contained were taken long ago. -->
+    <VME_AncientSpacerCrate.description>Eine antike, aufgebrochene Kiste. Jegliche Wertsachen, die sie einst enthielt, wurden längst geplündert.</VME_AncientSpacerCrate.description>
+    <!-- EN: ancient barrel -->
+    <VME_AncientBarrel.label>antikes Fass</VME_AncientBarrel.label>
+    <!-- EN: An ancient, broken barrel that looks like it once contained waste of some sort. The only thing it contains now is a smear of dried sludge. -->
+    <VME_AncientBarrel.description>Ein uraltes, zerbrochenes Fass, das offenbar früher zur Lagerung von Abfällen diente. Jetzt enthält es nur noch getrocknete Reste einer zähflüssigen Substanz.</VME_AncientBarrel.description>
+    <!-- EN: ancient generator -->
+    <VME_AncientGenerator.label>antiker Generator</VME_AncientGenerator.label>
+    <!-- EN: An ancient electrical generator. Its usable parts were smashed or looted long ago, and the rest has rusted into uselessness. -->
+    <VME_AncientGenerator.description>Ein antiker Stromgenerator. Brauchbare Teile wurden vor langer Zeit zerstört oder geplündert. Der Rest ist verrottet und nicht mehr zu gebrauchen.</VME_AncientGenerator.description>
+    <!-- EN: ancient operating table -->
+    <VME_AncientOperatingTable.label>antiker Operationstisch</VME_AncientOperatingTable.label>
+    <!-- EN: A table once used for surgical operations. It has long since deteriorated into uselessness. -->
+    <VME_AncientOperatingTable.description>Ein Tisch, der einst für chirurgische Eingriffe verwendet wurde. Er ist längst zerfallen und nicht mehr zu gebrauchen.</VME_AncientOperatingTable.description>
+</LanguageData>

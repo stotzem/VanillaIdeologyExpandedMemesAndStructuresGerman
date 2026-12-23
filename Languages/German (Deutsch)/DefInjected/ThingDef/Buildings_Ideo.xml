@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: wicker man -->
+    <VME_WickerMan.label>Weidenmann</VME_WickerMan.label>
+    <!-- EN: A large humanoid figure made out of dry brush, thatch, and wood scraps. Prisoners have to be physically restrained to the figurine then burned alive as part of a trial or ritual. -->
+    <VME_WickerMan.description>Eine große menschenähnliche Figur aus trockenem Reisig, Stroh und Holzresten. Gefangene werden an die Figur gefesselt und im Rahmen eines Prozesses oder Rituals bei lebendigem Leib verbrannt.</VME_WickerMan.description>
+    <!-- EN: bonfire -->
+    <VME_Bonfire.label>Freudenfeuer</VME_Bonfire.label>
+    <!-- EN: An incredibly large and bright-burning bonfire made out of a carefully organized pile of logs on a stone base. Used heavily during flame-based rituals and can only be placed outdoors. -->
+    <VME_Bonfire.description>Ein unglaublich großes, hell loderndes Freudenfeuer aus einem sorgfältig aufgeschichteten Holzstapel auf einem Steinsockel. Wird häufig bei Feuerritualen verwendet und kann nur im Freien aufgestellt werden.</VME_Bonfire.description>
+    <!-- EN: bonfire -->
+    <VME_BonfireAfterRitual.label>Freudenfeuer</VME_BonfireAfterRitual.label>
+    <!-- EN: An incredibly large and bright-burning bonfire made out of a carefully organized pile of logs on a stone base. Used heavily during flame-based rituals and can only be placed outdoors. Will last for at least two quadrums and provide beauty nearby, as well as count for the Fire: Desired precept. -->
+    <VME_BonfireAfterRitual.description>Ein unglaublich großes, hell loderndes Freudenfeuer aus einem sorgfältig aufgeschichteten Holzstapel auf einem Steinsockel. Wird häufig bei Feuerritualen verwendet und kann nur im Freien aufgestellt werden. Brennt mindestens zwei Quartale lang, verschönert die Umgebung und zählt für das Gebot "Feuer: erwünscht".</VME_BonfireAfterRitual.description>
+    <!-- EN: mechanoid effigy -->
+    <VME_MechanoidEffigy.label>Mechanoidenbildnis</VME_MechanoidEffigy.label>
+    <!-- EN: A structure assembled from scrapped mechanoid parts. Emits an IFF programming signal capable of confusing ancient mechanoid receptors. Should two exist per colonist enough signal noise will soft reset ancient mechanoid programming, causing an immediate retreat. This will only work on raiding mechanoids, clusters and "boss" mechanoids won't be affected. -->
+    <VME_MechanoidEffigy.description>Ein Bauwerk aus verschrotteten Mechanoidenteilen. Sendet ein IFF-Programmiersignal aus, das die Empfänger antiker Mechanoiden verwirren kann. Gibt es zwei davon pro Kolonist, setzt das Signalrauschen die Programmierung antiker Mechanoiden zurück, sodass sie sich sofort zurückziehen. Wirkt nur bei überfallenden Mechanoiden; Cluster und "Boss"-Mechanoiden sind nicht betroffen.</VME_MechanoidEffigy.description>
+    <!-- EN: ominous obelisk -->
+    <VME_Obelisk.label>unheilvoller Obelisk</VME_Obelisk.label>
+    <!-- EN: An ominous-looking obelisk of pure chiseled stone. It seems to radiate an aura of hopelessness and despair.\n\nThe Corruption need of any colonist in an obelisk's radius of effect won't decrease. -->
+    <VME_Obelisk.description>Ein unheilvoll aussehender Obelisk aus reinem, gemeißeltem Stein. Er scheint eine Aura der Hoffnungslosigkeit und Verzweiflung auszustrahlen.\n\nDas Bedürfnis Verderbnis sinkt bei Kolonisten im Wirkungsradius eines Obelisken nicht.</VME_Obelisk.description>
+    <!-- EN: insect nest -->
+    <VME_InsectNest.label>Insektennest</VME_InsectNest.label>
+    <!-- EN: A large, swollen hive that seems to be seeping high amounts of bubbling insectoid jelly but not incubating any insectoids themselves.\n\nThe nest will need maintenance by a colonist with the insectoid herder role. If maintenance reaches 0%, the nest will be destroyed.\n\nInsect nest maintenance is a Handling job that gets auto-queued if the hive's maintenance is lower than 50%.. -->
+    <VME_InsectNest.description>Ein großer, angeschwollener Bau, aus dem reichlich blubberndes Insektengelee sickert, der aber selbst keine Insektoiden ausbrütet.\n\nDas Nest muss von einem Kolonisten mit der Rolle Insektoidenhirte gepflegt werden. Fällt die Pflege auf 0 %, wird das Nest zerstört.\n\nDie Nestpflege ist eine Tierpflege-Arbeit, die automatisch eingeplant wird, wenn die Pflege des Baus unter 50 % liegt.</VME_InsectNest.description>
+</LanguageData>

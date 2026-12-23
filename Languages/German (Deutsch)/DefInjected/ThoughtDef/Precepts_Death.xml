@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: death is troubling -->
+    <VME_Death_Troubling.stages.0.label>der Tod beunruhigt</VME_Death_Troubling.stages.0.label>
+    <!-- EN: I know death is a part of life, but I hate being reminded of it. -->
+    <VME_Death_Troubling.stages.0.description>Ich weiß, dass der Tod zum Leben gehört, aber ich hasse es, daran erinnert zu werden.</VME_Death_Troubling.stages.0.description>
+</LanguageData>

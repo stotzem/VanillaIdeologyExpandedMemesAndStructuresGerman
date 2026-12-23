@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: attempt interrogation -->
+    <VFEA_InterrogatePrisoner.label>Verhör versuchen</VFEA_InterrogatePrisoner.label>
+    <!-- EN:
+        <li>r_logentry-&gt;[INITIATOR_nameDef] demanded [information] from [RECIPIENT_nameDef].</li>
+        <li>information-&gt;information</li>
+        <li>information-&gt;knowledge</li>
+        <li>information-&gt;intelligence</li>
+    -->
+    <VFEA_InterrogatePrisoner.logRulesInitiator.rulesStrings>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] verlangte von [RECIPIENT_nameDef] [information].</li>
+        <li>information-&gt;Informationen</li>
+        <li>information-&gt;Wissen</li>
+        <li>information-&gt;Geheimdienstwissen</li>
+    </VFEA_InterrogatePrisoner.logRulesInitiator.rulesStrings>
+</LanguageData>

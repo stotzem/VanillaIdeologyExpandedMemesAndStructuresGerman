@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: sold slave -->
+    <VME_SoldSlave_Know_Forbidden.stages.0.label>Sklaven verkauft</VME_SoldSlave_Know_Forbidden.stages.0.label>
+    <!-- EN: we sold a slave -->
+    <VME_SoldSlave_Know_Forbidden_Mood.stages.0.label>wir haben einen Sklaven verkauft</VME_SoldSlave_Know_Forbidden_Mood.stages.0.label>
+    <!-- EN: We took part in the horrible act of slave trading. What a disgrace. -->
+    <VME_SoldSlave_Know_Forbidden_Mood.stages.0.description>Wir haben uns am grauenhaften Sklavenhandel beteiligt. Was für eine Schande.</VME_SoldSlave_Know_Forbidden_Mood.stages.0.description>
+    <!-- EN: bought a slave -->
+    <VME_BoughtSlave_Know_Forbidden_Mood.stages.0.label>Sklaven gekauft</VME_BoughtSlave_Know_Forbidden_Mood.stages.0.label>
+    <!-- EN: We have bought a slave from wicked slave traders. -->
+    <VME_BoughtSlave_Know_Forbidden_Mood.stages.0.description>Wir haben einen Sklaven von bösartigen Sklavenhändlern gekauft.</VME_BoughtSlave_Know_Forbidden_Mood.stages.0.description>
+</LanguageData>

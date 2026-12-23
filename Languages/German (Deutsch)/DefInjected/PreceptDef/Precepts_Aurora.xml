@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: amazing -->
+    <VME_Aurora_Amazing.label>großartig</VME_Aurora_Amazing.label>
+    <!-- EN: Auroras are a beautiful and divine phenomenon. -->
+    <VME_Aurora_Amazing.description>Polarlichter sind eine wunderschöne, göttliche Erscheinung.</VME_Aurora_Amazing.description>
+    <!-- EN: despised -->
+    <VME_Aurora_Despised.label>verachtet</VME_Aurora_Despised.label>
+    <!-- EN: Those blinding lights in the night sky give us nasty headaches. -->
+    <VME_Aurora_Despised.description>Diese grellen Lichter am Nachthimmel bereiten uns üble Kopfschmerzen.</VME_Aurora_Despised.description>
+</LanguageData>

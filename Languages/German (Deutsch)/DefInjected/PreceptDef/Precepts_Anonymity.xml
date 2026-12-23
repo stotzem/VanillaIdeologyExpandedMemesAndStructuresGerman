@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: required -->
+    <VME_Anonymity_Required.label>benötigt</VME_Anonymity_Required.label>
+    <!-- EN: Through true anonymity we can achieve great things. -->
+    <VME_Anonymity_Required.description>Durch wahre Anonymität können wir Großes erreichen.</VME_Anonymity_Required.description>
+</LanguageData>

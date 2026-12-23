@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>r_deityName-&gt;[start][middle][end]</li>
+        <li>start-&gt;cn</li>
+        <li>start-&gt;kt</li>
+        <li>start-&gt;c't</li>
+        <li>start-&gt;kh</li>
+        <li>start-&gt;yir</li>
+        <li>start-&gt;yor</li>
+        <li>start-&gt;yok</li>
+        <li>start-&gt;igh</li>
+        <li>start-&gt;vhal</li>
+        <li>start-&gt;gher</li>
+        <li>start-&gt;mh'ur</li>
+        <li>start-&gt;vh'or</li>
+        <li>start-&gt;og</li>
+        <li>start-&gt;ak</li>
+        <li>start-&gt;kol</li>
+        <li>start-&gt;okt</li>
+        <li>start-&gt;yom-</li>
+        <li>start-&gt;sub-</li>
+        <li>start-&gt;ed</li>
+        <li>start-&gt;ith</li>
+        <li>middle-&gt;all'ra</li>
+        <li>middle-&gt;hele</li>
+        <li>middle-&gt;ujhu</li>
+        <li>middle-&gt;aand'xu</li>
+        <li>middle-&gt;'og'vhe</li>
+        <li>middle-&gt;aathe</li>
+        <li>middle-&gt;omliggda</li>
+        <li>middle-&gt;ethla</li>
+        <li>middle-&gt;ouvha</li>
+        <li>middle-&gt;omlao</li>
+        <li>end(p=4)-&gt;</li>
+        <li>end-&gt;tl</li>
+        <li>end-&gt;ss</li>
+        <li>end-&gt;xr</li>
+        <li>end-&gt;rc</li>
+        <li>end-&gt;sh</li>
+        <li>end-&gt;l</li>
+        <li>end-&gt;va</li>
+        <li>end-&gt;rrath</li>
+        <li>end-&gt;th</li>
+    -->
+    <VME_NamerDeityEldritch.rulePack.rulesStrings>
+        <li>r_deityName-&gt;[start][middle][end]</li>
+        <li>start-&gt;cn</li>
+        <li>start-&gt;kt</li>
+        <li>start-&gt;c't</li>
+        <li>start-&gt;kh</li>
+        <li>start-&gt;yir</li>
+        <li>start-&gt;yor</li>
+        <li>start-&gt;yok</li>
+        <li>start-&gt;igh</li>
+        <li>start-&gt;vhal</li>
+        <li>start-&gt;gher</li>
+        <li>start-&gt;mh'ur</li>
+        <li>start-&gt;vh'or</li>
+        <li>start-&gt;og</li>
+        <li>start-&gt;ak</li>
+        <li>start-&gt;kol</li>
+        <li>start-&gt;okt</li>
+        <li>start-&gt;yom-</li>
+        <li>start-&gt;sub-</li>
+        <li>start-&gt;ed</li>
+        <li>start-&gt;ith</li>
+        <li>middle-&gt;all'ra</li>
+        <li>middle-&gt;hele</li>
+        <li>middle-&gt;ujhu</li>
+        <li>middle-&gt;aand'xu</li>
+        <li>middle-&gt;'og'vhe</li>
+        <li>middle-&gt;aathe</li>
+        <li>middle-&gt;omliggda</li>
+        <li>middle-&gt;ethla</li>
+        <li>middle-&gt;ouvha</li>
+        <li>middle-&gt;omlao</li>
+        <li>end(p=4)-&gt;</li>
+        <li>end-&gt;tl</li>
+        <li>end-&gt;ss</li>
+        <li>end-&gt;xr</li>
+        <li>end-&gt;rc</li>
+        <li>end-&gt;sh</li>
+        <li>end-&gt;l</li>
+        <li>end-&gt;va</li>
+        <li>end-&gt;rrath</li>
+        <li>end-&gt;th</li>
+    </VME_NamerDeityEldritch.rulePack.rulesStrings>
+    <!-- EN:
+        <li>r_deityType-&gt;Progenitor of [concept]</li>
+        <li>r_deityType-&gt;Corruptor of [concept]</li>
+        <li>r_deityType-&gt;Bane of [concept]</li>
+        <li>r_deityType-&gt;Enemy of [concept]</li>
+        <li>r_deityType-&gt;Devourer of [concept]</li>
+        <li>r_deityType-&gt;Scourge of [concept]</li>
+        <li>r_deityType-&gt;The incomprehensible [concept]</li>
+        <li>r_deityType-&gt;The noise at the center of [concept]</li>
+        <li>r_deityType-&gt;The [concept2] out of [concept3]</li>
+        <li>concept-&gt;everything</li>
+        <li>concept-&gt;all</li>
+        <li>concept-&gt;the universe</li>
+        <li>concept-&gt;stars</li>
+        <li>concept-&gt;souls</li>
+        <li>concept-&gt;humanity</li>
+        <li>concept-&gt;space</li>
+        <li>concept-&gt;our dreams</li>
+        <li>concept-&gt;our deepest fears</li>
+        <li>concept2-&gt;colour</li>
+        <li>concept2-&gt;thousand goats</li>
+        <li>concept2-&gt;hunger</li>
+        <li>concept2-&gt;scintillation</li>
+        <li>concept2-&gt;inkbloat</li>
+        <li>concept2-&gt;madness</li>
+        <li>concept2-&gt;insanity</li>
+        <li>concept3-&gt;space</li>
+        <li>concept3-&gt;the depths</li>
+        <li>concept3-&gt;the chthonian abyss</li>
+        <li>concept3-&gt;hades</li>
+        <li>concept3-&gt;our nightmares</li>
+        <li>concept3-&gt;our dreams</li>
+        <li>concept3-&gt;our deepest fears</li>
+    -->
+    <VME_DietyTypeMakerEldritch.rulePack.rulesStrings>
+        <li>r_deityType(gender!=Female)-&gt;Stammvater [concept]</li>
+        <li>r_deityType(gender==Female)-&gt;Stammmutter [concept]</li>
+        <li>r_deityType(gender!=Female)-&gt;Verderber [concept]</li>
+        <li>r_deityType(gender==Female)-&gt;Verderberin [concept]</li>
+        <li>r_deityType-&gt;Fluch [concept]</li>
+        <li>r_deityType(gender!=Female)-&gt;Feind [concept]</li>
+        <li>r_deityType(gender==Female)-&gt;Feindin [concept]</li>
+        <li>r_deityType(gender!=Female)-&gt;Verschlinger [concept]</li>
+        <li>r_deityType(gender==Female)-&gt;Verschlingerin [concept]</li>
+        <li>r_deityType-&gt;Geißel [concept]</li>
+        <li>r_deityType-&gt;Das Unbegreifliche [concept]</li>
+        <li>r_deityType-&gt;Das Rauschen im Zentrum [concept]</li>
+        <li>r_deityType-&gt;[concept2] aus [concept3]</li>
+        <li>concept-&gt;aller Dinge</li>
+        <li>concept-&gt;des Alls</li>
+        <li>concept-&gt;des Universums</li>
+        <li>concept-&gt;der Sterne</li>
+        <li>concept-&gt;der Seelen</li>
+        <li>concept-&gt;der Menschheit</li>
+        <li>concept-&gt;des Weltraums</li>
+        <li>concept-&gt;unserer Träume</li>
+        <li>concept-&gt;unserer tiefsten Ängste</li>
+        <li>concept2-&gt;Die Farbe</li>
+        <li>concept2-&gt;Die tausend Ziegen</li>
+        <li>concept2-&gt;Der Hunger</li>
+        <li>concept2-&gt;Das Funkeln</li>
+        <li>concept2-&gt;Das Tintengeschwür</li>
+        <li>concept2-&gt;Der Wahnsinn</li>
+        <li>concept2-&gt;Die Raserei</li>
+        <li>concept3-&gt;dem All</li>
+        <li>concept3-&gt;den Tiefen</li>
+        <li>concept3-&gt;dem chthonischen Abgrund</li>
+        <li>concept3-&gt;dem Hades</li>
+        <li>concept3-&gt;unseren Albträumen</li>
+        <li>concept3-&gt;unseren Träumen</li>
+        <li>concept3-&gt;unseren tiefsten Ängsten</li>
+    </VME_DietyTypeMakerEldritch.rulePack.rulesStrings>
+    <!-- EN:
+        <li>r_deityName-&gt;Our Supreme Leader</li>
+        <li>r_deityName-&gt;Supreme Leader</li>
+    -->
+    <VME_NamerCultofPersonality.rulePack.rulesStrings>
+        <li>r_deityName(gender!=Female)-&gt;Unser Oberster Führer</li>
+        <li>r_deityName(gender==Female)-&gt;Unsere Oberste Führerin</li>
+        <li>r_deityName(gender!=Female)-&gt;Oberster Führer</li>
+        <li>r_deityName(gender==Female)-&gt;Oberste Führerin</li>
+    </VME_NamerCultofPersonality.rulePack.rulesStrings>
+    <!-- EN:
+        <li>r_deityType-&gt;[name1] of [name2]</li>
+        <li>name1-&gt;Admiral</li>
+        <li>name1-&gt;Pontifex</li>
+        <li>name1-&gt;Palatine</li>
+        <li>name1-&gt;Emperor</li>
+        <li>name1-&gt;Delegate</li>
+        <li>name1-&gt;Overlord</li>
+        <li>name1-&gt;Chairman</li>
+        <li>name1-&gt;Guardian</li>
+        <li>name1-&gt;Exarch</li>
+        <li>name2-&gt;Truth</li>
+        <li>name2-&gt;Justice</li>
+        <li>name2-&gt;the People</li>
+        <li>name2-&gt;the Rivers</li>
+        <li>name2-&gt;Dreams</li>
+        <li>name2-&gt;Eternity</li>
+        <li>name2-&gt;Worship</li>
+        <li>name2-&gt;Mercy</li>
+        <li>name2-&gt;Unity</li>
+        <li>name2-&gt;the New Kingdom</li>
+        <li>name2-&gt;the Realm</li>
+    -->
+    <VME_DietyTypeMakerCultofPersonality.rulePack.rulesStrings>
+        <li>r_deityType-&gt;[name1] [name2]</li>
+        <li>name1(gender!=Female)-&gt;Admiral</li>
+        <li>name1(gender!=Female)-&gt;Pontifex</li>
+        <li>name1(gender!=Female)-&gt;Pfalzgraf</li>
+        <li>name1(gender!=Female)-&gt;Kaiser</li>
+        <li>name1(gender!=Female)-&gt;Gesandter</li>
+        <li>name1(gender!=Female)-&gt;Oberherr</li>
+        <li>name1(gender!=Female)-&gt;Vorsitzender</li>
+        <li>name1(gender!=Female)-&gt;Hüter</li>
+        <li>name1(gender!=Female)-&gt;Exarch</li>
+        <li>name1(gender==Female)-&gt;Admiralin</li>
+        <li>name1(gender==Female)-&gt;Pontifex</li>
+        <li>name1(gender==Female)-&gt;Pfalzgräfin</li>
+        <li>name1(gender==Female)-&gt;Kaiserin</li>
+        <li>name1(gender==Female)-&gt;Gesandte</li>
+        <li>name1(gender==Female)-&gt;Oberherrin</li>
+        <li>name1(gender==Female)-&gt;Vorsitzende</li>
+        <li>name1(gender==Female)-&gt;Hüterin</li>
+        <li>name1(gender==Female)-&gt;Exarchin</li>
+        <li>name2-&gt;der Wahrheit</li>
+        <li>name2-&gt;der Gerechtigkeit</li>
+        <li>name2-&gt;des Volkes</li>
+        <li>name2-&gt;der Flüsse</li>
+        <li>name2-&gt;der Träume</li>
+        <li>name2-&gt;der Ewigkeit</li>
+        <li>name2-&gt;der Anbetung</li>
+        <li>name2-&gt;der Gnade</li>
+        <li>name2-&gt;der Einheit</li>
+        <li>name2-&gt;des Neuen Königreichs</li>
+        <li>name2-&gt;des Reiches</li>
+    </VME_DietyTypeMakerCultofPersonality.rulePack.rulesStrings>
+    <!-- EN:
+        <li>r_deityName-&gt;The Universe</li>
+        <li>r_deityName-&gt;The Cosmos</li>
+        <li>r_deityName-&gt;Existence</li>
+    -->
+    <VME_NamerPantheism.rulePack.rulesStrings>
+        <li>r_deityName-&gt;Das Universum</li>
+        <li>r_deityName-&gt;Der Kosmos</li>
+        <li>r_deityName-&gt;Das Dasein</li>
+    </VME_NamerPantheism.rulePack.rulesStrings>
+    <!-- EN:
+        <li>r_deityType-&gt;[name1] [name2]</li>
+        <li>name1-&gt;All-Encompassing </li>
+        <li>name1-&gt;Omnipresent</li>
+        <li>name1-&gt;Ubiquitous</li>
+        <li>name1-&gt;Universal</li>
+        <li>name1-&gt;All-Present</li>
+        <li>name1-&gt;All-Pervasive</li>
+        <li>name1-&gt;Boundless</li>
+        <li>name2-&gt;Creation</li>
+        <li>name2-&gt;Space</li>
+        <li>name2-&gt;Vaccuum</li>
+        <li>name2-&gt;Totality</li>
+        <li>name2-&gt;Infinity</li>
+        <li>name2-&gt;Spheres</li>
+    -->
+    <VME_DietyTypeMakerPantheism.rulePack.rulesStrings>
+        <li>r_deityType-&gt;[name1]e [name2F]</li>
+        <li>r_deityType-&gt;[name1]er Raum</li>
+        <li>r_deityType-&gt;[name1]es Vakuum</li>
+        <li>r_deityType-&gt;[name1]e Sphären</li>
+        <li>name1-&gt;Allumfassend</li>
+        <li>name1-&gt;Allgegenwärtig</li>
+        <li>name1-&gt;Universell</li>
+        <li>name1-&gt;Grenzenlos</li>
+        <li>name1-&gt;Alldurchdringend</li>
+        <li>name1-&gt;Allseiend</li>
+        <li>name1-&gt;Unermesslich</li>
+        <li>name2F-&gt;Schöpfung</li>
+        <li>name2F-&gt;Gesamtheit</li>
+        <li>name2F-&gt;Unendlichkeit</li>
+        <li>name2F-&gt;Ganzheit</li>
+    </VME_DietyTypeMakerPantheism.rulePack.rulesStrings>
+    <!-- EN:
+        <li>r_deityName-&gt;The Company</li>
+        <li>r_deityName-&gt;The Business</li>
+        <li>r_deityName-&gt;The Corporation</li>
+        <li>r_deityName-&gt;The Organization</li>
+    -->
+    <VME_NamerCorporate.rulePack.rulesStrings>
+        <li>r_deityName-&gt;Die Firma</li>
+        <li>r_deityName-&gt;Das Geschäft</li>
+        <li>r_deityName-&gt;Der Konzern</li>
+        <li>r_deityName-&gt;Die Organisation</li>
+    </VME_NamerCorporate.rulePack.rulesStrings>
+    <!-- EN:
+        <li>r_deityType(p=4)-&gt;[businessname] [businesstype]</li>
+        <li>r_deityType-&gt;[NamePerson] [businesstype]</li>
+        <li>r_deityType-&gt;[maybe_adjective] [Animal] [businesstype]</li>
+        <li>r_deityType-&gt;[Letter][Letter] [businesstype]</li>
+        <li>r_deityType(p=0.5)-&gt;[PersonAlly] [businesstype]</li>
+        <li>r_deityType(p=0.5)-&gt;[AdjectiveFriendly] [businesstype]</li>
+        <li>r_deityType(p=0.5)-&gt;[AdjectiveBadass] [businesstype]</li>
+        <li>r_deityType(p=0.3)-&gt;[PersonFamily] [businesstype]</li>
+        <li>r_deityType(p=0.3)-&gt;[maybe_adjective] [NaturalObject] [businesstype]</li>
+        <li>r_deityType(p=0.2)-&gt;[maybe_adjective] [TreeType] [businesstype]</li>
+        <li>r_deityType(p=0.2)-&gt;[maybe_adjective] [Vegetable] [businesstype]</li>
+        <li>r_deityType(p=0.2)-&gt;[Direction] [businesstype]</li>
+        <li>maybe_adjective-&gt;</li>
+        <li>maybe_adjective-&gt;[Color]</li>
+        <li>maybe_adjective-&gt;[AdjectiveFriendly]</li>
+        <li>maybe_adjective-&gt;[AdjectiveBadass]</li>
+    -->
+    <VME_DietyTypeMakerCorporate.rulePack.rulesStrings>
+        <li>r_deityType(p=4)-&gt;[businessname] [businesstype]</li>
+        <li>r_deityType-&gt;[NamePerson] [businesstype]</li>
+        <li>r_deityType-&gt;[Animal] [businesstype]</li>
+        <li>r_deityType-&gt;[Letter][Letter] [businesstype]</li>
+        <li>r_deityType(p=0.5)-&gt;[PersonAlly] [businesstype]</li>
+        <li>r_deityType(p=0.3)-&gt;[PersonFamily] [businesstype]</li>
+        <li>r_deityType(p=0.3)-&gt;[NaturalObject] [businesstype]</li>
+        <li>r_deityType(p=0.2)-&gt;[TreeType] [businesstype]</li>
+        <li>r_deityType(p=0.2)-&gt;[Vegetable] [businesstype]</li>
+    </VME_DietyTypeMakerCorporate.rulePack.rulesStrings>
+    <!-- EN:
+        <li>businessname-&gt;Names/Business</li>
+        <li>businesstype-&gt;Words/Nouns/BusinessTypes</li>
+    -->
+    <VME_DietyTypeMakerCorporate.rulePack.rulesFiles>
+        <li>businessname-&gt;Names/Business</li>
+        <li>businesstype-&gt;Words/Nouns/BusinessTypes</li>
+    </VME_DietyTypeMakerCorporate.rulePack.rulesFiles>
+</LanguageData>

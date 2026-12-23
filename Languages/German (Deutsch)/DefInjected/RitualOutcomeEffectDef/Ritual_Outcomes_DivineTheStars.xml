@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Participants will get completely random results, with no regard for ritual quality. -->
+    <VME_DivineStarsRitualOutcome.description>Die Teilnehmer erhalten völlig zufällige Ergebnisse, unabhängig von der Qualität des Rituals.</VME_DivineStarsRitualOutcome.description>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <VME_DivineStarsRitualOutcome.comps.0.label>Sozialer Eindruck von {PAWN_labelShort}</VME_DivineStarsRitualOutcome.comps.0.label>
+    <!-- EN: speaker's social impact -->
+    <VME_DivineStarsRitualOutcome.comps.0.labelAbstract>Sozialer Eindruck des Redners</VME_DivineStarsRitualOutcome.comps.0.labelAbstract>
+    <!-- EN: participant count -->
+    <VME_DivineStarsRitualOutcome.comps.1.label>Teilnehmerzahl</VME_DivineStarsRitualOutcome.comps.1.label>
+    <!-- EN: Inscrutable -->
+    <VME_DivineStarsRitualOutcome.outcomeChances.0.label>Unergründlich</VME_DivineStarsRitualOutcome.outcomeChances.0.label>
+    <!-- EN: Our destiny has been revealed by the stars. -->
+    <VME_DivineStarsRitualOutcome.outcomeChances.0.description>Die Sterne haben unser Schicksal enthüllt.</VME_DivineStarsRitualOutcome.outcomeChances.0.description>
+    <!-- EN: Inscrutable -->
+    <VME_DivineStarsRitualOutcome.outcomeChances.1.label>Unergründlich</VME_DivineStarsRitualOutcome.outcomeChances.1.label>
+    <!-- EN: Our destiny has been revealed by the stars. -->
+    <VME_DivineStarsRitualOutcome.outcomeChances.1.description>Die Sterne haben unser Schicksal enthüllt.</VME_DivineStarsRitualOutcome.outcomeChances.1.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: enemies burnt -->
+    <VME_KillingWithFire_Preferred.stages.0.label>Feinde verbrannt</VME_KillingWithFire_Preferred.stages.0.label>
+    <!-- EN: Our enemies be engulfed by flame. -->
+    <VME_KillingWithFire_Preferred.stages.0.description>Mögen unsere Feinde von Flammen verschlungen werden.</VME_KillingWithFire_Preferred.stages.0.description>
+    <!-- EN: enemies burnt -->
+    <VME_KillingWithFire_Abhorrent.stages.0.label>Feinde verbrannt</VME_KillingWithFire_Abhorrent.stages.0.label>
+    <!-- EN: I watched a person get burnt to death, they didn't deserve that. -->
+    <VME_KillingWithFire_Abhorrent.stages.0.description>Ich habe zugesehen, wie ein Mensch bei lebendigem Leib verbrannt ist. Das hatte niemand verdient.</VME_KillingWithFire_Abhorrent.stages.0.description>
+</LanguageData>

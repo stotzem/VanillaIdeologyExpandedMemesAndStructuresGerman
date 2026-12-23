@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will receive a recreation boost that last between 4 hours and 3 days that will raise their recreation bar. They'll also get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.\n\nThe ritual bonfire will stay lit for at least two quadrums, providing a beauty bonus nearby and counting towards the number of fires around for the Fire: Desired precept. -->
+    <VME_BonfireOutcome.description>Je nach Qualität des Rituals erhalten die Teilnehmer einen Entspannungsschub zwischen 4 Stunden und 3 Tagen, der ihre Entspannung anhebt. Außerdem erhalten sie für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.\n\nDas rituelle Freudenfeuer brennt mindestens zwei Quartale lang, verschönert die Umgebung und zählt für das Gebot "Feuer: erwünscht" zu den Feuern in der Nähe.</VME_BonfireOutcome.description>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <VME_BonfireOutcome.comps.0.label>Sozialer Eindruck von {PAWN_labelShort}</VME_BonfireOutcome.comps.0.label>
+    <!-- EN: speaker's social impact -->
+    <VME_BonfireOutcome.comps.0.labelAbstract>Sozialer Eindruck des Redners</VME_BonfireOutcome.comps.0.labelAbstract>
+    <!-- EN: participant count -->
+    <VME_BonfireOutcome.comps.1.label>Teilnehmerzahl</VME_BonfireOutcome.comps.1.label>
+    <!-- EN: Terrible -->
+    <VME_BonfireOutcome.outcomeChances.0.label>Schrecklich</VME_BonfireOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! Some pathetic little flames drifted around, and they went away too soon (no recreation effect applied). -->
+    <VME_BonfireOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Ein paar armselige Flämmchen flackerten herum und waren viel zu schnell wieder weg (kein Entspannungseffekt).</VME_BonfireOutcome.outcomeChances.0.description>
+    <!-- EN: Lackluster -->
+    <VME_BonfireOutcome.outcomeChances.1.label>Glanzlos</VME_BonfireOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was lackluster. We were expecting a wondrous conflagration, and instead we got an oversized campfire. At least it was kinda entertaining.\n\nRecreation of all participants will be raised for 4 hours. -->
+    <VME_BonfireOutcome.outcomeChances.1.description>Das Ritual '{0}' war glanzlos. Wir hatten eine prächtige Feuersbrunst erwartet und bekamen nur ein übergroßes Lagerfeuer. Immerhin war es halbwegs unterhaltsam.\n\nDie Entspannung aller Teilnehmer wird 4 Stunden lang angehoben.</VME_BonfireOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <VME_BonfireOutcome.outcomeChances.2.label>Gut</VME_BonfireOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. The flames rose and crackled majestically over the settlement, and it lifted all our spirits considerably.\n\nRecreation of all participants will be raised for 1 day. -->
+    <VME_BonfireOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Die Flammen stiegen majestätisch knisternd über der Siedlung auf und hoben unsere Stimmung deutlich.\n\nDie Entspannung aller Teilnehmer wird 1 Tag lang angehoben.</VME_BonfireOutcome.outcomeChances.2.description>
+    <!-- EN: Glorious -->
+    <VME_BonfireOutcome.outcomeChances.3.label>Glorreich</VME_BonfireOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was glorious! It was super fun and we really connected with each other with the shared experience.\n\nRecreation of all participants will be raised for 3 days. -->
+    <VME_BonfireOutcome.outcomeChances.3.description>Das Ritual '{0}' war glorreich! Es hat riesigen Spaß gemacht, und das gemeinsame Erlebnis hat uns einander wirklich nähergebracht.\n\nDie Entspannung aller Teilnehmer wird 3 Tage lang angehoben.</VME_BonfireOutcome.outcomeChances.3.description>
+</LanguageData>

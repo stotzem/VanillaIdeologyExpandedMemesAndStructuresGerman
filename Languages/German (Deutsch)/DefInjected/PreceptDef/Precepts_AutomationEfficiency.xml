@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: increased -->
+    <VME_AutomationEfficiency_Increased.label>erhöht</VME_AutomationEfficiency_Increased.label>
+    <!-- EN: We should embrace automation, working by hand is primitive.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Electric work table speed: x150%. -->
+    <VME_AutomationEfficiency_Increased.description>Wir sollten die Automatisierung begrüßen. Handarbeit ist primitiv.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Geschwindigkeit elektrischer Werkbänke: x150%.</VME_AutomationEfficiency_Increased.description>
+    <!-- EN: decreased -->
+    <VME_AutomationEfficiency_Decreased.label>verringert</VME_AutomationEfficiency_Decreased.label>
+    <!-- EN: Automation is despicable. Working by hand is true craftsmanship.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Electric work table speed: x50%. -->
+    <VME_AutomationEfficiency_Decreased.description>Automatisierung ist verabscheuungswürdig. Handarbeit ist wahres Handwerk.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Geschwindigkeit elektrischer Werkbänke: x50%.</VME_AutomationEfficiency_Decreased.description>
+</LanguageData>

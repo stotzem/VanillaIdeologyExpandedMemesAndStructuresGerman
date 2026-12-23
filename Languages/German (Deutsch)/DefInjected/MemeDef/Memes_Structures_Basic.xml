@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: serketism -->
+    <VME_Structure_Serketist.label>Serketismus</VME_Structure_Serketist.label>
+    <!-- EN: The true face of gods is found in the bite of a spider, the sting of the scorpion. Let those of many legs crawl all over us. -->
+    <VME_Structure_Serketist.description>Das wahre Antlitz der Götter zeigt sich im Biss der Spinne, im Stich des Skorpions. Lasst die Vielbeinigen über uns krabbeln.</VME_Structure_Serketist.description>
+    <!-- EN: hive -->
+    <VME_Structure_Serketist.worshipRoomLabel>Bau</VME_Structure_Serketist.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;serketic</li>
+        <li>memeAdjective-&gt;insectoid</li>
+        <li>memeAdjective-&gt;verminous</li>
+        <li>memeLeaderNoun-&gt;scarab lord</li>
+        <li>memeLeaderNoun-&gt;high speaker</li>
+        <li>memeLeaderAdjective-&gt;buzzing</li>
+        <li>memeLeaderAdjective-&gt;gregarious</li>
+        <li>memeLeaderAdjective-&gt;crawling</li>
+        <li>memeMoralist-&gt;shaman</li>
+        <li>memeMoralist-&gt;moth priest</li>
+        <li>memeMoralist-&gt;plague advocate</li>
+    -->
+    <VME_Structure_Serketist.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;serketisch</li>
+        <li>memeAdjective-&gt;insektoid</li>
+        <li>memeAdjective-&gt;ungezieferhaft</li>
+        <li>memeLeaderNoun-&gt;Skarabäusfürst</li>
+        <li>memeLeaderNoun-&gt;Hohe Sprecher</li>
+        <li>memeLeaderNounGender-&gt;|M|Skarabäusfürst</li>
+        <li>memeLeaderNounComSuffix-&gt;fürst</li>
+        <li>memeLeaderNounComSuffix-&gt;sprecher</li>
+        <li>memeLeaderPrefix-&gt;Schwarm</li>
+        <li>memeLeaderPrefix-&gt;Krabbel</li>
+        <li>memeLeaderAdjective-&gt;summend</li>
+        <li>memeLeaderAdjective-&gt;gesellig</li>
+        <li>memeLeaderAdjective-&gt;krabbelnd</li>
+        <li>memeMoralist-&gt;Schamane</li>
+        <li>memeMoralist-&gt;Mottenpriester</li>
+        <li>memeMoralist-&gt;Seuchenprediger</li>
+        <li>memeMoralistGender-&gt;|M|Schamane</li>
+        <li>memeMoralistGender-&gt;|M|Mottenpriester</li>
+        <li>memeMoralistGender-&gt;|M|Seuchenprediger</li>
+        <li>memeMoralistComSuffix-&gt;schamane</li>
+        <li>memeMoralistComSuffix-&gt;priester</li>
+        <li>memeMoralistComSuffix-&gt;prediger</li>
+    </VME_Structure_Serketist.generalRules.rulesStrings>
+    <!-- EN: serketism -->
+    <VME_Structure_Serketist.symbolPacks.0.theme>des Serketismus</VME_Structure_Serketist.symbolPacks.0.theme>
+    <!-- EN: serketist -->
+    <VME_Structure_Serketist.symbolPacks.0.adjective>serketistisch</VME_Structure_Serketist.symbolPacks.0.adjective>
+    <!-- EN: serketist -->
+    <VME_Structure_Serketist.symbolPacks.0.member>Serketist</VME_Structure_Serketist.symbolPacks.0.member>
+    <!-- EN: esotericism -->
+    <VME_Structure_Esotericism.label>Esoterik</VME_Structure_Esotericism.label>
+    <!-- EN: The forces that guide this world are not for the faint of heart nor weak of will. Only through forbidden texts, dark pacts and proper initiation can one truly see beyond the veil. -->
+    <VME_Structure_Esotericism.description>Die Kräfte, die diese Welt lenken, sind nichts für Zartbesaitete oder Willensschwache. Nur durch verbotene Schriften, dunkle Pakte und die richtige Einweihung kann man wahrhaft hinter den Schleier blicken.</VME_Structure_Esotericism.description>
+    <!-- EN: sanctum -->
+    <VME_Structure_Esotericism.worshipRoomLabel>Sanktum</VME_Structure_Esotericism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;obscure</li>
+        <li>memeAdjective-&gt;secret</li>
+        <li>memeAdjective-&gt;occult</li>
+        <li>memeAdjective-&gt;mystical</li>
+        <li>memeCreed-&gt;mystery</li>
+        <li>memeCreed-&gt;secrets</li>
+        <li>memeCreed-&gt;arcana</li>
+        <li>memeCreed-&gt;divinations</li>
+        <li>memeLeaderNoun-&gt;grand magus</li>
+        <li>memeLeaderNoun-&gt;enlightened one</li>
+        <li>memeLeaderAdjective-&gt;esoteric</li>
+        <li>memeLeaderAdjective-&gt;mystical</li>
+        <li>memeLeaderAdjective-&gt;secretive</li>
+        <li>memeMoralist-&gt;practitioner</li>
+        <li>memeMoralist-&gt;philosopher</li>
+        <li>memeMoralist-&gt;wizard</li>
+    -->
+    <VME_Structure_Esotericism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;obskur</li>
+        <li>memeAdjective-&gt;geheim</li>
+        <li>memeAdjective-&gt;okkult</li>
+        <li>memeAdjective-&gt;mystisch</li>
+        <li>memeCreed-&gt;Mysterium</li>
+        <li>memeCreed-&gt;Arkanum</li>
+        <li>memeCreedComSuffix-&gt;mysterium</li>
+        <li>memeCreedComSuffix-&gt;arkanum</li>
+        <li>memeCreedGender-&gt;|N|Mysterium</li>
+        <li>memeCreedGender-&gt;|N|Arkanum</li>
+        <li>memeCreedGenderComSuffix-&gt;|N|mysterium</li>
+        <li>memeCreedGenderComSuffix-&gt;|N|arkanum</li>
+        <li>memeLeaderNoun-&gt;Großmagus</li>
+        <li>memeLeaderNoun-&gt;Erleuchtete</li>
+        <li>memeLeaderNounGender-&gt;|M|Großmagus</li>
+        <li>memeLeaderNounComSuffix-&gt;magus</li>
+        <li>memeLeaderPrefix-&gt;Geheim</li>
+        <li>memeLeaderPrefix-&gt;Arkan</li>
+        <li>memeLeaderAdjective-&gt;esoterisch</li>
+        <li>memeLeaderAdjective-&gt;mystisch</li>
+        <li>memeLeaderAdjective-&gt;verschwiegen</li>
+        <li>memeMoralist-&gt;Praktizierende</li>
+        <li>memeMoralist-&gt;Philosoph</li>
+        <li>memeMoralist-&gt;Zauberer</li>
+        <li>memeMoralistGender-&gt;|M|Philosoph</li>
+        <li>memeMoralistGender-&gt;|M|Zauberer</li>
+        <li>memeMoralistComSuffix-&gt;philosoph</li>
+        <li>memeMoralistComSuffix-&gt;zauberer</li>
+    </VME_Structure_Esotericism.generalRules.rulesStrings>
+    <!-- EN: esotericism -->
+    <VME_Structure_Esotericism.symbolPacks.0.theme>der Esoterik</VME_Structure_Esotericism.symbolPacks.0.theme>
+    <!-- EN: esoteric -->
+    <VME_Structure_Esotericism.symbolPacks.0.adjective>esoterisch</VME_Structure_Esotericism.symbolPacks.0.adjective>
+    <!-- EN: practitioner -->
+    <VME_Structure_Esotericism.symbolPacks.0.member>Esoterist</VME_Structure_Esotericism.symbolPacks.0.member>
+    <!-- EN: hedonism -->
+    <VME_Structure_Bacchanalianism.label>Hedonismus</VME_Structure_Bacchanalianism.label>
+    <!-- EN: Man's time on this earth is brief and fleeting, to deny oneself of any of life's pleasures such as lust or gluttony is the one true sin. Throw wide the gates to tireless festivity, live and breathe endless splendor. -->
+    <VME_Structure_Bacchanalianism.description>Die Zeit des Menschen auf dieser Welt ist kurz und flüchtig. Sich irgendeine Freude des Lebens wie Lust oder Völlerei zu versagen, ist die einzig wahre Sünde. Öffnet die Tore weit für unermüdliche Feste, lebt und atmet endlose Pracht.</VME_Structure_Bacchanalianism.description>
+    <!-- EN: pleasure lounge -->
+    <VME_Structure_Bacchanalianism.worshipRoomLabel>Lustsalon</VME_Structure_Bacchanalianism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;hedonistic</li>
+        <li>memeAdjective-&gt;pleasurable</li>
+        <li>memeAdjective-&gt;orgasmic</li>
+        <li>memeAdjective-&gt;pleasant</li>
+        <li>memeAdjective-&gt;enjoyable</li>
+        <li>memeAdjective-&gt;delightful</li>
+        <li>memeLeaderNoun-&gt;lord of pleasure</li>
+        <li>memeLeaderNoun-&gt;libertine</li>
+        <li>memeLeaderAdjective-&gt;delightful</li>
+        <li>memeLeaderAdjective-&gt;gratifying</li>
+        <li>memeLeaderAdjective-&gt;pleasing</li>
+        <li>memeMoralist-&gt;reveler</li>
+        <li>memeMoralist-&gt;love priest</li>
+    -->
+    <VME_Structure_Bacchanalianism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;hedonistisch</li>
+        <li>memeAdjective-&gt;lustvoll</li>
+        <li>memeAdjective-&gt;orgiastisch</li>
+        <li>memeAdjective-&gt;angenehm</li>
+        <li>memeAdjective-&gt;vergnüglich</li>
+        <li>memeAdjective-&gt;köstlich</li>
+        <li>memeLeaderNoun-&gt;Herr der Lüste</li>
+        <li>memeLeaderNoun-&gt;Lebemann</li>
+        <li>memeLeaderNounGender-&gt;|M|Lebemann</li>
+        <li>memeLeaderNounComSuffix-&gt;lebemann</li>
+        <li>memeLeaderPrefix-&gt;Lust</li>
+        <li>memeLeaderPrefix-&gt;Wonne</li>
+        <li>memeLeaderAdjective-&gt;köstlich</li>
+        <li>memeLeaderAdjective-&gt;befriedigend</li>
+        <li>memeLeaderAdjective-&gt;gefällig</li>
+        <li>memeMoralist-&gt;Zecher</li>
+        <li>memeMoralist-&gt;Liebespriester</li>
+        <li>memeMoralistGender-&gt;|M|Zecher</li>
+        <li>memeMoralistGender-&gt;|M|Liebespriester</li>
+        <li>memeMoralistComSuffix-&gt;zecher</li>
+        <li>memeMoralistComSuffix-&gt;priester</li>
+    </VME_Structure_Bacchanalianism.generalRules.rulesStrings>
+    <!-- EN: hedonism -->
+    <VME_Structure_Bacchanalianism.symbolPacks.0.theme>des Hedonismus</VME_Structure_Bacchanalianism.symbolPacks.0.theme>
+    <!-- EN: hedonist -->
+    <VME_Structure_Bacchanalianism.symbolPacks.0.adjective>hedonistisch</VME_Structure_Bacchanalianism.symbolPacks.0.adjective>
+    <!-- EN: hedonist -->
+    <VME_Structure_Bacchanalianism.symbolPacks.0.member>Hedonist</VME_Structure_Bacchanalianism.symbolPacks.0.member>
+    <!-- EN: eldritch cult -->
+    <VME_Structure_ChthonianCult.label>Eldritch-Kult</VME_Structure_ChthonianCult.label>
+    <!-- EN: There are ancient entities in this Universe that are more powerful than mere gods. Immensely powerful and utterly indifferent to us humans who can barely begin to comprehend them. Only by worshipping them can we hope to placate their ire. -->
+    <VME_Structure_ChthonianCult.description>Es gibt uralte Wesen in diesem Universum, die mächtiger sind als bloße Götter. Unermesslich mächtig und völlig gleichgültig gegenüber uns Menschen, die sie kaum ansatzweise begreifen können. Nur wenn wir sie verehren, können wir hoffen, ihren Zorn zu besänftigen.</VME_Structure_ChthonianCult.description>
+    <!-- EN: chamber of whispers -->
+    <VME_Structure_ChthonianCult.worshipRoomLabel>Kammer des Flüsterns</VME_Structure_ChthonianCult.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;chthonian</li>
+        <li>memeAdjective-&gt;eldritch</li>
+        <li>memeAdjective-&gt;unnameable</li>
+        <li>memeAdjective-&gt;insane</li>
+        <li>memeAdjective-&gt;non-euclidean</li>
+        <li>memeAdjective-&gt;otherwordly</li>
+        <li>memeAdjective-&gt;loathsome</li>
+        <li>memeCreed-&gt;scribbles</li>
+        <li>memeCreed-&gt;knowledge</li>
+        <li>memeCreed-&gt;madness</li>
+        <li>memeLeaderNoun-&gt;antiquarian</li>
+        <li>memeLeaderNoun-&gt;nameless</li>
+        <li>memeLeaderAdjective-&gt;indescribable</li>
+        <li>memeLeaderAdjective-&gt;unmentionable</li>
+        <li>memeLeaderAdjective-&gt;whispering</li>
+        <li>memeMoralist-&gt;deranged cultist</li>
+        <li>memeMoralist-&gt;cultist leader</li>
+        <li>memeMoralist-&gt;stygian advocate</li>
+    -->
+    <VME_Structure_ChthonianCult.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;chthonisch</li>
+        <li>memeAdjective-&gt;eldritch</li>
+        <li>memeAdjective-&gt;unaussprechlich</li>
+        <li>memeAdjective-&gt;wahnsinnig</li>
+        <li>memeAdjective-&gt;nichteuklidisch</li>
+        <li>memeAdjective-&gt;jenseitig</li>
+        <li>memeAdjective-&gt;abscheulich</li>
+        <li>memeCreed-&gt;Kritzeleien</li>
+        <li>memeCreed-&gt;Wissen</li>
+        <li>memeCreed-&gt;Wahnsinn</li>
+        <li>memeCreedComSuffix-&gt;wissen</li>
+        <li>memeCreedComSuffix-&gt;wahnsinn</li>
+        <li>memeCreedGender-&gt;|N|Wissen</li>
+        <li>memeCreedGender-&gt;|M|Wahnsinn</li>
+        <li>memeCreedGenderComSuffix-&gt;|N|wissen</li>
+        <li>memeCreedGenderComSuffix-&gt;|M|wahnsinn</li>
+        <li>memeLeaderNoun-&gt;Antiquar</li>
+        <li>memeLeaderNoun-&gt;Namenlose</li>
+        <li>memeLeaderNounGender-&gt;|M|Antiquar</li>
+        <li>memeLeaderNounComSuffix-&gt;antiquar</li>
+        <li>memeLeaderPrefix-&gt;Flüster</li>
+        <li>memeLeaderPrefix-&gt;Tiefen</li>
+        <li>memeLeaderAdjective-&gt;unbeschreiblich</li>
+        <li>memeLeaderAdjective-&gt;unnennbar</li>
+        <li>memeLeaderAdjective-&gt;flüsternd</li>
+        <li>memeMoralist-&gt;wahnsinnige Kultist</li>
+        <li>memeMoralist-&gt;Kultführer</li>
+        <li>memeMoralist-&gt;stygische Prediger</li>
+        <li>memeMoralistGender-&gt;|M|Kultführer</li>
+        <li>memeMoralistComSuffix-&gt;kultist</li>
+        <li>memeMoralistComSuffix-&gt;kultführer</li>
+    </VME_Structure_ChthonianCult.generalRules.rulesStrings>
+    <!-- EN: eldritch -->
+    <VME_Structure_ChthonianCult.symbolPacks.0.theme>des Eldritchen</VME_Structure_ChthonianCult.symbolPacks.0.theme>
+    <!-- EN: eldritch -->
+    <VME_Structure_ChthonianCult.symbolPacks.0.adjective>eldritch</VME_Structure_ChthonianCult.symbolPacks.0.adjective>
+    <!-- EN: cultist -->
+    <VME_Structure_ChthonianCult.symbolPacks.0.member>Kultist</VME_Structure_ChthonianCult.symbolPacks.0.member>
+    <!-- EN: eschatologism -->
+    <VME_Structure_Eschatologism.label>Eschatologie</VME_Structure_Eschatologism.label>
+    <!-- EN: To be cursed to walk this earth is true torture, and whether by means of cataclysm, famine, or pestilence the departure of ones soul from their mortal coil should be celebrated. -->
+    <VME_Structure_Eschatologism.description>Dazu verflucht zu sein, auf dieser Welt zu wandeln, ist wahre Folter. Ob durch Katastrophe, Hungersnot oder Seuche: Wenn die Seele ihre sterbliche Hülle verlässt, sollte das gefeiert werden.</VME_Structure_Eschatologism.description>
+    <!-- EN: antechamber -->
+    <VME_Structure_Eschatologism.worshipRoomLabel>Vorkammer</VME_Structure_Eschatologism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;doomsday</li>
+        <li>memeAdjective-&gt;eschatological</li>
+        <li>memeAdjective-&gt;apocalyptic</li>
+        <li>memeAdjective-&gt;cataclysmic</li>
+        <li>memeAdjective-&gt;catastrophic</li>
+        <li>memeCreed-&gt;predictions</li>
+        <li>memeCreed-&gt;prophecies</li>
+        <li>memeCreed-&gt;auguries</li>
+        <li>memeLeaderNoun-&gt;cult leader</li>
+        <li>memeLeaderNoun-&gt;doombringer</li>
+        <li>memeLeaderAdjective-&gt;portentous</li>
+        <li>memeLeaderAdjective-&gt;oracular</li>
+        <li>memeLeaderAdjective-&gt;prescient</li>
+        <li>memeMoralist-&gt;doomsayer</li>
+        <li>memeMoralist-&gt;scaremonger</li>
+        <li>memeMoralist-&gt;harbinger of doom</li>
+    -->
+    <VME_Structure_Eschatologism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;endzeitlich</li>
+        <li>memeAdjective-&gt;eschatologisch</li>
+        <li>memeAdjective-&gt;apokalyptisch</li>
+        <li>memeAdjective-&gt;kataklysmisch</li>
+        <li>memeAdjective-&gt;katastrophal</li>
+        <li>memeCreed-&gt;Vorhersagen</li>
+        <li>memeCreed-&gt;Prophezeiungen</li>
+        <li>memeCreed-&gt;Weissagungen</li>
+        <li>memeCreedComSuffix-&gt;prophetie</li>
+        <li>memeCreedGender-&gt;|F|Prophetie</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|prophetie</li>
+        <li>memeLeaderNoun-&gt;Kultführer</li>
+        <li>memeLeaderNoun-&gt;Verderbensbringer</li>
+        <li>memeLeaderNounGender-&gt;|M|Kultführer</li>
+        <li>memeLeaderNounGender-&gt;|M|Verderbensbringer</li>
+        <li>memeLeaderNounComSuffix-&gt;bringer</li>
+        <li>memeLeaderPrefix-&gt;Endzeit</li>
+        <li>memeLeaderPrefix-&gt;Unheils</li>
+        <li>memeLeaderAdjective-&gt;unheilvoll</li>
+        <li>memeLeaderAdjective-&gt;orakelhaft</li>
+        <li>memeLeaderAdjective-&gt;vorausschauend</li>
+        <li>memeMoralist-&gt;Unheilsprophet</li>
+        <li>memeMoralist-&gt;Panikmacher</li>
+        <li>memeMoralist-&gt;Verderbensbote</li>
+        <li>memeMoralistGender-&gt;|M|Unheilsprophet</li>
+        <li>memeMoralistGender-&gt;|M|Panikmacher</li>
+        <li>memeMoralistGender-&gt;|M|Verderbensbote</li>
+        <li>memeMoralistComSuffix-&gt;prophet</li>
+        <li>memeMoralistComSuffix-&gt;bote</li>
+    </VME_Structure_Eschatologism.generalRules.rulesStrings>
+    <!-- EN: eschatologism -->
+    <VME_Structure_Eschatologism.symbolPacks.0.theme>der Eschatologie</VME_Structure_Eschatologism.symbolPacks.0.theme>
+    <!-- EN: eschatological -->
+    <VME_Structure_Eschatologism.symbolPacks.0.adjective>eschatologisch</VME_Structure_Eschatologism.symbolPacks.0.adjective>
+    <!-- EN: doomsday cultist -->
+    <VME_Structure_Eschatologism.symbolPacks.0.member>Endzeitkultist</VME_Structure_Eschatologism.symbolPacks.0.member>
+    <!-- EN: authoritarian -->
+    <VME_Structure_Authoritarianism.label>Autoritarismus</VME_Structure_Authoritarianism.label>
+    <!-- EN: Plurality only brings a false illusion of choice, and breeds discontent, rebellion and chaos. With an iron fist we will govern our people and bring prosperity to all. -->
+    <VME_Structure_Authoritarianism.description>Vielfalt bringt nur eine falsche Illusion von Wahlfreiheit und nährt Unzufriedenheit, Aufruhr und Chaos. Mit eiserner Faust werden wir unser Volk regieren und allen Wohlstand bringen.</VME_Structure_Authoritarianism.description>
+    <!-- EN: headquarters -->
+    <VME_Structure_Authoritarianism.worshipRoomLabel>Hauptquartier</VME_Structure_Authoritarianism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;firm</li>
+        <li>memeAdjective-&gt;oligarchic</li>
+        <li>memeAdjective-&gt;absolute</li>
+        <li>memeAdjective-&gt;uncompromising</li>
+        <li>memeAdjective-&gt;repressive</li>
+        <li>memeAdjective-&gt;iron-fisted</li>
+        <li>memeAdjective-&gt;populist</li>
+        <li>memeLeaderNoun-&gt;supreme leader</li>
+        <li>memeLeaderNoun-&gt;caudillo</li>
+        <li>memeLeaderNoun-&gt;chairman</li>
+        <li>memeLeaderNoun-&gt;duce</li>
+        <li>memeLeaderNoun-&gt;president for life</li>
+        <li>memeLeaderAdjective-&gt;stern</li>
+        <li>memeLeaderAdjective-&gt;patriot</li>
+        <li>memeLeaderAdjective-&gt;callous</li>
+        <li>memeLeaderAdjective-&gt;harsh</li>
+        <li>memeLeaderAdjective-&gt;implacable</li>
+        <li>memeLeaderAdjective-&gt;inexorable</li>
+        <li>memeMoralist-&gt;propagandist</li>
+        <li>memeMoralist-&gt;regime advocate</li>
+        <li>memeMoralist-&gt;campaigner</li>
+    -->
+    <VME_Structure_Authoritarianism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;standhaft</li>
+        <li>memeAdjective-&gt;oligarchisch</li>
+        <li>memeAdjective-&gt;absolut</li>
+        <li>memeAdjective-&gt;kompromisslos</li>
+        <li>memeAdjective-&gt;repressiv</li>
+        <li>memeAdjective-&gt;eisern</li>
+        <li>memeAdjective-&gt;populistisch</li>
+        <li>memeLeaderNoun-&gt;Oberste Führer</li>
+        <li>memeLeaderNoun-&gt;Caudillo</li>
+        <li>memeLeaderNoun-&gt;Vorsitzende</li>
+        <li>memeLeaderNoun-&gt;Duce</li>
+        <li>memeLeaderNoun-&gt;Präsident auf Lebenszeit</li>
+        <li>memeLeaderNounGender-&gt;|M|Caudillo</li>
+        <li>memeLeaderNounGender-&gt;|M|Vorsitzende</li>
+        <li>memeLeaderNounGender-&gt;|M|Duce</li>
+        <li>memeLeaderNounComSuffix-&gt;führer</li>
+        <li>memeLeaderNounComSuffix-&gt;vorsitzender</li>
+        <li>memeLeaderPrefix-&gt;Volks</li>
+        <li>memeLeaderPrefix-&gt;Staats</li>
+        <li>memeLeaderAdjective-&gt;streng</li>
+        <li>memeLeaderAdjective-&gt;patriotisch</li>
+        <li>memeLeaderAdjective-&gt;gefühllos</li>
+        <li>memeLeaderAdjective-&gt;hart</li>
+        <li>memeLeaderAdjective-&gt;unversöhnlich</li>
+        <li>memeLeaderAdjective-&gt;unerbittlich</li>
+        <li>memeMoralist-&gt;Propagandist</li>
+        <li>memeMoralist-&gt;Regimesprecher</li>
+        <li>memeMoralist-&gt;Agitator</li>
+        <li>memeMoralistGender-&gt;|M|Propagandist</li>
+        <li>memeMoralistGender-&gt;|M|Regimesprecher</li>
+        <li>memeMoralistGender-&gt;|M|Agitator</li>
+        <li>memeMoralistComSuffix-&gt;propagandist</li>
+        <li>memeMoralistComSuffix-&gt;agitator</li>
+    </VME_Structure_Authoritarianism.generalRules.rulesStrings>
+    <!-- EN: authoritarianism -->
+    <VME_Structure_Authoritarianism.symbolPacks.0.theme>des Autoritarismus</VME_Structure_Authoritarianism.symbolPacks.0.theme>
+    <!-- EN: authoritarian -->
+    <VME_Structure_Authoritarianism.symbolPacks.0.adjective>autoritär</VME_Structure_Authoritarianism.symbolPacks.0.adjective>
+    <!-- EN: citizen -->
+    <VME_Structure_Authoritarianism.symbolPacks.0.member>Bürger</VME_Structure_Authoritarianism.symbolPacks.0.member>
+    <!-- EN: cult of personality -->
+    <VME_Structure_CultOfPersonality.label>Personenkult</VME_Structure_CultOfPersonality.label>
+    <!-- EN: It is forbidden to question the crown of a king or queen, even the soil itself is undeserving to feel the touch of our leaders' divine feet. Our leader should want for nothing and through their grand design we will prosper. -->
+    <VME_Structure_CultOfPersonality.description>Es ist verboten, die Krone eines Königs oder einer Königin anzuzweifeln. Selbst der Boden ist es nicht wert, die Berührung der göttlichen Füße unserer Anführer zu spüren. Unseren Anführern soll es an nichts fehlen, und durch ihren großen Plan werden wir gedeihen.</VME_Structure_CultOfPersonality.description>
+    <!-- EN: chamber of the high one -->
+    <VME_Structure_CultOfPersonality.worshipRoomLabel>Kammer des Erhabenen</VME_Structure_CultOfPersonality.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;unified</li>
+        <li>memeAdjective-&gt;imperial</li>
+        <li>memeAdjective-&gt;kingly</li>
+        <li>memeAdjective-&gt;royal</li>
+        <li>memeAdjective-&gt;monarchal</li>
+        <li>memeAdjective-&gt;princely</li>
+        <li>memeAdjective-&gt;sovereign</li>
+        <li>memeCreed-&gt;laws</li>
+        <li>memeCreed-&gt;orders</li>
+        <li>memeCreed-&gt;divine will</li>
+        <li>memeLeaderNoun-&gt;god-emperor</li>
+        <li>memeLeaderNoun-&gt;emperor</li>
+        <li>memeLeaderNoun-&gt;king</li>
+        <li>memeLeaderNoun-&gt;dictator</li>
+        <li>memeLeaderAdjective-&gt;majestic</li>
+        <li>memeLeaderAdjective-&gt;loved</li>
+        <li>memeLeaderAdjective-&gt;adored</li>
+        <li>memeLeaderAdjective-&gt;annointed</li>
+        <li>memeMoralist-&gt;sycophant</li>
+        <li>memeMoralist-&gt;servant</li>
+        <li>memeMoralist-&gt;magistrate</li>
+    -->
+    <VME_Structure_CultOfPersonality.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;geeint</li>
+        <li>memeAdjective-&gt;imperial</li>
+        <li>memeAdjective-&gt;königlich</li>
+        <li>memeAdjective-&gt;monarchisch</li>
+        <li>memeAdjective-&gt;fürstlich</li>
+        <li>memeAdjective-&gt;souverän</li>
+        <li>memeAdjective-&gt;herrschaftlich</li>
+        <li>memeCreed-&gt;Gesetze</li>
+        <li>memeCreed-&gt;Befehle</li>
+        <li>memeCreed-&gt;göttlicher Wille</li>
+        <li>memeCreedComSuffix-&gt;gesetz</li>
+        <li>memeCreedComSuffix-&gt;wille</li>
+        <li>memeCreedGender-&gt;|N|Gesetz</li>
+        <li>memeCreedGender-&gt;|M|Wille</li>
+        <li>memeCreedGenderComSuffix-&gt;|N|gesetz</li>
+        <li>memeCreedGenderComSuffix-&gt;|M|wille</li>
+        <li>memeLeaderNoun-&gt;Gottkaiser</li>
+        <li>memeLeaderNoun-&gt;Kaiser</li>
+        <li>memeLeaderNoun-&gt;König</li>
+        <li>memeLeaderNoun-&gt;Diktator</li>
+        <li>memeLeaderNounGender-&gt;|M|Gottkaiser</li>
+        <li>memeLeaderNounGender-&gt;|M|Kaiser</li>
+        <li>memeLeaderNounGender-&gt;|M|König</li>
+        <li>memeLeaderNounGender-&gt;|M|Diktator</li>
+        <li>memeLeaderNounComSuffix-&gt;kaiser</li>
+        <li>memeLeaderNounComSuffix-&gt;könig</li>
+        <li>memeLeaderPrefix-&gt;Gott</li>
+        <li>memeLeaderPrefix-&gt;Hoch</li>
+        <li>memeLeaderAdjective-&gt;majestätisch</li>
+        <li>memeLeaderAdjective-&gt;geliebt</li>
+        <li>memeLeaderAdjective-&gt;angebetet</li>
+        <li>memeLeaderAdjective-&gt;gesalbt</li>
+        <li>memeMoralist-&gt;Speichellecker</li>
+        <li>memeMoralist-&gt;Diener</li>
+        <li>memeMoralist-&gt;Magistrat</li>
+        <li>memeMoralistGender-&gt;|M|Speichellecker</li>
+        <li>memeMoralistGender-&gt;|M|Diener</li>
+        <li>memeMoralistGender-&gt;|M|Magistrat</li>
+        <li>memeMoralistComSuffix-&gt;diener</li>
+        <li>memeMoralistComSuffix-&gt;magistrat</li>
+    </VME_Structure_CultOfPersonality.generalRules.rulesStrings>
+    <!-- EN: cult of personality -->
+    <VME_Structure_CultOfPersonality.symbolPacks.0.theme>des Personenkults</VME_Structure_CultOfPersonality.symbolPacks.0.theme>
+    <!-- EN: totalitarian -->
+    <VME_Structure_CultOfPersonality.symbolPacks.0.adjective>totalitär</VME_Structure_CultOfPersonality.symbolPacks.0.adjective>
+    <!-- EN: subject -->
+    <VME_Structure_CultOfPersonality.symbolPacks.0.member>Untertan</VME_Structure_CultOfPersonality.symbolPacks.0.member>
+    <!-- EN: pantheism -->
+    <VME_Structure_Pantheism.label>Pantheismus</VME_Structure_Pantheism.label>
+    <!-- EN: The Universe is God. There is no God but the combined substance, forces, and laws that are manifested in the existing universe. -->
+    <VME_Structure_Pantheism.description>Das Universum ist Gott. Es gibt keinen Gott außer der Gesamtheit von Substanz, Kräften und Gesetzen, die sich im bestehenden Universum zeigen.</VME_Structure_Pantheism.description>
+    <!-- EN: great hall -->
+    <VME_Structure_Pantheism.worshipRoomLabel>Große Halle</VME_Structure_Pantheism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;immanent</li>
+        <li>memeAdjective-&gt;divine</li>
+        <li>memeAdjective-&gt;all-encompassing</li>
+        <li>memeAdjective-&gt;transcendent</li>
+        <li>memeAdjective-&gt;infinite</li>
+        <li>memeAdjective-&gt;enlightened</li>
+        <li>memeLeaderNoun-&gt;guru</li>
+        <li>memeLeaderNoun-&gt;leader</li>
+        <li>memeLeaderNoun-&gt;prince</li>
+        <li>memeLeaderAdjective-&gt;calm</li>
+        <li>memeLeaderAdjective-&gt;meditating </li>
+        <li>memeLeaderAdjective-&gt;enlightened</li>
+        <li>memeMoralist-&gt;philosopher</li>
+        <li>memeMoralist-&gt;thinker</li>
+        <li>memeMoralist-&gt;spiritualist</li>
+    -->
+    <VME_Structure_Pantheism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;immanent</li>
+        <li>memeAdjective-&gt;göttlich</li>
+        <li>memeAdjective-&gt;allumfassend</li>
+        <li>memeAdjective-&gt;transzendent</li>
+        <li>memeAdjective-&gt;unendlich</li>
+        <li>memeAdjective-&gt;erleuchtet</li>
+        <li>memeLeaderNoun-&gt;Guru</li>
+        <li>memeLeaderNoun-&gt;Anführer</li>
+        <li>memeLeaderNoun-&gt;Prinz</li>
+        <li>memeLeaderNounGender-&gt;|M|Guru</li>
+        <li>memeLeaderNounGender-&gt;|M|Prinz</li>
+        <li>memeLeaderNounComSuffix-&gt;guru</li>
+        <li>memeLeaderNounComSuffix-&gt;prinz</li>
+        <li>memeLeaderPrefix-&gt;All</li>
+        <li>memeLeaderPrefix-&gt;Welten</li>
+        <li>memeLeaderAdjective-&gt;ruhig</li>
+        <li>memeLeaderAdjective-&gt;meditierend</li>
+        <li>memeLeaderAdjective-&gt;erleuchtet</li>
+        <li>memeMoralist-&gt;Philosoph</li>
+        <li>memeMoralist-&gt;Denker</li>
+        <li>memeMoralist-&gt;Spiritualist</li>
+        <li>memeMoralistGender-&gt;|M|Philosoph</li>
+        <li>memeMoralistGender-&gt;|M|Denker</li>
+        <li>memeMoralistGender-&gt;|M|Spiritualist</li>
+        <li>memeMoralistComSuffix-&gt;philosoph</li>
+        <li>memeMoralistComSuffix-&gt;denker</li>
+    </VME_Structure_Pantheism.generalRules.rulesStrings>
+    <!-- EN: pantheism -->
+    <VME_Structure_Pantheism.symbolPacks.0.theme>des Pantheismus</VME_Structure_Pantheism.symbolPacks.0.theme>
+    <!-- EN: pantheistic -->
+    <VME_Structure_Pantheism.symbolPacks.0.adjective>pantheistisch</VME_Structure_Pantheism.symbolPacks.0.adjective>
+    <!-- EN: pantheist -->
+    <VME_Structure_Pantheism.symbolPacks.0.member>Pantheist</VME_Structure_Pantheism.symbolPacks.0.member>
+    <!-- EN: omnism -->
+    <VME_Structure_Omnism.label>Omnismus</VME_Structure_Omnism.label>
+    <!-- EN: All creeds and beliefs have both truths and fabrications, a healthy mind will listen carefully and with scrutiny to what tenets say as well as what they choose not to say. -->
+    <VME_Structure_Omnism.description>Alle Glaubensrichtungen enthalten sowohl Wahrheiten als auch Erfindungen. Ein gesunder Geist hört genau und kritisch hin, was Lehrsätze sagen und was sie verschweigen.</VME_Structure_Omnism.description>
+    <!-- EN: temple -->
+    <VME_Structure_Omnism.worshipRoomLabel>Tempel</VME_Structure_Omnism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;universal</li>
+        <li>memeAdjective-&gt;reformed</li>
+        <li>memeAdjective-&gt;comprehensive</li>
+        <li>memeAdjective-&gt;ubiquitous</li>
+        <li>memeAdjective-&gt;all-inclusive</li>
+        <li>memeLeaderNoun-&gt;all-theist</li>
+        <li>memeLeaderNoun-&gt;trascendent one</li>
+        <li>memeLeaderAdjective-&gt;wise</li>
+        <li>memeLeaderAdjective-&gt;inclusive</li>
+        <li>memeMoralist-&gt;priest</li>
+        <li>memeMoralist-&gt;preacher</li>
+    -->
+    <VME_Structure_Omnism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;universell</li>
+        <li>memeAdjective-&gt;reformiert</li>
+        <li>memeAdjective-&gt;umfassend</li>
+        <li>memeAdjective-&gt;allgegenwärtig</li>
+        <li>memeAdjective-&gt;allumfassend</li>
+        <li>memeLeaderNoun-&gt;Alltheist</li>
+        <li>memeLeaderNoun-&gt;Transzendente</li>
+        <li>memeLeaderNounGender-&gt;|M|Alltheist</li>
+        <li>memeLeaderNounComSuffix-&gt;theist</li>
+        <li>memeLeaderPrefix-&gt;All</li>
+        <li>memeLeaderPrefix-&gt;Welt</li>
+        <li>memeLeaderAdjective-&gt;weise</li>
+        <li>memeLeaderAdjective-&gt;offen</li>
+        <li>memeMoralist-&gt;Priester</li>
+        <li>memeMoralist-&gt;Prediger</li>
+        <li>memeMoralistGender-&gt;|M|Priester</li>
+        <li>memeMoralistGender-&gt;|M|Prediger</li>
+        <li>memeMoralistComSuffix-&gt;priester</li>
+        <li>memeMoralistComSuffix-&gt;prediger</li>
+    </VME_Structure_Omnism.generalRules.rulesStrings>
+    <!-- EN: omnism -->
+    <VME_Structure_Omnism.symbolPacks.0.theme>des Omnismus</VME_Structure_Omnism.symbolPacks.0.theme>
+    <!-- EN: omnist -->
+    <VME_Structure_Omnism.symbolPacks.0.adjective>omnistisch</VME_Structure_Omnism.symbolPacks.0.adjective>
+    <!-- EN: believer -->
+    <VME_Structure_Omnism.symbolPacks.0.member>Omnist</VME_Structure_Omnism.symbolPacks.0.member>
+    <!-- EN: agnosticism -->
+    <VME_Structure_Agnosticism.label>Agnostizismus</VME_Structure_Agnosticism.label>
+    <!-- EN: The theory that any gods or all-powerful force watches or guides us down to trivialities is either asinine or incomprehensible by mere man, and equally so is the idea that all came from nothing. It is better to ignore such dogma and respect the freedom of those who find respite in such beliefs. -->
+    <VME_Structure_Agnosticism.description>Die Vorstellung, dass Götter oder eine allmächtige Kraft uns bis in alle Kleinigkeiten beobachten oder lenken, ist entweder albern oder für bloße Menschen unbegreiflich, und ebenso die Vorstellung, dass alles aus dem Nichts kam. Besser ist es, solche Dogmen beiseitezulassen und die Freiheit derer zu achten, die in solchem Glauben Trost finden.</VME_Structure_Agnosticism.description>
+    <!-- EN: symposium hall -->
+    <VME_Structure_Agnosticism.worshipRoomLabel>Symposiumssaal</VME_Structure_Agnosticism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;disbelieving</li>
+        <li>memeAdjective-&gt;godless</li>
+        <li>memeAdjective-&gt;irreligious</li>
+        <li>memeAdjective-&gt;nonreligious</li>
+        <li>memeAdjective-&gt;unbelieving</li>
+        <li>memeAdjective-&gt;secular</li>
+        <li>memeLeaderNoun-&gt;leader</li>
+        <li>memeLeaderNoun-&gt;freethinker</li>
+        <li>memeLeaderAdjective-&gt;secular</li>
+        <li>memeLeaderAdjective-&gt;worldly</li>
+        <li>memeLeaderAdjective-&gt;profane</li>
+        <li>memeMoralist-&gt;counselor</li>
+        <li>memeMoralist-&gt;ethicist</li>
+        <li>memeMoralist-&gt;moralist</li>
+        <li>memeMoralist-&gt;philosopher</li>
+        <li>memeMoralist-&gt;thinker</li>
+        <li>memeMoralist-&gt;academic</li>
+        <li>memeMoralist-&gt;sophist</li>
+    -->
+    <VME_Structure_Agnosticism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;ungläubig</li>
+        <li>memeAdjective-&gt;gottlos</li>
+        <li>memeAdjective-&gt;irreligiös</li>
+        <li>memeAdjective-&gt;nichtreligiös</li>
+        <li>memeAdjective-&gt;zweifelnd</li>
+        <li>memeAdjective-&gt;säkular</li>
+        <li>memeLeaderNoun-&gt;Anführer</li>
+        <li>memeLeaderNoun-&gt;Freidenker</li>
+        <li>memeLeaderNounGender-&gt;|M|Freidenker</li>
+        <li>memeLeaderNounComSuffix-&gt;denker</li>
+        <li>memeLeaderPrefix-&gt;Welt</li>
+        <li>memeLeaderPrefix-&gt;Vernunft</li>
+        <li>memeLeaderAdjective-&gt;säkular</li>
+        <li>memeLeaderAdjective-&gt;weltlich</li>
+        <li>memeLeaderAdjective-&gt;profan</li>
+        <li>memeMoralist-&gt;Berater</li>
+        <li>memeMoralist-&gt;Ethiker</li>
+        <li>memeMoralist-&gt;Moralist</li>
+        <li>memeMoralist-&gt;Philosoph</li>
+        <li>memeMoralist-&gt;Denker</li>
+        <li>memeMoralist-&gt;Akademiker</li>
+        <li>memeMoralist-&gt;Sophist</li>
+        <li>memeMoralistGender-&gt;|M|Berater</li>
+        <li>memeMoralistGender-&gt;|M|Ethiker</li>
+        <li>memeMoralistGender-&gt;|M|Philosoph</li>
+        <li>memeMoralistGender-&gt;|M|Sophist</li>
+        <li>memeMoralistComSuffix-&gt;berater</li>
+        <li>memeMoralistComSuffix-&gt;ethiker</li>
+        <li>memeMoralistComSuffix-&gt;denker</li>
+    </VME_Structure_Agnosticism.generalRules.rulesStrings>
+    <!-- EN: agnosticism -->
+    <VME_Structure_Agnosticism.symbolPacks.0.theme>des Agnostizismus</VME_Structure_Agnosticism.symbolPacks.0.theme>
+    <!-- EN: agnostic -->
+    <VME_Structure_Agnosticism.symbolPacks.0.adjective>agnostisch</VME_Structure_Agnosticism.symbolPacks.0.adjective>
+    <!-- EN: agnostic -->
+    <VME_Structure_Agnosticism.symbolPacks.0.member>Agnostiker</VME_Structure_Agnosticism.symbolPacks.0.member>
+    <!-- EN: secular spirituality -->
+    <VME_Structure_SecularSpirituality.label>Säkulare Spiritualität</VME_Structure_SecularSpirituality.label>
+    <!-- EN: Putting one’s faith in rituals, prayer or powers beyond only delays one’s personal growth. Enlightenment, happiness, and purpose can all be found from within and through any matter one feels is right. -->
+    <VME_Structure_SecularSpirituality.description>Wer sein Vertrauen in Rituale, Gebete oder höhere Mächte setzt, verzögert nur das eigene Wachstum. Erleuchtung, Glück und Sinn lassen sich im eigenen Inneren finden, auf jedem Weg, den man für richtig hält.</VME_Structure_SecularSpirituality.description>
+    <!-- EN: meditation room -->
+    <VME_Structure_SecularSpirituality.worshipRoomLabel>Meditationsraum</VME_Structure_SecularSpirituality.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;psychic</li>
+        <li>memeAdjective-&gt;intangible</li>
+        <li>memeAdjective-&gt;ethereal</li>
+        <li>memeAdjective-&gt;transcendent</li>
+        <li>memeLeaderNoun-&gt;mystic</li>
+        <li>memeLeaderNoun-&gt;visionary</li>
+        <li>memeLeaderAdjective-&gt;supernatural</li>
+        <li>memeLeaderAdjective-&gt;spiritual</li>
+        <li>memeLeaderAdjective-&gt;otherworldly</li>
+        <li>memeMoralist-&gt;yogi</li>
+        <li>memeMoralist-&gt;therapist</li>
+        <li>memeMoralist-&gt;meditation teacher</li>
+    -->
+    <VME_Structure_SecularSpirituality.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;psychisch</li>
+        <li>memeAdjective-&gt;immateriell</li>
+        <li>memeAdjective-&gt;ätherisch</li>
+        <li>memeAdjective-&gt;transzendent</li>
+        <li>memeLeaderNoun-&gt;Mystiker</li>
+        <li>memeLeaderNoun-&gt;Visionär</li>
+        <li>memeLeaderNounGender-&gt;|M|Mystiker</li>
+        <li>memeLeaderNounGender-&gt;|M|Visionär</li>
+        <li>memeLeaderNounComSuffix-&gt;mystiker</li>
+        <li>memeLeaderNounComSuffix-&gt;visionär</li>
+        <li>memeLeaderPrefix-&gt;Geist</li>
+        <li>memeLeaderPrefix-&gt;Seelen</li>
+        <li>memeLeaderAdjective-&gt;übernatürlich</li>
+        <li>memeLeaderAdjective-&gt;spirituell</li>
+        <li>memeLeaderAdjective-&gt;jenseitig</li>
+        <li>memeMoralist-&gt;Yogi</li>
+        <li>memeMoralist-&gt;Therapeut</li>
+        <li>memeMoralist-&gt;Meditationslehrer</li>
+        <li>memeMoralistGender-&gt;|M|Yogi</li>
+        <li>memeMoralistGender-&gt;|M|Therapeut</li>
+        <li>memeMoralistGender-&gt;|M|Meditationslehrer</li>
+        <li>memeMoralistComSuffix-&gt;therapeut</li>
+        <li>memeMoralistComSuffix-&gt;lehrer</li>
+    </VME_Structure_SecularSpirituality.generalRules.rulesStrings>
+    <!-- EN: secular spirituality -->
+    <VME_Structure_SecularSpirituality.symbolPacks.0.theme>der säkularen Spiritualität</VME_Structure_SecularSpirituality.symbolPacks.0.theme>
+    <!-- EN: secular -->
+    <VME_Structure_SecularSpirituality.symbolPacks.0.adjective>säkular</VME_Structure_SecularSpirituality.symbolPacks.0.adjective>
+    <!-- EN: spiritual person -->
+    <VME_Structure_SecularSpirituality.symbolPacks.0.member>Spiritualist</VME_Structure_SecularSpirituality.symbolPacks.0.member>
+    <!-- EN: shintaoist origin -->
+    <VME_Structure_Shintaoism.label>Shintaoistischer Ursprung</VME_Structure_Shintaoism.label>
+    <!-- EN: This ideoligion is a descendant of ancient Shinto and Taoism. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+    <VME_Structure_Shintaoism.description>Diese Ideologie stammt vom alten Shinto und Taoismus ab. Ihre Gebote mögen sich stark von denen vor Tausenden von Jahren unterscheiden, doch ihre Symbole sind ähnlich.</VME_Structure_Shintaoism.description>
+    <!-- EN: dàoguàn -->
+    <VME_Structure_Shintaoism.worshipRoomLabel>Dàoguàn</VME_Structure_Shintaoism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;balanced</li>
+        <li>memeAdjective-&gt;natural</li>
+        <li>memeAdjective-&gt;compassionate</li>
+        <li>memeAdjective-&gt;frugal</li>
+        <li>memeAdjective-&gt;humble</li>
+        <li>memeLeaderNoun-&gt;taoshih</li>
+        <li>memeLeaderNoun-&gt;master of the Tao</li>
+        <li>memeLeaderAdjective-&gt;spiritual</li>
+        <li>memeLeaderAdjective-&gt;serene</li>
+        <li>memeMoralist-&gt;shintaoist priest</li>
+    -->
+    <VME_Structure_Shintaoism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;ausgeglichen</li>
+        <li>memeAdjective-&gt;natürlich</li>
+        <li>memeAdjective-&gt;mitfühlend</li>
+        <li>memeAdjective-&gt;genügsam</li>
+        <li>memeAdjective-&gt;demütig</li>
+        <li>memeLeaderNoun-&gt;Taoshih</li>
+        <li>memeLeaderNoun-&gt;Meister des Tao</li>
+        <li>memeLeaderNounGender-&gt;|M|Taoshih</li>
+        <li>memeLeaderNounComSuffix-&gt;meister</li>
+        <li>memeLeaderPrefix-&gt;Tao</li>
+        <li>memeLeaderPrefix-&gt;Kami</li>
+        <li>memeLeaderAdjective-&gt;spirituell</li>
+        <li>memeLeaderAdjective-&gt;gelassen</li>
+        <li>memeMoralist-&gt;shintaoistische Priester</li>
+        <li>memeMoralist-&gt;Kannushi</li>
+        <li>memeMoralistGender-&gt;|M|Kannushi</li>
+        <li>memeMoralistComSuffix-&gt;priester</li>
+    </VME_Structure_Shintaoism.generalRules.rulesStrings>
+    <!-- EN: shintao -->
+    <VME_Structure_Shintaoism.symbolPacks.0.theme>des Shintao</VME_Structure_Shintaoism.symbolPacks.0.theme>
+    <!-- EN: shintaoist -->
+    <VME_Structure_Shintaoism.symbolPacks.0.adjective>shintaoistisch</VME_Structure_Shintaoism.symbolPacks.0.adjective>
+    <!-- EN: initiate -->
+    <VME_Structure_Shintaoism.symbolPacks.0.member>Initiand</VME_Structure_Shintaoism.symbolPacks.0.member>
+    <!-- EN: corporate origin -->
+    <VME_Structure_Corporate.label>Unternehmensursprung</VME_Structure_Corporate.label>
+    <!-- EN: No Gods or Kings should be worshipped, only man and his unslakable desire for wealth. Colonies should be managed like companies. -->
+    <VME_Structure_Corporate.description>Keine Götter oder Könige sollen verehrt werden, nur der Mensch und seine unstillbare Gier nach Reichtum. Kolonien sollen wie Unternehmen geführt werden.</VME_Structure_Corporate.description>
+    <!-- EN: office -->
+    <VME_Structure_Corporate.worshipRoomLabel>Büro</VME_Structure_Corporate.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;private</li>
+        <li>memeAdjective-&gt;profitable</li>
+        <li>memeAdjective-&gt;exploitative</li>
+        <li>memeAdjective-&gt;professional</li>
+        <li>memeAdjective-&gt;commercial</li>
+        <li>memeAdjective-&gt;lucrative</li>
+        <li>memeLeaderNoun-&gt;CEO</li>
+        <li>memeLeaderNoun-&gt;boss</li>
+        <li>memeLeaderNoun-&gt;superintendent</li>
+        <li>memeLeaderAdjective-&gt;ruthless</li>
+        <li>memeLeaderAdjective-&gt;talented</li>
+        <li>memeLeaderAdjective-&gt;entrepreneurial</li>
+        <li>memeMoralist-&gt;administrator</li>
+        <li>memeMoralist-&gt;executive</li>
+        <li>memeMoralist-&gt;manager</li>
+    -->
+    <VME_Structure_Corporate.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;privat</li>
+        <li>memeAdjective-&gt;profitabel</li>
+        <li>memeAdjective-&gt;ausbeuterisch</li>
+        <li>memeAdjective-&gt;professionell</li>
+        <li>memeAdjective-&gt;kommerziell</li>
+        <li>memeAdjective-&gt;lukrativ</li>
+        <li>memeLeaderNoun-&gt;CEO</li>
+        <li>memeLeaderNoun-&gt;Chef</li>
+        <li>memeLeaderNoun-&gt;Oberaufseher</li>
+        <li>memeLeaderNounGender-&gt;|M|CEO</li>
+        <li>memeLeaderNounGender-&gt;|M|Chef</li>
+        <li>memeLeaderNounGender-&gt;|M|Oberaufseher</li>
+        <li>memeLeaderNounComSuffix-&gt;chef</li>
+        <li>memeLeaderNounComSuffix-&gt;aufseher</li>
+        <li>memeLeaderPrefix-&gt;Konzern</li>
+        <li>memeLeaderPrefix-&gt;Vorstands</li>
+        <li>memeLeaderAdjective-&gt;rücksichtslos</li>
+        <li>memeLeaderAdjective-&gt;talentiert</li>
+        <li>memeLeaderAdjective-&gt;unternehmerisch</li>
+        <li>memeMoralist-&gt;Administrator</li>
+        <li>memeMoralist-&gt;Geschäftsführer</li>
+        <li>memeMoralist-&gt;Manager</li>
+        <li>memeMoralistGender-&gt;|M|Administrator</li>
+        <li>memeMoralistGender-&gt;|M|Geschäftsführer</li>
+        <li>memeMoralistGender-&gt;|M|Manager</li>
+        <li>memeMoralistComSuffix-&gt;manager</li>
+        <li>memeMoralistComSuffix-&gt;führer</li>
+    </VME_Structure_Corporate.generalRules.rulesStrings>
+    <!-- EN: corporation -->
+    <VME_Structure_Corporate.symbolPacks.0.theme>des Unternehmens</VME_Structure_Corporate.symbolPacks.0.theme>
+    <!-- EN: corporate -->
+    <VME_Structure_Corporate.symbolPacks.0.adjective>unternehmerisch</VME_Structure_Corporate.symbolPacks.0.adjective>
+    <!-- EN: employee -->
+    <VME_Structure_Corporate.symbolPacks.0.member>Angestellte</VME_Structure_Corporate.symbolPacks.0.member>
+</LanguageData>

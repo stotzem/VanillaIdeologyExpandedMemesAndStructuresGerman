@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: wrote a book -->
+    <VME_BookWriting_Exalted.stages.0.label>hat ein Buch geschrieben</VME_BookWriting_Exalted.stages.0.label>
+    <!-- EN: I did it! I am now a distinguished author. -->
+    <VME_BookWriting_Exalted.stages.0.description>Ich habe es geschafft! Ich bin jetzt ein angesehener Autor.</VME_BookWriting_Exalted.stages.0.description>
+    <!-- EN: distinguished author -->
+    <VME_BookWriting_Exalted_Know.stages.0.label>angesehener Autor</VME_BookWriting_Exalted_Know.stages.0.label>
+    <!-- EN: wrote a book -->
+    <VME_BookWriting_Disliked.stages.0.label>hat ein Buch geschrieben</VME_BookWriting_Disliked.stages.0.label>
+    <!-- EN: I had to write a book. Putting your thoughts to paper is sinful and disgusting. -->
+    <VME_BookWriting_Disliked.stages.0.description>Ich musste ein Buch schreiben. Seine Gedanken zu Papier zu bringen, ist sündig und widerlich.</VME_BookWriting_Disliked.stages.0.description>
+    <!-- EN: writer of thoughts -->
+    <VME_BookWriting_Disliked_Know.stages.0.label>schreibt Gedanken nieder</VME_BookWriting_Disliked_Know.stages.0.label>
+</LanguageData>

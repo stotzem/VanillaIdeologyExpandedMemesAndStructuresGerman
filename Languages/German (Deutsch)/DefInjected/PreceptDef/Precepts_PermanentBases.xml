@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: despised -->
+    <VME_PermanentBases_Despised.label>verachtet</VME_PermanentBases_Despised.label>
+    <!-- EN: Our home is only temporary, it's important to keep moving.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Farming yield: -10%.\n - Gathering yield: +40%.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - This precept will only work when using the vanilla game world system. Vehicles for example won't interact with it. Using other mods such as Caravan Adventure to leave the map won't work either. You need to use vanilla systems. -->
+    <VME_PermanentBases_Despised.description>Unser Zuhause ist nur vorübergehend. Es ist wichtig, in Bewegung zu bleiben.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Ernteertrag: -10%.\n - Sammelertrag: +40%.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Dieses Gebot funktioniert nur mit dem Weltkartensystem des Grundspiels. Fahrzeuge zum Beispiel werden nicht berücksichtigt, und das Verlassen der Karte mit anderen Mods wie Caravan Adventure funktioniert ebenfalls nicht. Du musst die Systeme des Grundspiels nutzen.</VME_PermanentBases_Despised.description>
+    <!-- EN: Wanderlust (15 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.0>Fernweh (15 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Wanderlust (16 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.1>Fernweh (16 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Wanderlust (17 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.2>Fernweh (17 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Wanderlust (20 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.3>Fernweh (20 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Wanderlust (30 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.4>Fernweh (30 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: Wanderlust (40 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.5>Fernweh (40 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.5>
+    <!-- EN: Wanderlust (50 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.6>Fernweh (50 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.6>
+    <!-- EN: Wanderlust (60 days) -->
+    <VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.7>Fernweh (60 Tage)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions.7>
+    <!-- EN: desired -->
+    <VME_PermanentBases_Desired.label>erwünscht</VME_PermanentBases_Desired.label>
+    <!-- EN: Our home should have many rooms and facilities, and we should never abandon it.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists gets mood penalties / bonuses depending on amount of buildings on the map. "Building" is a completely enclosed structure with at least 25 tiles size. -->
+    <VME_PermanentBases_Desired.description>Unser Zuhause sollte viele Räume und Einrichtungen haben, und wir sollten es niemals aufgeben.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten Stimmungsabzüge oder -boni abhängig von der Anzahl der Gebäude auf der Karte. Ein "Gebäude" ist eine vollständig umschlossene Struktur mit mindestens 25 Feldern.</VME_PermanentBases_Desired.description>
+    <!-- EN: Magnificent city (more than 20 buildings) -->
+    <VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.0>Prächtige Stadt (über 20 Gebäude)</VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Lots of beautiful buildings (less than 20 buildings) -->
+    <VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.1>Jede Menge schöne Gebäude (unter 20 Gebäude)</VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Many beautiful buildings (less than 15 buildings) -->
+    <VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.2>Viele schöne Gebäude (unter 15 Gebäude)</VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Burgeoning city (less than 10 buildings) -->
+    <VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.3>Aufstrebende Stadt (unter 10 Gebäude)</VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Not enough buildings (less than 5 buildings) -->
+    <VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.4>Zu wenige Gebäude (unter 5 Gebäude)</VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions.4>
+</LanguageData>

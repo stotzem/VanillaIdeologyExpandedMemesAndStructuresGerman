@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: fire keeper -->
+    <VME_IdeoRole_FireKeeper.label>Feuerhüter</VME_IdeoRole_FireKeeper.label>
+    <!-- EN: A keeper of sacred flame whose primary job is to control pyres, bonfires, and kilns. Respected unanimously by their disciples, they have no qualms extinguishing fires and followers will respect their decisions to do so. All Firekeepers possess the ability to ignite flame sources and cause an explosion. -->
+    <VME_IdeoRole_FireKeeper.description>Ein Hüter der heiligen Flamme, dessen Hauptaufgabe darin besteht, Scheiterhaufen, Freudenfeuer und Brennöfen zu beaufsichtigen. Von den Jüngern einhellig geachtet, hat er keine Skrupel, Feuer zu löschen, und die Anhänger respektieren diese Entscheidung. Alle Feuerhüter können Feuerquellen entzünden und eine Explosion auslösen.</VME_IdeoRole_FireKeeper.description>
+</LanguageData>

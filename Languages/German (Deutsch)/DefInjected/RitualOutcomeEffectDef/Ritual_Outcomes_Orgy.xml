@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Every participant will get a "got some lovin'" memory, but the negative effects of a bad quality orgy will be much more severe than usual. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.\nNote that all participants must be consenting adults. If the moral guide is not an adult the ritual will appear as blocked. -->
+    <VME_OrgyRitualOutcome.description>Jeder Teilnehmer erhält die Erinnerung "hatte Liebe", aber die negativen Folgen einer schlechten Orgie sind deutlich schwerer als sonst. Je nach Qualität des Rituals erhalten die Teilnehmer für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.\nAlle Teilnehmer müssen einverstandene Erwachsene sein. Ist der moralische Führer nicht erwachsen, wird das Ritual als blockiert angezeigt.</VME_OrgyRitualOutcome.description>
+    <!-- EN: orgy organizer present -->
+    <VME_OrgyRitualOutcome.comps.0.label>Orgienorganisator anwesend</VME_OrgyRitualOutcome.comps.0.label>
+    <!-- EN: room impressiveness -->
+    <VME_OrgyRitualOutcome.comps.1.label>Raumeindruck</VME_OrgyRitualOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <VME_OrgyRitualOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</VME_OrgyRitualOutcome.comps.2.label>
+    <!-- EN: organizer's social impact -->
+    <VME_OrgyRitualOutcome.comps.2.labelAbstract>Sozialer Eindruck des Organisators</VME_OrgyRitualOutcome.comps.2.labelAbstract>
+    <!-- EN: participant count -->
+    <VME_OrgyRitualOutcome.comps.3.label>Teilnehmerzahl</VME_OrgyRitualOutcome.comps.3.label>
+    <!-- EN: Grotesque -->
+    <VME_OrgyRitualOutcome.outcomeChances.0.label>Grotesk</VME_OrgyRitualOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was grotesque! When you think of an orgy, you tend to imagine attractive people. This was... the entire opposite. The mental images will take a while to go away. -->
+    <VME_OrgyRitualOutcome.outcomeChances.0.description>Das Ritual '{0}' war grotesk! Bei einer Orgie stellt man sich meist attraktive Menschen vor. Das hier war ... das genaue Gegenteil. Diese Bilder wird man so schnell nicht los.</VME_OrgyRitualOutcome.outcomeChances.0.description>
+    <!-- EN: Awkward -->
+    <VME_OrgyRitualOutcome.outcomeChances.1.label>Peinlich</VME_OrgyRitualOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was awkward. Everyone sat around not knowing exactly what to do, naked bodies laying everywhere. Quite disappointing. -->
+    <VME_OrgyRitualOutcome.outcomeChances.1.description>Das Ritual '{0}' war peinlich. Alle saßen herum und wussten nicht recht, was sie tun sollten, überall lagen nackte Körper. Ziemlich enttäuschend.</VME_OrgyRitualOutcome.outcomeChances.1.description>
+    <!-- EN: Sexy -->
+    <VME_OrgyRitualOutcome.outcomeChances.2.label>Heiß</VME_OrgyRitualOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was very sexy. We gave ourselves to each other in a communal expression of our deepest passions. -->
+    <VME_OrgyRitualOutcome.outcomeChances.2.description>Das Ritual '{0}' war sehr heiß. Wir haben uns einander hingegeben, ein gemeinsamer Ausdruck unserer tiefsten Leidenschaften.</VME_OrgyRitualOutcome.outcomeChances.2.description>
+    <!-- EN: Exhilarating -->
+    <VME_OrgyRitualOutcome.outcomeChances.3.label>Berauschend</VME_OrgyRitualOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was exhilarating! We all donned our high-society masquerade masks and uncovered our bodies. A barrage of ecstasy unlike no other made our bodies tremble with barely concealed excitement. -->
+    <VME_OrgyRitualOutcome.outcomeChances.3.description>Das Ritual '{0}' war berauschend! Wir alle setzten unsere vornehmen Maskenballmasken auf und entblößten unsere Körper. Eine Flut der Ekstase wie keine andere ließ unsere Körper vor kaum verhohlener Erregung erbeben.</VME_OrgyRitualOutcome.outcomeChances.3.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: darklight -->
+    <VME_Darklight_NormalPreferred_Darklight.stages.0.label>Dunkellicht</VME_Darklight_NormalPreferred_Darklight.stages.0.label>
+    <!-- EN: Darklight is unnatural. -->
+    <VME_Darklight_NormalPreferred_Darklight.stages.0.description>Dunkellicht ist unnatürlich.</VME_Darklight_NormalPreferred_Darklight.stages.0.description>
+    <!-- EN: despised darkness -->
+    <VME_Darklight_DislikeDarkness.stages.0.label>verachtete Dunkelheit</VME_Darklight_DislikeDarkness.stages.0.label>
+    <!-- EN: Darkness is unnatural and disgusting. -->
+    <VME_Darklight_DislikeDarkness.stages.0.description>Dunkelheit ist unnatürlich und widerlich.</VME_Darklight_DislikeDarkness.stages.0.description>
+</LanguageData>

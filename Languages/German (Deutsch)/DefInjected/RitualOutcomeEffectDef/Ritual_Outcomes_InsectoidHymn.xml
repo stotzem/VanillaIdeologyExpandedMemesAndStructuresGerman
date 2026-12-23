@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <VME_InsectoidHymnRitualOutcome.description>Je nach Qualität des Rituals erhalten die Teilnehmer für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.</VME_InsectoidHymnRitualOutcome.description>
+    <!-- EN: chanter present -->
+    <VME_InsectoidHymnRitualOutcome.comps.0.label>Vorsänger anwesend</VME_InsectoidHymnRitualOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <VME_InsectoidHymnRitualOutcome.comps.1.label>Teilnehmerzahl</VME_InsectoidHymnRitualOutcome.comps.1.label>
+    <!-- EN: room impressiveness -->
+    <VME_InsectoidHymnRitualOutcome.comps.2.label>Raumeindruck</VME_InsectoidHymnRitualOutcome.comps.2.label>
+    <!-- EN: Uninteresting -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.0.label>Uninteressant</VME_InsectoidHymnRitualOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was incredibly uninteresting. Yeah, yeah, insects are cool. Bah.\n\nThe ritual had no effect over the insectoid herder's nest building ability. -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.0.description>Das Ritual '{0}' war unglaublich uninteressant. Ja, ja, Insekten sind toll. Pah.\n\nDas Ritual hatte keine Wirkung auf die Nestbau-Fähigkeit des Insektoidenhirten.</VME_InsectoidHymnRitualOutcome.outcomeChances.0.description>
+    <!-- EN: Awkward -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.1.label>Peinlich</VME_InsectoidHymnRitualOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was awkward. The speech was repetitive, and it did nothing to convince us of the divinity of our beloved insects.\n\nThe ritual had no effect over the insectoid herder's nest building ability. -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.1.description>Das Ritual '{0}' war peinlich. Die Rede wiederholte sich ständig und hat uns keineswegs von der Göttlichkeit unserer geliebten Insekten überzeugt.\n\nDas Ritual hatte keine Wirkung auf die Nestbau-Fähigkeit des Insektoidenhirten.</VME_InsectoidHymnRitualOutcome.outcomeChances.1.description>
+    <!-- EN: Rousing -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.2.label>Mitreißend</VME_InsectoidHymnRitualOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was very rousing. The chanter showed impressing skill and the hymn appropriately extolled the virtues of our way of life.\n\nThe ritual refreshed the cooldown of the insectoid herder's nest building ability. -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.2.description>Das Ritual '{0}' war sehr mitreißend. Der Vorsänger zeigte beeindruckendes Können, und die Hymne pries die Tugenden unserer Lebensweise angemessen.\n\nDas Ritual hat die Abklingzeit der Nestbau-Fähigkeit des Insektoidenhirten zurückgesetzt.</VME_InsectoidHymnRitualOutcome.outcomeChances.2.description>
+    <!-- EN: Entrancing -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.3.label>Betörend</VME_InsectoidHymnRitualOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was entrancing! We can still hear the mesmerizing words of the hymn, like a myriad insectile legs crawling all over our bodies.\n\nThe ritual refreshed the cooldown of the insectoid herder's nest building ability.\n\nThe ritual also made any insectoids that were assaulting the colony flee. -->
+    <VME_InsectoidHymnRitualOutcome.outcomeChances.3.description>Das Ritual '{0}' war betörend! Wir hören noch immer die hypnotischen Worte der Hymne, wie unzählige Insektenbeine, die über unsere Körper krabbeln.\n\nDas Ritual hat die Abklingzeit der Nestbau-Fähigkeit des Insektoidenhirten zurückgesetzt.\n\nAußerdem sind alle Insektoiden geflohen, die die Kolonie angegriffen haben.</VME_InsectoidHymnRitualOutcome.outcomeChances.3.description>
+</LanguageData>

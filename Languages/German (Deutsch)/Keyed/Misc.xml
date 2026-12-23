@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Ideoligions -->
+	<!-- Stat explanation labels: the code appends ": x<percent>". -->
+	<VME_Automation>Gebot Automatisierungseffizienz: erhöht</VME_Automation>
+	<VME_AutomationDecreased>Gebot Automatisierungseffizienz: verringert</VME_AutomationDecreased>
+	<VME_AutomationManual>Gebot Herstellungsgeschwindigkeit: langsamer bei Handarbeit</VME_AutomationManual>
+	<VME_AutomationManualFaster>Gebot Herstellungsgeschwindigkeit: schneller bei Handarbeit</VME_AutomationManualFaster>
+	<VME_MeditationSpotExtra>Gebot Meditation: erlesen</VME_MeditationSpotExtra>
+	<VME_ExtraJoyGain>Gebot Entspannung: geliebt</VME_ExtraJoyGain>
+	<VME_ExtraPatissierCooking>Rolle Konditor</VME_ExtraPatissierCooking>
+	<VME_ExtraCertaintyLoss>Eldritche Verderbnis zu niedrig</VME_ExtraCertaintyLoss>
+	<VME_NullCertaintyLoss>Eldritche Verderbnis</VME_NullCertaintyLoss>
+	<VME_PawnMustBeSuicidal>{0} hegt keine Selbstmordgedanken!</VME_PawnMustBeSuicidal>
+	<VME_PawnMustBeBestMelee>{0} muss der beste Nahkämpfer der Kolonie sein!</VME_PawnMustBeBestMelee>
+	<VME_RitualTargetDivineTheStarsInfo>Ein nicht überdachter Ritualplatz bei Nacht. Der Platz muss unüberdacht sein, mit mindestens 25 nicht überdachten Feldern in der Umgebung.</VME_RitualTargetDivineTheStarsInfo>
+	<VME_WickerManInfo>Ein gebauter Weidenmann.</VME_WickerManInfo>
+	<VME_CantStartWickerManRitual>Du brauchst einen Gefangenen, um das Ritual Weidenmannverbrennung zu beginnen.</VME_CantStartWickerManRitual>
+	<VME_MessageRitualRoleMustBeSlave>Teilnehmer muss ein Sklave sein.</VME_MessageRitualRoleMustBeSlave>
+	<VME_NeedsAdults>Organisator und Teilnehmer müssen einverstandene Erwachsene sein.</VME_NeedsAdults>
+
+	<VME_AbilityDisabledNoWickerMan>Kein erreichbarer Weidenmann.</VME_AbilityDisabledNoWickerMan>	
+	<VME_AbilityNeedsATurret>Diese Fähigkeit muss auf ein Geschütz oder einen Mechanoiden gerichtet werden.</VME_AbilityNeedsATurret>
+	<VME_AbilityNeedsInsect>Diese Fähigkeit muss auf einen wilden oder feindlichen Insektoiden gerichtet werden.</VME_AbilityNeedsInsect>
+	<VME_AbilityNeedsRoof>Diese Fähigkeit muss auf ein freies Feld unter Bergdach gerichtet werden.</VME_AbilityNeedsRoof>
+	<VME_AbilityNeedsSpotEmpty>Diese Fähigkeit muss auf ein freies Feld gerichtet werden.</VME_AbilityNeedsSpotEmpty>
+	<VME_AbilityNeedsMeal>Diese Fähigkeit muss auf Nahrung gerichtet werden, die als Mahlzeit gilt.</VME_AbilityNeedsMeal>
+	<VME_AbilityCaravanWillArrive>Eine Handelskarawane wurde von deiner Siedlung angelockt und trifft in etwa einem Tag ein.</VME_AbilityCaravanWillArrive>	
+	<VME_AbilityAlreadyADessert>Die Mahlzeit ist bereits ein Dessert. Diese Fähigkeit muss auf eine Mahlzeit gerichtet werden, die kein Dessert ist.</VME_AbilityAlreadyADessert>
+	<VME_AbilityNeedsAColonist>Diese Fähigkeit muss auf einen freien Kolonisten gerichtet werden.</VME_AbilityNeedsAColonist>
+	<VME_AbilityNeedsCorpse>Diese Fähigkeit muss auf eine frische humanoide Leiche gerichtet werden.</VME_AbilityNeedsCorpse>
+	<VME_AbilityNeedsOrganPostMortemPrecept>Der Ideologie von {0} fehlt das Gebot Organnutzung: post mortem. Ohne dieses Gebot kann die Fähigkeit nicht eingesetzt werden.</VME_AbilityNeedsOrganPostMortemPrecept>
+
+	<VME_DeconstructBuildingLabel>Gebäude abbauen</VME_DeconstructBuildingLabel>
+	<VME_DeconstructBuildingDesc>Baue ein Schrottgebäude ab, um es versetzen und wieder aufbauen zu können. Es lässt sich per Karawane von einer Karte abtransportieren, was "Schrottexpeditionen" möglich macht.</VME_DeconstructBuildingDesc>
+	<VME_CancelDeconstructBuildingLabel>Gebäudeabbau abbrechen</VME_CancelDeconstructBuildingLabel>
+	<VME_CancelDeconstructBuildingDesc>Gebäudeabbau abbrechen</VME_CancelDeconstructBuildingDesc>
+	<VME_BreakCorruption>Letzter Tropfen: kosmischer Horror</VME_BreakCorruption>
+	<VME_NeedsWater>Muss auf begehbarem Wasser gebaut werden.</VME_NeedsWater>
+	<VME_NeedsDistance>Fischfallen müssen mindestens 10 Felder voneinander entfernt gebaut werden.</VME_NeedsDistance>
+	<VME_SmallFishTrapDescriptionInspect>Diese Fischfalle kann kleine Fische fangen:</VME_SmallFishTrapDescriptionInspect>
+	<VME_SmallFishCaughtIn>Nächster kleiner Fisch gefangen in</VME_SmallFishCaughtIn>
+	<VME_MediumFishTrapDescriptionInspect>Diese Fischfalle kann mittelgroße Fische fangen:</VME_MediumFishTrapDescriptionInspect>
+	<VME_MediumFishCaughtIn>Nächster mittelgroßer Fisch gefangen in</VME_MediumFishCaughtIn>
+	<VME_LargeFishTrapDescriptionInspect>Diese Fischfalle kann große Fische fangen:</VME_LargeFishTrapDescriptionInspect>
+	<VME_LargeFishCaughtIn>Nächster großer Fisch gefangen in</VME_LargeFishCaughtIn>
+	<VME_UsesLeftUntilItBreaks>Fänge bis zum Kaputtgehen: {0}</VME_UsesLeftUntilItBreaks>
+	<VME_PawnMustBeAnAdult>Nur Erwachsene können an diesem Ritual teilnehmen</VME_PawnMustBeAnAdult>
+	<VME_Maintenance>Pflege des Insektennests: {0} %</VME_Maintenance>
+	<VME_MaintenanceNeeded>Pflege nötig. Fällt sie auf 0 %, wird das Nest zerstört.</VME_MaintenanceNeeded>
+	<VME_NotTheQueen>Dieser gigantische Insektoid ist gegen diese Fähigkeit immun</VME_NotTheQueen>
+	<VME_NoValidPartySpot>Es wurde kein gültiger Partyplatz gefunden, oder der Organisator war nicht verfügbar.</VME_NoValidPartySpot>
+	<VME_CantStartRitualNoConvertee>Du brauchst einen einigermaßen gesunden Gefangenen, um das Ritual zu beginnen</VME_CantStartRitualNoConvertee>
+	<VME_ViolentOutcome>Leider wollte {0} unsere vernünftige Lebensweise nicht einsehen und wurde geopfert.</VME_ViolentOutcome>
+	<VME_NonViolentOutcome>{0} hat unsere vernünftige Lebensweise eingesehen und ist zu unserer Ideologie übergetreten.</VME_NonViolentOutcome>
+	<VME_RitualNeedsNightOrDarkness>Das Ritual muss nachts stattfinden oder unter Bedingungen, die das Licht überall unter 50 % senken (Sonnenfinsternisse zählen nicht).</VME_RitualNeedsNightOrDarkness>
+	<VME_RitualNeedsClearWeather>Das Ritual muss nachts und bei klarem Wetter stattfinden.</VME_RitualNeedsClearWeather>
+	<VME_BonfireDyingIn>Freudenfeuer bei {0} % Stärke</VME_BonfireDyingIn>
+	<VEM_HighCorruption>Hohe Verderbnis</VEM_HighCorruption>
+	<VEM_HighCorruptionDesc>Bei diesen Personen ist das Bedürfnis Verderbnis zu hoch (über 90 %). Erreicht es 100 %, erleiden sie einen extremen Nervenzusammenbruch:\n\n{0}</VEM_HighCorruptionDesc>
+	<VEM_LowCorruption>Niedrige Verderbnis</VEM_LowCorruption>
+	<VEM_LowCorruptionDesc>Bei diesen Personen ist das Bedürfnis Verderbnis zu niedrig (unter 10 %). Erreicht es 0 %, lassen sie sich leicht zu einer anderen Ideologie bekehren. Baue Obelisken, um ihre Verderbnis zu erhalten, oder führe Beschwörungsrituale durch, um sie um 10 % zu erhöhen:\n\n{0}</VEM_LowCorruptionDesc>
+	<VME_MessageJunkChunkDrop>Brocken uralten Weltraumschrotts sind in der Nähe eingeschlagen. Du kannst sie abbauen und versetzen, um deinen Schrottplatz zu errichten.\n\nDieses Ereignis tritt auf, wenn einer deiner Kolonisten einer Ideologie mit der Glaubensgrundlage Schrottsammler folgt.</VME_MessageJunkChunkDrop>
+	<VME_MessageRitualRoleMustBeCapableOfSocial>Kolonist muss sprechen können</VME_MessageRitualRoleMustBeCapableOfSocial>
+	<VME_NeedsExaltedPriesthood>Ritual erfordert die Glaubensgrundlage erhabene Priesterschaft</VME_NeedsExaltedPriesthood>
+	<VME_HeirChange>Erbe geändert</VME_HeirChange>
+	<VME_HeirChangeDesc>Aufgrund des Adelserbrechts wurde {1} automatisch als Erbe von {0} bestimmt.</VME_HeirChangeDesc>
+	<VME_CheapTradingFair>In Lagerplätzen in der Nähe einer Handelsbake müssen 200 Silber liegen, damit die Messe nicht als "knauserig" gilt</VME_CheapTradingFair>
+	
+	
+	<!-- Mod options -->
+	
+	<VME_Reset>Zurücksetzen</VME_Reset>
+	<VME_Meme>max. Glaubensgrundlagen</VME_Meme>
+	<VME_Ritual>max. Rituale</VME_Ritual>
+	<VME_Styles>max. Stile</VME_Styles>
+	<VME_Relics>max. Reliquien</VME_Relics>
+	<VME_Buildings>max. Gebäude</VME_Buildings>
+	<VME_MemeAmount>Höchstzahl erlaubter Glaubensgrundlagen (Standard: 4)</VME_MemeAmount>
+	<VME_MemeAmountTooltip>Höchstzahl erlaubter Glaubensgrundlagen. Gilt nur für Ideologien des Spielers.</VME_MemeAmountTooltip>
+	<VME_RitualAmount>Höchstzahl erlaubter Rituale, die nicht an Glaubensgrundlagen gebunden sind (Standard: 6)</VME_RitualAmount>
+	<VME_RitualAmountTooltip>Höchstzahl erlaubter Rituale, die nicht an Glaubensgrundlagen gebunden sind. Rituale, die eine Glaubensgrundlage vorschreibt, zählen MEISTENS nicht zu diesem Limit, Ausnahmen sind aber möglich.</VME_RitualAmountTooltip>
+	<VME_StylesAmount>Höchstzahl erlaubter visueller Stile einer Ideologie (Standard: 3)</VME_StylesAmount>
+	<VME_StylesAmountTooltip>Höchstzahl erlaubter visueller Stile einer Ideologie. Die Mod setzt diesen Wert anfangs auf 5 statt der 3 des Grundspiels, weil sie ziemlich viele Stile hinzufügt.</VME_StylesAmountTooltip>
+	<VME_RelicsAmount>Höchstzahl erlaubter Reliquien einer Ideologie (Standard: 3)</VME_RelicsAmount>
+	<VME_RelicsAmountTooltip>Höchstzahl erlaubter Reliquien einer Ideologie</VME_RelicsAmountTooltip>
+	<VME_BuildingsAmount>Höchstzahl erlaubter Gebäude einer Ideologie (Standard: 2)</VME_BuildingsAmount>
+	<VME_BuildingsAmountTooltip>Höchstzahl erlaubter Gebäude einer Ideologie. Dazu zählen Altäre, Piktogramme und Ähnliches, nicht aber Gebäude, die durch Glaubensgrundlagen hinzukommen.</VME_BuildingsAmountTooltip>
+	<VME_AllowHighImpactMemesForFluidIdeos>Glaubensgrundlagen mit hoher Auswirkung für fluide Ideologien erlauben</VME_AllowHighImpactMemesForFluidIdeos>
+	<VME_AllowHighImpactMemesForFluidIdeos_Tooltip>Standardmäßig kannst du bei fluiden Ideologien nur eine Glaubensgrundlage mit Auswirkung 1 oder 2 wählen, Glaubensgrundlagen mit Auswirkung 3 sind gesperrt. Mit dieser Option sind auch Glaubensgrundlagen mit Auswirkung 3 verfügbar.</VME_AllowHighImpactMemesForFluidIdeos_Tooltip>
+
+
+    <VFEAncients.MessageNoWardenCapableOfRecruitment>Kein Wärter ist zu dieser Anwerbung fähig.</VFEAncients.MessageNoWardenCapableOfRecruitment>
+    <VFEAncients.InterrogationSuccess>Verhör erfolgreich</VFEAncients.InterrogationSuccess>
+    <VFEAncients.InterrogationSuccessDetail>{0} hat {1} erfolgreich verhört und dabei den Standort von {2} erfahren.</VFEAncients.InterrogationSuccessDetail>
+    <VFEAncients.InterrogationFailure>Verhör fehlgeschlagen!</VFEAncients.InterrogationFailure>
+
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: traveled the world (less than 5 days ago) -->
+    <VME_Travel_Desired.stages.0.label>die Welt bereist (vor weniger als 5 Tagen)</VME_Travel_Desired.stages.0.label>
+    <!-- EN: There is nothing as exciting as seeing what the world has to offer. -->
+    <VME_Travel_Desired.stages.0.description>Nichts ist so aufregend, wie zu sehen, was die Welt zu bieten hat.</VME_Travel_Desired.stages.0.description>
+    <!-- EN: traveled the world (less than 10 days ago) -->
+    <VME_Travel_Desired.stages.1.label>die Welt bereist (vor weniger als 10 Tagen)</VME_Travel_Desired.stages.1.label>
+    <!-- EN: Travelling is amazing. The memories of my last travels are still fresh in my mind. -->
+    <VME_Travel_Desired.stages.1.description>Reisen ist großartig. Die Erinnerungen an meine letzte Reise sind noch frisch.</VME_Travel_Desired.stages.1.description>
+    <!-- EN: traveled the world (less than 15 days ago) -->
+    <VME_Travel_Desired.stages.2.label>die Welt bereist (vor weniger als 15 Tagen)</VME_Travel_Desired.stages.2.label>
+    <!-- EN: It's a while since I traveled, it was lovely. -->
+    <VME_Travel_Desired.stages.2.description>Meine letzte Reise ist eine Weile her. Sie war wunderschön.</VME_Travel_Desired.stages.2.description>
+    <!-- EN: traveled the world (less than 60 days ago) -->
+    <VME_Travel_Desired.stages.3.label>die Welt bereist (vor weniger als 60 Tagen)</VME_Travel_Desired.stages.3.label>
+    <!-- EN: It's been a year since I last traveled, good times. -->
+    <VME_Travel_Desired.stages.3.description>Meine letzte Reise ist ein Jahr her. Schöne Zeiten.</VME_Travel_Desired.stages.3.description>
+    <!-- EN: had to leave the colony (less than 5 days ago) -->
+    <VME_Travel_Despised.stages.0.label>musste die Kolonie verlassen (vor weniger als 5 Tagen)</VME_Travel_Despised.stages.0.label>
+    <!-- EN: I despise travelling, leaving the colony is awful. -->
+    <VME_Travel_Despised.stages.0.description>Ich verabscheue Reisen. Die Kolonie zu verlassen, ist furchtbar.</VME_Travel_Despised.stages.0.description>
+    <!-- EN: had to leave the colony (less than 10 days ago) -->
+    <VME_Travel_Despised.stages.1.label>musste die Kolonie verlassen (vor weniger als 10 Tagen)</VME_Travel_Despised.stages.1.label>
+    <!-- EN: I despise travelling, last time was terrible. -->
+    <VME_Travel_Despised.stages.1.description>Ich verabscheue Reisen. Das letzte Mal war schrecklich.</VME_Travel_Despised.stages.1.description>
+    <!-- EN: had to leave the colony (less than 15 days ago) -->
+    <VME_Travel_Despised.stages.2.label>musste die Kolonie verlassen (vor weniger als 15 Tagen)</VME_Travel_Despised.stages.2.label>
+    <!-- EN: I despise travelling, last time was unpleasant. -->
+    <VME_Travel_Despised.stages.2.description>Ich verabscheue Reisen. Das letzte Mal war unangenehm.</VME_Travel_Despised.stages.2.description>
+    <!-- EN: had to leave the colony (less than 60 days ago) -->
+    <VME_Travel_Despised.stages.3.label>musste die Kolonie verlassen (vor weniger als 60 Tagen)</VME_Travel_Despised.stages.3.label>
+    <!-- EN: I had to leave the colony a year ago, it sucked. -->
+    <VME_Travel_Despised.stages.3.description>Vor einem Jahr musste ich die Kolonie verlassen. Das war mies.</VME_Travel_Despised.stages.3.description>
+</LanguageData>

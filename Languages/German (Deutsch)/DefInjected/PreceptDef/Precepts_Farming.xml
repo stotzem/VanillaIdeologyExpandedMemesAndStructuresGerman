@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: high -->
+    <VME_FarmingYield_High.label>hoch</VME_FarmingYield_High.label>
+    <!-- EN: Woodcutting is so important that we do it with great focus and respect, and we get more resources because of that.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Farming yield: +10%. -->
+    <VME_FarmingYield_High.description>Der Ackerbau ist so wichtig, dass wir ihn mit großer Hingabe und Achtung betreiben und dadurch mehr ernten.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Ernteertrag: +10%.</VME_FarmingYield_High.description>
+</LanguageData>

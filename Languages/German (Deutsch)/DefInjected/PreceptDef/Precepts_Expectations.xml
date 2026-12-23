@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: high -->
+    <VME_Expectations_High.label>hoch</VME_Expectations_High.label>
+    <!-- EN: It's important to live good life on the rimworlds and relax from time to time.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Expectations increased by 1 for everyone in the colony, except elite and supreme, which are unaffected for balance reasons. -->
+    <VME_Expectations_High.description>Es ist wichtig, auf den Randwelten ein gutes Leben zu führen und sich ab und zu zu entspannen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Erwartungen aller in der Kolonie steigen um 1 Stufe. Aus Gründen der Balance bleiben die Rollenerwartungen (Elite und höher) unverändert.</VME_Expectations_High.description>
+    <!-- EN: low -->
+    <VME_Expectations_Low.label>niedrig</VME_Expectations_Low.label>
+    <!-- EN: The rimworlds are inhospitable. We shouldn't expect comfortable lives.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Expectations lowered by 1 for everyone in the colony, except elite and supreme, which are unaffected for balance reasons. -->
+    <VME_Expectations_Low.description>Die Randwelten sind unwirtlich. Wir sollten kein bequemes Leben erwarten.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Erwartungen aller in der Kolonie sinken um 1 Stufe. Aus Gründen der Balance bleiben die Rollenerwartungen (Elite und höher) unverändert.</VME_Expectations_Low.description>
+</LanguageData>

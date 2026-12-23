@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: despised -->
+    <VME_InsectJellyEaten_Despised.label>verachtet</VME_InsectJellyEaten_Despised.label>
+    <!-- EN: Insect jelly is disgusting. -->
+    <VME_InsectJellyEaten_Despised.description>Insektengelee ist widerlich.</VME_InsectJellyEaten_Despised.description>
+    <!-- EN: neutral -->
+    <VME_InsectJellyEaten_Neutral_Classic.label>neutral</VME_InsectJellyEaten_Neutral_Classic.label>
+    <!-- EN: Insect jelly is smooth, rich and nourishing. -->
+    <VME_InsectJellyEaten_Neutral_Classic.description>Insektengelee ist cremig, gehaltvoll und nahrhaft.</VME_InsectJellyEaten_Neutral_Classic.description>
+    <!-- EN: loved -->
+    <VME_InsectJellyEaten_Loved_Classic.label>geliebt</VME_InsectJellyEaten_Loved_Classic.label>
+    <!-- EN: Insect jelly is divine ambrosia, a gift from perfect creatures. -->
+    <VME_InsectJellyEaten_Loved_Classic.description>Insektengelee ist göttliche Ambrosia, ein Geschenk vollkommener Geschöpfe.</VME_InsectJellyEaten_Loved_Classic.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: only biological -->
+    <VME_BodyMod_OnlyBiological.label>nur biologisch</VME_BodyMod_OnlyBiological.label>
+    <!-- EN: Flesh should only be replaced by flesh, to replace a body with a machine is forbidden.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - This covers fleshcrafted limbs, natural limbs, mutant limbs from Anomaly, Vanilla Genetics Expanded implants and Alpha Animals "ocular" implants. -->
+    <VME_BodyMod_OnlyBiological.description>Fleisch darf nur durch Fleisch ersetzt werden. Einen Körper durch eine Maschine zu ersetzen, ist verboten.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Das umfasst fleischgeformte Gliedmaßen, natürliche Gliedmaßen, mutierte Gliedmaßen aus Anomaly, Implantate aus Vanilla Genetics Expanded und "Augen"-Implantate aus Alpha Animals.</VME_BodyMod_OnlyBiological.description>
+</LanguageData>

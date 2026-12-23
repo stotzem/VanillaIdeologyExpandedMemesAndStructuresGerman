@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: wanderlust (initial - stayed 15 days) -->
+    <VME_PermanentBases_Despised.stages.0.label>Fernweh (beginnend, 15 Tage geblieben)</VME_PermanentBases_Despised.stages.0.label>
+    <!-- EN: We have been here for too long. Perhaps it is time to leave. -->
+    <VME_PermanentBases_Despised.stages.0.description>Wir sind schon zu lange hier. Vielleicht ist es Zeit aufzubrechen.</VME_PermanentBases_Despised.stages.0.description>
+    <!-- EN: wanderlust (initial - stayed 16 days) -->
+    <VME_PermanentBases_Despised.stages.1.label>Fernweh (beginnend, 16 Tage geblieben)</VME_PermanentBases_Despised.stages.1.label>
+    <!-- EN: We have been here for too long. Perhaps it is time to leave. -->
+    <VME_PermanentBases_Despised.stages.1.description>Wir sind schon zu lange hier. Vielleicht ist es Zeit aufzubrechen.</VME_PermanentBases_Despised.stages.1.description>
+    <!-- EN: wanderlust (initial - stayed 17 days) -->
+    <VME_PermanentBases_Despised.stages.2.label>Fernweh (beginnend, 17 Tage geblieben)</VME_PermanentBases_Despised.stages.2.label>
+    <!-- EN: We have been here for too long. Perhaps it is time to leave. -->
+    <VME_PermanentBases_Despised.stages.2.description>Wir sind schon zu lange hier. Vielleicht ist es Zeit aufzubrechen.</VME_PermanentBases_Despised.stages.2.description>
+    <!-- EN: wanderlust (normal - stayed 20 days) -->
+    <VME_PermanentBases_Despised.stages.3.label>Fernweh (normal, 20 Tage geblieben)</VME_PermanentBases_Despised.stages.3.label>
+    <!-- EN: This colony is trite. We should we wandering, not staying on the same place. -->
+    <VME_PermanentBases_Despised.stages.3.description>Diese Kolonie ist öde. Wir sollten umherziehen, statt am selben Ort zu bleiben.</VME_PermanentBases_Despised.stages.3.description>
+    <!-- EN: wanderlust (normal - stayed 30 days) -->
+    <VME_PermanentBases_Despised.stages.4.label>Fernweh (normal, 30 Tage geblieben)</VME_PermanentBases_Despised.stages.4.label>
+    <!-- EN: This colony is trite. We should we wandering, not staying on the same place. -->
+    <VME_PermanentBases_Despised.stages.4.description>Diese Kolonie ist öde. Wir sollten umherziehen, statt am selben Ort zu bleiben.</VME_PermanentBases_Despised.stages.4.description>
+    <!-- EN: wanderlust (serious - stayed 40 days) -->
+    <VME_PermanentBases_Despised.stages.5.label>Fernweh (ernst, 40 Tage geblieben)</VME_PermanentBases_Despised.stages.5.label>
+    <!-- EN: Enough already! It is time to pack our things and hit the road. -->
+    <VME_PermanentBases_Despised.stages.5.description>Jetzt reicht's! Es ist Zeit, unsere Sachen zu packen und aufzubrechen.</VME_PermanentBases_Despised.stages.5.description>
+    <!-- EN: wanderlust (serious - stayed 50 days) -->
+    <VME_PermanentBases_Despised.stages.6.label>Fernweh (ernst, 50 Tage geblieben)</VME_PermanentBases_Despised.stages.6.label>
+    <!-- EN: Enough already! It is time to pack our things and hit the road. -->
+    <VME_PermanentBases_Despised.stages.6.description>Jetzt reicht's! Es ist Zeit, unsere Sachen zu packen und aufzubrechen.</VME_PermanentBases_Despised.stages.6.description>
+    <!-- EN: wanderlust (extreme - stayed 60 days) -->
+    <VME_PermanentBases_Despised.stages.7.label>Fernweh (extrem, 60 Tage geblieben)</VME_PermanentBases_Despised.stages.7.label>
+    <!-- EN: Agh! I can't stand being here anymore! -->
+    <VME_PermanentBases_Despised.stages.7.description>Argh! Ich halte es hier nicht mehr aus!</VME_PermanentBases_Despised.stages.7.description>
+    <!-- EN: magnificent city -->
+    <VME_PermanentBases_Desired.stages.0.label>prächtige Stadt</VME_PermanentBases_Desired.stages.0.label>
+    <!-- EN: Our city is magnificent, a fine example of what humanity can achieve. -->
+    <VME_PermanentBases_Desired.stages.0.description>Unsere Stadt ist prächtig, ein schönes Beispiel dafür, was die Menschheit erreichen kann.</VME_PermanentBases_Desired.stages.0.description>
+    <!-- EN: lots of beautiful buildings -->
+    <VME_PermanentBases_Desired.stages.1.label>jede Menge schöne Gebäude</VME_PermanentBases_Desired.stages.1.label>
+    <!-- EN: We have so many beautiful buildings! -->
+    <VME_PermanentBases_Desired.stages.1.description>Wir haben so viele schöne Gebäude!</VME_PermanentBases_Desired.stages.1.description>
+    <!-- EN: many beautiful buildings -->
+    <VME_PermanentBases_Desired.stages.2.label>viele schöne Gebäude</VME_PermanentBases_Desired.stages.2.label>
+    <!-- EN: We have so many beautiful buildings! -->
+    <VME_PermanentBases_Desired.stages.2.description>Wir haben so viele schöne Gebäude!</VME_PermanentBases_Desired.stages.2.description>
+    <!-- EN: burgeoning city -->
+    <VME_PermanentBases_Desired.stages.3.label>aufstrebende Stadt</VME_PermanentBases_Desired.stages.3.label>
+    <!-- EN: Our city is growing! -->
+    <VME_PermanentBases_Desired.stages.3.description>Unsere Stadt wächst!</VME_PermanentBases_Desired.stages.3.description>
+    <!-- EN: not enough buildings -->
+    <VME_PermanentBases_Desired.stages.4.label>zu wenige Gebäude</VME_PermanentBases_Desired.stages.4.label>
+    <!-- EN: There are not enough buildings nearby. I feel unprotected. -->
+    <VME_PermanentBases_Desired.stages.4.description>In der Nähe gibt es nicht genug Gebäude. Ich fühle mich schutzlos.</VME_PermanentBases_Desired.stages.4.description>
+</LanguageData>

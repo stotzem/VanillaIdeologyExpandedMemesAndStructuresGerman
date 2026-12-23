@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: terrible leadership challenge -->
+    <VME_TerribleLeadershipChallenge.stages.0.label>schreckliches Führungsduell</VME_TerribleLeadershipChallenge.stages.0.label>
+    <!-- EN: That leadership challenge was terrible. Watching it just made people sad. I guess we have a strong leader, at least... -->
+    <VME_TerribleLeadershipChallenge.stages.0.description>Dieses Führungsduell war schrecklich. Beim Zusehen wurden alle nur traurig. Na ja, wenigstens haben wir einen starken Anführer ...</VME_TerribleLeadershipChallenge.stages.0.description>
+    <!-- EN: boring leadership challenge -->
+    <VME_BoringLeadershipChallenge.stages.0.label>langweiliges Führungsduell</VME_BoringLeadershipChallenge.stages.0.label>
+    <!-- EN: That leadership challenge was not good. The fighters wouldn't commit, so there were no exciting moments. At least our leader is the strongest. -->
+    <VME_BoringLeadershipChallenge.stages.0.description>Dieses Führungsduell war nicht gut. Die Kämpfer hielten sich zurück, es gab keine spannenden Momente. Immerhin ist unser Anführer der Stärkste.</VME_BoringLeadershipChallenge.stages.0.description>
+    <!-- EN: good leadership challenge -->
+    <VME_GoodLeadershipChallenge.stages.0.label>gutes Führungsduell</VME_GoodLeadershipChallenge.stages.0.label>
+    <!-- EN: A good leadership challenge. The fighters went for blood and showed real heart. We now know that our leader is the strongest. -->
+    <VME_GoodLeadershipChallenge.stages.0.description>Ein gutes Führungsduell. Die Kämpfer gingen aufs Ganze und zeigten echtes Herz. Jetzt wissen wir, dass unser Anführer der Stärkste ist.</VME_GoodLeadershipChallenge.stages.0.description>
+    <!-- EN: unforgettable leadership challenge -->
+    <VME_UnforgettableLeadershipChallenge.stages.0.label>unvergessliches Führungsduell</VME_UnforgettableLeadershipChallenge.stages.0.label>
+    <!-- EN: That leadership challenge was unforgettable! Both fighters gave all they had, and we know that our leader is now the strongest among us! -->
+    <VME_UnforgettableLeadershipChallenge.stages.0.description>Dieses Führungsduell war unvergesslich! Beide Kämpfer gaben alles, und wir wissen, dass unser Anführer nun der Stärkste unter uns ist!</VME_UnforgettableLeadershipChallenge.stages.0.description>
+</LanguageData>

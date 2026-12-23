@@ -1,0 +1,5 @@
+Deutsche Übersetzung für Vanilla Ideology Expanded - Memes and Structures von Oskar Potocki.
+
+[h2]Mitmachen[/h2]
+Fehlerhafte, fehlende oder holprige Übersetzung gefunden? Eröffne ein Issue oder einen Pull Request auf [url=https://github.com/stotzem/VanillaIdeologyExpandedMemesAndStructuresGerman]GitHub[/url] oder schreib unten einen Kommentar.
+Bitte verwende die Begriffe der offiziellen deutschen RimWorld-Übersetzung.

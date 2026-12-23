@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: honorable -->
+    <VME_Violence_Honorable.label>ehrenhaft</VME_Violence_Honorable.label>
+    <!-- EN: Committing acts of violence is honorable.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists will receive a positive mood if they are forced to attack non-hostile humanoid targets. -->
+    <VME_Violence_Honorable.description>Gewalttaten sind ehrenhaft.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten eine positive Stimmung, wenn sie gezwungen werden, nicht feindliche menschenähnliche Ziele anzugreifen.</VME_Violence_Honorable.description>
+    <!-- EN: acceptable -->
+    <VME_Violence_Acceptable.label>akzeptabel</VME_Violence_Acceptable.label>
+    <!-- EN: Violence is just a fact of life. -->
+    <VME_Violence_Acceptable.description>Gewalt gehört einfach zum Leben dazu.</VME_Violence_Acceptable.description>
+    <!-- EN: disapproved -->
+    <VME_Violence_Disapproved.label>missbilligt</VME_Violence_Disapproved.label>
+    <!-- EN: Attacking a harmless person is immoral. \n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists will receive a negative mood if they are forced to attack non-hostile humanoid targets. -->
+    <VME_Violence_Disapproved.description>Einen harmlosen Menschen anzugreifen, ist unmoralisch.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten eine negative Stimmung, wenn sie gezwungen werden, nicht feindliche menschenähnliche Ziele anzugreifen.</VME_Violence_Disapproved.description>
+    <!-- EN: abhorrent -->
+    <VME_Violence_Abhorrent.label>verhasst</VME_Violence_Abhorrent.label>
+    <!-- EN: To resort to deadly forcee is barbaric and disgusting, it should never be allowed. \n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists will receive a substantial negative mood if they are forced to attack non-hostile humanoid targets.\n - The only mental break allowed is psychotic wander.\n - All drafted colonists will undraft if an attacking enemy starts fleeing. -->
+    <VME_Violence_Abhorrent.description>Zu tödlicher Gewalt zu greifen, ist barbarisch und widerlich und darf niemals erlaubt sein.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten eine deutlich negative Stimmung, wenn sie gezwungen werden, nicht feindliche menschenähnliche Ziele anzugreifen.\n - Der einzige erlaubte Nervenzusammenbruch ist verwirrtes Umherwandern.\n - Alle Kolonisten im Kampfmodus verlassen ihn, sobald ein angreifender Feind flieht.</VME_Violence_Abhorrent.description>
+</LanguageData>

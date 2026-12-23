@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Ritual will emancipate all participating slaves. Depending on outcome, a growing percentage of slaves will decide to join the colony, or leave. -->
+    <VME_SlaveEmancipationPattern.ritualExplanation>Das Ritual befreit alle teilnehmenden Sklaven. Je nach Ergebnis entscheidet sich ein wachsender Anteil von ihnen, der Kolonie beizutreten, statt zu gehen.</VME_SlaveEmancipationPattern.ritualExplanation>
+</LanguageData>

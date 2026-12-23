@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: exalted -->
+    <VME_Royalty_Exalted.label>verherrlicht</VME_Royalty_Exalted.label>
+    <!-- EN: Those who drape themselves in the vestments of royalty ascend beyond mere mortals. Each step up the ladder of nobility brings greater veneration from the common folk, from a respectful nod for a Yeoman to awestruck reverence for a High Stellarch. -->
+    <VME_Royalty_Exalted.description>Wer sich in die Gewänder des Adels hüllt, erhebt sich über gewöhnliche Sterbliche. Jede Stufe auf der Leiter des Adels bringt größere Verehrung durch das einfache Volk, vom respektvollen Nicken für einen Novizen bis zur ehrfürchtigen Verehrung für einen Hochstellarchen.</VME_Royalty_Exalted.description>
+    <!-- EN: respected -->
+    <VME_Royalty_Respected.label>respektiert</VME_Royalty_Respected.label>
+    <!-- EN: Every crown and every title is a symbol of burdens shouldered for the good of all. Regardless of the rank, a title earns a uniform respect, an acknowledgment of the wearer's elevated place in our order. -->
+    <VME_Royalty_Respected.description>Jede Krone und jeder Titel ist ein Symbol für Lasten, die zum Wohl aller getragen werden. Unabhängig vom Rang verdient ein Titel gleichermaßen Respekt, eine Anerkennung des erhöhten Platzes seines Trägers in unserer Ordnung.</VME_Royalty_Respected.description>
+    <!-- EN: disliked -->
+    <VME_Royalty_Disliked.label>unbeliebt</VME_Royalty_Disliked.label>
+    <!-- EN: Titles and crowns, relics of a bygone era, draw ire more than admiration. Those who flaunt their noble status find themselves at the receiving end of equal disdain. -->
+    <VME_Royalty_Disliked.description>Titel und Kronen, Relikte einer vergangenen Zeit, wecken eher Zorn als Bewunderung. Wer mit seinem Adelsstand prahlt, erntet gleichermaßen Verachtung.</VME_Royalty_Disliked.description>
+    <!-- EN: hated -->
+    <VME_Royalty_Hated.label>gehasst</VME_Royalty_Hated.label>
+    <!-- EN: Royal titles are chains that bind freedom, and each title is a shackle more cursed than the last. From Yeoman to High Stellarch, the disdain grows with the weight of the crown, heavy is the head that wears it. -->
+    <VME_Royalty_Hated.description>Adelstitel sind Ketten, die die Freiheit fesseln, und jeder Titel ist eine Fessel, verfluchter als die vorige. Vom Novizen bis zum Hochstellarchen wächst die Verachtung mit dem Gewicht der Krone. Schwer ist das Haupt, das sie trägt.</VME_Royalty_Hated.description>
+</LanguageData>

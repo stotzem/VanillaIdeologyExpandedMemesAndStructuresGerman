@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: lowered -->
+    <VME_PsychicSensitivity_Lowered.label>verringert</VME_PsychicSensitivity_Lowered.label>
+    <!-- EN: Barricade your mind to all thoughts that aren’t your own. Let your mind be a veritable fortress of unwavering mental constitution. -->
+    <VME_PsychicSensitivity_Lowered.description>Verschließe deinen Geist vor allen Gedanken, die nicht deine eigenen sind. Lass deinen Geist eine wahre Festung unerschütterlicher mentaler Stärke sein.</VME_PsychicSensitivity_Lowered.description>
+    <!-- EN: heightened -->
+    <VME_PsychicSensitivity_Heightened.label>gesteigert</VME_PsychicSensitivity_Heightened.label>
+    <!-- EN: Reach with your mind to encompass the whole world. Let your mind be a swift weapon of psychic retribution. -->
+    <VME_PsychicSensitivity_Heightened.description>Greif mit deinem Geist hinaus, bis er die ganze Welt umfasst. Lass deinen Geist eine schnelle Waffe psychischer Vergeltung sein.</VME_PsychicSensitivity_Heightened.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Spectators must be willing to watch the violent conversion. -->
+    <VME_ViolentConversionRitualBehaviour.spectatorFilter.description>Zuschauer müssen bereit sein, der gewaltsamen Bekehrung zuzusehen.</VME_ViolentConversionRitualBehaviour.spectatorFilter.description>
+    <!-- EN: inquisitor -->
+    <VME_ViolentConversionRitualBehaviour.roles.0.label>Inquisitor</VME_ViolentConversionRitualBehaviour.roles.0.label>
+    <!-- EN: prisoner -->
+    <VME_ViolentConversionRitualBehaviour.roles.1.label>Gefangener</VME_ViolentConversionRitualBehaviour.roles.1.label>
+    <!-- EN: a prisoner -->
+    <VME_ViolentConversionRitualBehaviour.roles.1.missingDesc>ein Gefangener</VME_ViolentConversionRitualBehaviour.roles.1.missingDesc>
+    <!-- EN: Prisoner is not reachable. -->
+    <VME_ViolentConversionRitualBehaviour.stages.0.failTriggers.0.desc>Gefangener ist nicht erreichbar.</VME_ViolentConversionRitualBehaviour.stages.0.failTriggers.0.desc>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: honorable -->
+    <VME_Scars_Honorable.label>ehrenhaft</VME_Scars_Honorable.label>
+    <!-- EN: To be scarred and continue on is nothing short of an incredible act. -->
+    <VME_Scars_Honorable.description>Vernarbt zu sein und dennoch weiterzumachen, ist geradezu eine unglaubliche Leistung.</VME_Scars_Honorable.description>
+    <!-- EN: Faintly scarred (1 scarification scar) -->
+    <VME_Scars_Honorable.comps.0.thoughtStageDescriptions.0>Leicht vernarbt (1 Skarifizierungsnarbe)</VME_Scars_Honorable.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Scarred (2 scarification scars) -->
+    <VME_Scars_Honorable.comps.0.thoughtStageDescriptions.1>Vernarbt (2 Skarifizierungsnarben)</VME_Scars_Honorable.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Heavily scarred (3 scarification scars) -->
+    <VME_Scars_Honorable.comps.0.thoughtStageDescriptions.2>Stark vernarbt (3 Skarifizierungsnarben)</VME_Scars_Honorable.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Extremely scarred (4 scarification scars) -->
+    <VME_Scars_Honorable.comps.0.thoughtStageDescriptions.3>Extrem vernarbt (4 Skarifizierungsnarben)</VME_Scars_Honorable.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Innumerable battlefield scars  (more than 4 scarification scars) -->
+    <VME_Scars_Honorable.comps.0.thoughtStageDescriptions.4>Unzählige Kampfnarben (über 4 Skarifizierungsnarben)</VME_Scars_Honorable.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: disgusting -->
+    <VME_Scars_Disgusting.label>widerlich</VME_Scars_Disgusting.label>
+    <!-- EN: A body marked with scars is disgusting. -->
+    <VME_Scars_Disgusting.description>Ein von Narben gezeichneter Körper ist widerlich.</VME_Scars_Disgusting.description>
+    <!-- EN: Faintly scarred (1 scarification scar) -->
+    <VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.0>Leicht vernarbt (1 Skarifizierungsnarbe)</VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Scarred (2 scarification scars) -->
+    <VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.1>Vernarbt (2 Skarifizierungsnarben)</VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Heavily scarred (3 scarification scars) -->
+    <VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.2>Stark vernarbt (3 Skarifizierungsnarben)</VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Extremely scarred (4 scarification scars) -->
+    <VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.3>Extrem vernarbt (4 Skarifizierungsnarben)</VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Innumerable battlefield scars  (more than 4 scarification scars) -->
+    <VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.4>Unzählige Kampfnarben (über 4 Skarifizierungsnarben)</VME_Scars_Disgusting.comps.0.thoughtStageDescriptions.4>
+</LanguageData>

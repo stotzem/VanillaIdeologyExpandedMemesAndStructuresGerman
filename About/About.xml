@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+    <packageId>keitetsu.VanillaIdeologyExpandedMemesAndStructures.german</packageId>
+    <name>Vanilla Ideology Expanded - Memes and Structures German / Deutsch (1.7)</name>
+    <author>keitetsu (stotzem)</author>
+    <modVersion>1.7.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>VanillaExpanded.VMemesE</packageId>
+            <displayName>Vanilla Ideology Expanded - Memes and Structures</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.VMemesE</li>
+    </loadAfter>
+    <description>German translation for Vanilla Ideology Expanded - Memes and Structures by Oskar Potocki.
+
+Deutsche Übersetzung für Vanilla Ideology Expanded - Memes and Structures von Oskar Potocki.</description>
+</ModMetaData>

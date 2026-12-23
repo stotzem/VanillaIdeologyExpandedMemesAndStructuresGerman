@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <VME_LeadershipChallengeRitualOutcome.description>Je nach Qualität des Rituals erhalten die Teilnehmer für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.</VME_LeadershipChallengeRitualOutcome.description>
+    <!-- EN: This is a duel to the death. Whoever wins will get (or keep) the leader title. -->
+    <VME_LeadershipChallengeRitualOutcome.extraPredictedOutcomeDescriptions.0>Dies ist ein Duell auf Leben und Tod. Wer gewinnt, erhält den Titel des Anführers oder behält ihn.</VME_LeadershipChallengeRitualOutcome.extraPredictedOutcomeDescriptions.0>
+    <!-- EN: challenge organizer present -->
+    <VME_LeadershipChallengeRitualOutcome.comps.0.label>Organisator des Duells anwesend</VME_LeadershipChallengeRitualOutcome.comps.0.label>
+    <!-- EN: room impressiveness -->
+    <VME_LeadershipChallengeRitualOutcome.comps.1.label>Raumeindruck</VME_LeadershipChallengeRitualOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <VME_LeadershipChallengeRitualOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</VME_LeadershipChallengeRitualOutcome.comps.2.label>
+    <!-- EN: organizer's social impact -->
+    <VME_LeadershipChallengeRitualOutcome.comps.2.labelAbstract>Sozialer Eindruck des Organisators</VME_LeadershipChallengeRitualOutcome.comps.2.labelAbstract>
+    <!-- EN: participant count -->
+    <VME_LeadershipChallengeRitualOutcome.comps.3.label>Teilnehmerzahl</VME_LeadershipChallengeRitualOutcome.comps.3.label>
+    <!-- EN: Terrible -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.0.label>Schrecklich</VME_LeadershipChallengeRitualOutcome.outcomeChances.0.label>
+    <!-- EN: The leadership challenge was terrible! The fighters bumbled around, ineptly avoiding each other in a extended display of cowardice and weakness. Watching it just made people sad. -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.0.description>Das Führungsduell war schrecklich! Die Kämpfer stolperten herum und gingen einander ungeschickt aus dem Weg, eine lange Zurschaustellung von Feigheit und Schwäche. Beim Zusehen wurden alle nur traurig.</VME_LeadershipChallengeRitualOutcome.outcomeChances.0.description>
+    <!-- EN: Boring -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.1.label>Langweilig</VME_LeadershipChallengeRitualOutcome.outcomeChances.1.label>
+    <!-- EN: The leadership challenge was boring. The fighters wouldn't commit, so there were no exciting moments. At least our leader is the strongest. -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.1.description>Das Führungsduell war langweilig. Die Kämpfer hielten sich zurück, es gab keine spannenden Momente. Immerhin ist unser Anführer der Stärkste.</VME_LeadershipChallengeRitualOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.2.label>Gut</VME_LeadershipChallengeRitualOutcome.outcomeChances.2.label>
+    <!-- EN: The leadership challenge was good. The fighters went for blood and showed real heart. We now know that our leader is the strongest. -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.2.description>Das Führungsduell war gut. Die Kämpfer gingen aufs Ganze und zeigten echtes Herz. Jetzt wissen wir, dass unser Anführer der Stärkste ist.</VME_LeadershipChallengeRitualOutcome.outcomeChances.2.description>
+    <!-- EN: Unforgettable -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.3.label>Unvergesslich</VME_LeadershipChallengeRitualOutcome.outcomeChances.3.label>
+    <!-- EN: The leadership challenge was unforgettable! Both fighters gave all they had, and we know that our leader is now the strongest among us! -->
+    <VME_LeadershipChallengeRitualOutcome.outcomeChances.3.description>Das Führungsduell war unvergesslich! Beide Kämpfer gaben alles, und wir wissen, dass unser Anführer nun der Stärkste unter uns ist!</VME_LeadershipChallengeRitualOutcome.outcomeChances.3.description>
+</LanguageData>

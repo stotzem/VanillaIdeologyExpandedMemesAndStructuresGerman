@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: ate insect meat -->
+    <VME_AteInsectMeat_Sacrilegious.stages.0.label>aß Insektenfleisch</VME_AteInsectMeat_Sacrilegious.stages.0.label>
+    <!-- EN: I ate some insect meat. Why did I do that? -->
+    <VME_AteInsectMeat_Sacrilegious.stages.0.description>Ich habe Insektenfleisch gegessen. Warum habe ich das getan?</VME_AteInsectMeat_Sacrilegious.stages.0.description>
+    <!-- EN: ate cooked insect meat -->
+    <VME_AteInsectMeatAsIngredient_Sacrilegious.stages.0.label>aß gekochtes Insektenfleisch</VME_AteInsectMeatAsIngredient_Sacrilegious.stages.0.label>
+    <!-- EN: I ate a meal that contained insect meat. Why did I do that? -->
+    <VME_AteInsectMeatAsIngredient_Sacrilegious.stages.0.description>Ich habe eine Mahlzeit mit Insektenfleisch gegessen. Warum habe ich das getan?</VME_AteInsectMeatAsIngredient_Sacrilegious.stages.0.description>
+</LanguageData>

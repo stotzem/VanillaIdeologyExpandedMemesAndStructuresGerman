@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: fleshcrafted arm -->
+    <VME_FleshcraftedArmHediff.label>fleischgeformter Arm</VME_FleshcraftedArmHediff.label>
+    <!-- EN: a fleshcrafted arm -->
+    <VME_FleshcraftedArmHediff.labelNoun>ein fleischgeformter Arm</VME_FleshcraftedArmHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted arm. -->
+    <VME_FleshcraftedArmHediff.description>Ein eingesetzter fleischgeformter Arm.</VME_FleshcraftedArmHediff.description>
+    <!-- EN: fist -->
+    <VME_FleshcraftedArmHediff.comps.0.tools.0.label>Faust</VME_FleshcraftedArmHediff.comps.0.tools.0.label>
+    <!-- EN: fleshcrafted hand -->
+    <VME_FleshcraftedHandHediff.label>fleischgeformte Hand</VME_FleshcraftedHandHediff.label>
+    <!-- EN: a fleshcrafted hand -->
+    <VME_FleshcraftedHandHediff.labelNoun>eine fleischgeformte Hand</VME_FleshcraftedHandHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted hand. -->
+    <VME_FleshcraftedHandHediff.description>Eine eingesetzte fleischgeformte Hand.</VME_FleshcraftedHandHediff.description>
+    <!-- EN: fist -->
+    <VME_FleshcraftedHandHediff.comps.0.tools.0.label>Faust</VME_FleshcraftedHandHediff.comps.0.tools.0.label>
+    <!-- EN: fleshcrafted finger -->
+    <VME_FleshcraftedFingerHediff.label>fleischgeformter Finger</VME_FleshcraftedFingerHediff.label>
+    <!-- EN: a fleshcrafted finger -->
+    <VME_FleshcraftedFingerHediff.labelNoun>ein fleischgeformter Finger</VME_FleshcraftedFingerHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted finger. -->
+    <VME_FleshcraftedFingerHediff.description>Ein eingesetzter fleischgeformter Finger.</VME_FleshcraftedFingerHediff.description>
+    <!-- EN: fleshcrafted toe -->
+    <VME_FleshcraftedToeHediff.label>fleischgeformter Zeh</VME_FleshcraftedToeHediff.label>
+    <!-- EN: a fleshcrafted toe -->
+    <VME_FleshcraftedToeHediff.labelNoun>ein fleischgeformter Zeh</VME_FleshcraftedToeHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted toe. -->
+    <VME_FleshcraftedToeHediff.description>Ein eingesetzter fleischgeformter Zeh.</VME_FleshcraftedToeHediff.description>
+    <!-- EN: fleshcrafted foot -->
+    <VME_FleshcraftedFootHediff.label>fleischgeformter Fuß</VME_FleshcraftedFootHediff.label>
+    <!-- EN: a fleshcrafted foot -->
+    <VME_FleshcraftedFootHediff.labelNoun>ein fleischgeformter Fuß</VME_FleshcraftedFootHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted foot. -->
+    <VME_FleshcraftedFootHediff.description>Ein eingesetzter fleischgeformter Fuß.</VME_FleshcraftedFootHediff.description>
+    <!-- EN: fleshcrafted leg -->
+    <VME_FleshcraftedLegHediff.label>fleischgeformtes Bein</VME_FleshcraftedLegHediff.label>
+    <!-- EN: a fleshcrafted leg -->
+    <VME_FleshcraftedLegHediff.labelNoun>ein fleischgeformtes Bein</VME_FleshcraftedLegHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted leg. -->
+    <VME_FleshcraftedLegHediff.description>Ein eingesetztes fleischgeformtes Bein.</VME_FleshcraftedLegHediff.description>
+    <!-- EN: fleshcrafted heart -->
+    <VME_FleshcraftedHeartHediff.label>fleischgeformtes Herz</VME_FleshcraftedHeartHediff.label>
+    <!-- EN: a fleshcrafted heart -->
+    <VME_FleshcraftedHeartHediff.labelNoun>ein fleischgeformtes Herz</VME_FleshcraftedHeartHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted heart. -->
+    <VME_FleshcraftedHeartHediff.description>Ein eingesetztes fleischgeformtes Herz.</VME_FleshcraftedHeartHediff.description>
+    <!-- EN: fleshcrafted lung -->
+    <VME_FleshcraftedLungHediff.label>fleischgeformte Lunge</VME_FleshcraftedLungHediff.label>
+    <!-- EN: a fleshcrafted lung -->
+    <VME_FleshcraftedLungHediff.labelNoun>eine fleischgeformte Lunge</VME_FleshcraftedLungHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted lung. -->
+    <VME_FleshcraftedLungHediff.description>Eine eingesetzte fleischgeformte Lunge.</VME_FleshcraftedLungHediff.description>
+    <!-- EN: fleshcrafted kidney -->
+    <VME_FleshcraftedKidneyHediff.label>fleischgeformte Niere</VME_FleshcraftedKidneyHediff.label>
+    <!-- EN: a fleshcrafted kidney -->
+    <VME_FleshcraftedKidneyHediff.labelNoun>eine fleischgeformte Niere</VME_FleshcraftedKidneyHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted kidney. -->
+    <VME_FleshcraftedKidneyHediff.description>Eine eingesetzte fleischgeformte Niere.</VME_FleshcraftedKidneyHediff.description>
+    <!-- EN: fleshcrafted liver -->
+    <VME_FleshcraftedLiverHediff.label>fleischgeformte Leber</VME_FleshcraftedLiverHediff.label>
+    <!-- EN: a fleshcrafted liver -->
+    <VME_FleshcraftedLiverHediff.labelNoun>eine fleischgeformte Leber</VME_FleshcraftedLiverHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted liver. -->
+    <VME_FleshcraftedLiverHediff.description>Eine eingesetzte fleischgeformte Leber.</VME_FleshcraftedLiverHediff.description>
+    <!-- EN: fleshcrafted eye -->
+    <VME_FleshcraftedEyeHediff.label>fleischgeformtes Auge</VME_FleshcraftedEyeHediff.label>
+    <!-- EN: a fleshcrafted eye -->
+    <VME_FleshcraftedEyeHediff.labelNoun>ein fleischgeformtes Auge</VME_FleshcraftedEyeHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted eye. -->
+    <VME_FleshcraftedEyeHediff.description>Ein eingesetztes fleischgeformtes Auge.</VME_FleshcraftedEyeHediff.description>
+    <!-- EN: fleshcrafted ear -->
+    <VME_FleshcraftedEarHediff.label>fleischgeformtes Ohr</VME_FleshcraftedEarHediff.label>
+    <!-- EN: a fleshcrafted ear -->
+    <VME_FleshcraftedEarHediff.labelNoun>ein fleischgeformtes Ohr</VME_FleshcraftedEarHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted ear. -->
+    <VME_FleshcraftedEarHediff.description>Ein eingesetztes fleischgeformtes Ohr.</VME_FleshcraftedEarHediff.description>
+    <!-- EN: fleshcrafted nose -->
+    <VME_FleshcraftedNoseHediff.label>fleischgeformte Nase</VME_FleshcraftedNoseHediff.label>
+    <!-- EN: a fleshcrafted nose -->
+    <VME_FleshcraftedNoseHediff.labelNoun>eine fleischgeformte Nase</VME_FleshcraftedNoseHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted nose. -->
+    <VME_FleshcraftedNoseHediff.description>Eine eingesetzte fleischgeformte Nase.</VME_FleshcraftedNoseHediff.description>
+    <!-- EN: fleshcrafted jaw -->
+    <VME_FleshcraftedJawHediff.label>fleischgeformter Kiefer</VME_FleshcraftedJawHediff.label>
+    <!-- EN: a fleshcrafted jaw -->
+    <VME_FleshcraftedJawHediff.labelNoun>ein fleischgeformter Kiefer</VME_FleshcraftedJawHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted jaw. -->
+    <VME_FleshcraftedJawHediff.description>Ein eingesetzter fleischgeformter Kiefer.</VME_FleshcraftedJawHediff.description>
+    <!-- EN: fleshcrafted stomach -->
+    <VME_FleshcraftedStomachHediff.label>fleischgeformter Magen</VME_FleshcraftedStomachHediff.label>
+    <!-- EN: a fleshcrafted stomach -->
+    <VME_FleshcraftedStomachHediff.labelNoun>ein fleischgeformter Magen</VME_FleshcraftedStomachHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted stomach. -->
+    <VME_FleshcraftedStomachHediff.description>Ein eingesetzter fleischgeformter Magen.</VME_FleshcraftedStomachHediff.description>
+    <!-- EN: fleshcrafted tongue -->
+    <VME_FleshcraftedTongueHediff.label>fleischgeformte Zunge</VME_FleshcraftedTongueHediff.label>
+    <!-- EN: a fleshcrafted tongue -->
+    <VME_FleshcraftedTongueHediff.labelNoun>eine fleischgeformte Zunge</VME_FleshcraftedTongueHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted tongue. -->
+    <VME_FleshcraftedTongueHediff.description>Eine eingesetzte fleischgeformte Zunge.</VME_FleshcraftedTongueHediff.description>
+    <!-- EN: fleshcrafted spine -->
+    <VME_FleshcraftedSpineHediff.label>fleischgeformte Wirbelsäule</VME_FleshcraftedSpineHediff.label>
+    <!-- EN: a fleshcrafted spine -->
+    <VME_FleshcraftedSpineHediff.labelNoun>eine fleischgeformte Wirbelsäule</VME_FleshcraftedSpineHediff.labelNoun>
+    <!-- EN: An installed fleshcrafted spine. -->
+    <VME_FleshcraftedSpineHediff.description>Eine eingesetzte fleischgeformte Wirbelsäule.</VME_FleshcraftedSpineHediff.description>
+</LanguageData>

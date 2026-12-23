@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: godlike -->
+    <VME_Leader_Godlike.label>gottgleich</VME_Leader_Godlike.label>
+    <!-- EN: Our leader should be exalted as a god.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Opinion of the leader depends on a person's certainty in its ideoligion. -->
+    <VME_Leader_Godlike.description>Unser Anführer sollte als Gott verehrt werden.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Die Meinung über den Anführer hängt vom Glauben der jeweiligen Person an ihre Ideologie ab.</VME_Leader_Godlike.description>
+    <!-- EN: Supreme god emperor (certainty above 75%) -->
+    <VME_Leader_Godlike.comps.0.thoughtStageDescriptions.0>Höchster Gottkaiser (Glaube über 75 %)</VME_Leader_Godlike.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: God emperor (certainty above 50%) -->
+    <VME_Leader_Godlike.comps.0.thoughtStageDescriptions.1>Gottkaiser (Glaube über 50 %)</VME_Leader_Godlike.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Dubious divinity (certainty above 25%) -->
+    <VME_Leader_Godlike.comps.0.thoughtStageDescriptions.2>Zweifelhafte Göttlichkeit (Glaube über 25 %)</VME_Leader_Godlike.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: False god (certainty below 25%) -->
+    <VME_Leader_Godlike.comps.0.thoughtStageDescriptions.3>Falscher Gott (Glaube unter 25 %)</VME_Leader_Godlike.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: best crafter -->
+    <VME_Leader_BestCrafter.label>bester Handwerker</VME_Leader_BestCrafter.label>
+    <!-- EN: Our most skilled artisan is our leader.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - The leader role will periodically be forced upon the highest level crafter in the colony (this will only work if the ideology is the primary one). -->
+    <VME_Leader_BestCrafter.description>Unser geschicktester Handwerker ist unser Anführer.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Die Anführerrolle wird regelmäßig dem besten Handwerker der Kolonie zugewiesen (funktioniert nur, wenn diese Ideologie die primäre ist).</VME_Leader_BestCrafter.description>
+    <!-- EN: best fighter -->
+    <VME_Leader_BestFighter.label>bester Kämpfer</VME_Leader_BestFighter.label>
+    <!-- EN: Our most talented fighter will be our leader. -->
+    <VME_Leader_BestFighter.description>Unser talentiertester Kämpfer wird unser Anführer sein.</VME_Leader_BestFighter.description>
+    <!-- EN: three -->
+    <VME_Leader_Three.label>drei</VME_Leader_Three.label>
+    <!-- EN: We should put our trust in the hands of few rather than the hand of one.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Up to three people can be designated as leader. -->
+    <VME_Leader_Three.description>Wir sollten unser Vertrauen in die Hände weniger legen statt in die Hand eines Einzelnen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Bis zu drei Personen können zum Anführer ernannt werden.</VME_Leader_Three.description>
+    <!-- EN: moralist -->
+    <VME_Leader_Moralist.label>moralischer Führer</VME_Leader_Moralist.label>
+    <!-- EN: Our leader is also a morale guide.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - The colony's leader can use moralist abilities too. -->
+    <VME_Leader_Moralist.description>Unser Anführer ist zugleich ein moralischer Führer.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Der Anführer der Kolonie kann auch die Fähigkeiten des moralischen Führers nutzen.</VME_Leader_Moralist.description>
+</LanguageData>

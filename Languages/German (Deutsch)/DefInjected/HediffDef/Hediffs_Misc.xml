@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: medical emergency -->
+    <VME_MedicalEmergencyHediff.label>medizinischer Notfall</VME_MedicalEmergencyHediff.label>
+    <!-- EN: Stops the Nurse’s Rest, Recreation and Hunger from dropping for 12 hours. During this time, Nurse can only do Doctoring jobs properly. -->
+    <VME_MedicalEmergencyHediff.description>Erholung, Entspannung und Ernährung des Pflegers sinken 12 Stunden lang nicht. In dieser Zeit kann der Pfleger nur ärztliche Arbeiten richtig erledigen.</VME_MedicalEmergencyHediff.description>
+    <!-- EN: naked -->
+    <VME_Naked.label>nackt</VME_Naked.label>
+    <!-- EN: This person is naked. -->
+    <VME_Naked.description>Diese Person ist nackt.</VME_Naked.description>
+</LanguageData>

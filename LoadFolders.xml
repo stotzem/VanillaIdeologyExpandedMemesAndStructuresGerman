@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<loadFolders>
+    <v1.7>
+        <li>/</li>
+        <li IfModActive="Ludeon.RimWorld.Royalty">Mods/Royalty</li>
+        <li IfModActive="Sarg.AlphaMemes">Mods/AlphaMemes</li>
+        <li IfModActive="VanillaExpanded.VCookE, VanillaExpanded.VCookE_copy">Mods/VanillaCookingExpanded</li>
+        <li IfModActive="VanillaExpanded.VCEF, VanillaExpanded.VCEF_copy">Mods/VanillaFishingExpanded</li>
+        <li IfModActive="VanillaExpanded.VBooksE, VanillaExpanded.VBooksE_copy">Mods/VanillaBooksExpanded</li>
+    </v1.7>
+</loadFolders>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disallowed -->
+    <VME_SocialInteractions_Disallowed.label>untersagt</VME_SocialInteractions_Disallowed.label>
+    <!-- EN: Socializing should be forbidden, forgoing achieves a greater understanding. -->
+    <VME_SocialInteractions_Disallowed.description>Geselligkeit sollte verboten sein. Wer darauf verzichtet, erlangt tieferes Verständnis.</VME_SocialInteractions_Disallowed.description>
+</LanguageData>

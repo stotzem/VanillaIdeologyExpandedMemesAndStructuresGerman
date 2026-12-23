@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: insectoid hymn -->
+    <VME_InsectoidHymnPrecept.label>Insektoidenhymne</VME_InsectoidHymnPrecept.label>
+    <!-- EN: An insectoid hymn. The ritual will refresh the cooldown of the insectoid herder's "Construct a Nest" ability. If the ritual gets the best possible result it will make any insectoids currently assaulting the colony flee. Except the Black HIve, those want your blood. -->
+    <VME_InsectoidHymnPrecept.description>Eine Insektoidenhymne. Das Ritual setzt die Abklingzeit der Fähigkeit "Nest bauen" des Insektoidenhirten zurück. Erzielt das Ritual das bestmögliche Ergebnis, fliehen alle Insektoiden, die die Kolonie gerade angreifen. Außer dem Schwarzen Schwarm, der will dein Blut.</VME_InsectoidHymnPrecept.description>
+</LanguageData>

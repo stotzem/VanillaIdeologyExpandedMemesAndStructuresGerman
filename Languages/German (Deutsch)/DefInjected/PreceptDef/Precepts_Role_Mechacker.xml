@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: mechacker -->
+    <VME_IdeoRole_Mechacker.label>Mechhacker</VME_IdeoRole_Mechacker.label>
+    <!-- EN: A brilliant engineer capable of assembling mechanoid effigies. Unlike their lazy counterparts, Mechackers are willing to do all work types. All Mechackers possess the ability to overload and detonate turrets or hostile mechanoids, causing an explosion. -->
+    <VME_IdeoRole_Mechacker.description>Ein brillanter Ingenieur, der Mechanoidenbildnisse zusammenbauen kann. Anders als ihre faulen Gegenstücke sind Mechhacker bereit, alle Arten von Arbeit zu verrichten. Alle Mechhacker können Geschütztürme oder feindliche Mechanoiden überlasten und zur Explosion bringen.</VME_IdeoRole_Mechacker.description>
+</LanguageData>

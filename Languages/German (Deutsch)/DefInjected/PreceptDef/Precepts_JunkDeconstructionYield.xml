@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: high -->
+    <VME_JunkDeconstructionYield_High.label>hoch</VME_JunkDeconstructionYield_High.label>
+    <!-- EN: To throw away that which could be reused is utterly wasteful, everything can be repurposed.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Deconstructing a building returns 100% of its original materials. This also applies to destroying a building (as long as the building produces resources when destroyed), and when failing to construct it. -->
+    <VME_JunkDeconstructionYield_High.description>Wegzuwerfen, was man wiederverwenden könnte, ist pure Verschwendung. Alles lässt sich umnutzen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Der Abriss eines Gebäudes liefert 100 % seiner ursprünglichen Materialien zurück. Das gilt auch, wenn ein Gebäude zerstört wird (sofern es dabei Ressourcen hinterlässt) und wenn sein Bau misslingt.</VME_JunkDeconstructionYield_High.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: unemancipated slaves in colony -->
+    <VME_Slavery_Forbidden_SlavesInColony.stages.0.label>unfreie Sklaven in der Kolonie</VME_Slavery_Forbidden_SlavesInColony.stages.0.label>
+    <!-- EN: There are slaves in the colony. We should emancipate them as soon as possible. -->
+    <VME_Slavery_Forbidden_SlavesInColony.stages.0.description>In der Kolonie gibt es Sklaven. Wir sollten sie so bald wie möglich freilassen.</VME_Slavery_Forbidden_SlavesInColony.stages.0.description>
+    <!-- EN: suffered slavery -->
+    <VME_Slavery_Forbidden_HasBeenASlave.stages.0.label>Sklaverei erlitten</VME_Slavery_Forbidden_HasBeenASlave.stages.0.label>
+</LanguageData>

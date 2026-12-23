@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: medical emergency -->
+    <VME_MedicalEmergency.label>Medizinischer Notfall</VME_MedicalEmergency.label>
+    <!-- EN: Stops the Nurse’s Rest, Recreation and Hunger from dropping for 12 hours. During this time, Nurse can only do Doctoring jobs properly. -->
+    <VME_MedicalEmergency.description>Erholung, Entspannung und Nahrung des Pflegers sinken 12 Stunden lang nicht. In dieser Zeit kann der Pfleger nur ärztliche Arbeiten richtig erledigen.</VME_MedicalEmergency.description>
+</LanguageData>

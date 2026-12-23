@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: exalted -->
+    <VME_BookWriting_Exalted.label>verherrlicht</VME_BookWriting_Exalted.label>
+    <!-- EN: Passing on one's knowledge is a purely respectful act. The authors of this world and their heirs shall be the ones to inherit it and all of its fruits. -->
+    <VME_BookWriting_Exalted.description>Das eigene Wissen weiterzugeben, ist ein durch und durch ehrenwerter Akt. Die Autoren dieser Welt und ihre Erben werden sie und all ihre Früchte erben.</VME_BookWriting_Exalted.description>
+    <!-- EN: Wrote an amazing new book -->
+    <VME_BookWriting_Exalted.comps.1.description>Hat ein großartiges neues Buch geschrieben</VME_BookWriting_Exalted.comps.1.description>
+    <!-- EN: disliked -->
+    <VME_BookWriting_Disliked.label>unbeliebt</VME_BookWriting_Disliked.label>
+    <!-- EN: Why write down what can be taught much quicker semantically or through trial and error? What an absolute waste of time. -->
+    <VME_BookWriting_Disliked.description>Warum etwas aufschreiben, das man mündlich oder durch Ausprobieren viel schneller beibringen kann? Was für eine absolute Zeitverschwendung.</VME_BookWriting_Disliked.description>
+    <!-- EN: Put sinful words into paper -->
+    <VME_BookWriting_Disliked.comps.1.description>Hat sündige Worte zu Papier gebracht</VME_BookWriting_Disliked.comps.1.description>
+    <!-- EN: increased -->
+    <VME_BookWritingSpeed_Increased.label>erhöht</VME_BookWritingSpeed_Increased.label>
+    <!-- EN: Writing comes naturally to us, and we do it fast and efficiently. -->
+    <VME_BookWritingSpeed_Increased.description>Schreiben liegt uns im Blut, und wir tun es schnell und effizient.</VME_BookWritingSpeed_Increased.description>
+    <!-- EN: decreased -->
+    <VME_BookWritingSpeed_Decreased.label>verringert</VME_BookWritingSpeed_Decreased.label>
+    <!-- EN: Writing is a chore, something that wastes time and requires a huge effort. -->
+    <VME_BookWritingSpeed_Decreased.description>Schreiben ist eine lästige Pflicht, die Zeit verschwendet und enorme Mühe kostet.</VME_BookWritingSpeed_Decreased.description>
+</LanguageData>

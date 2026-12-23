@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: demagogic slave emancipation -->
+    <VME_DemagogicSlaveEmancipation.stages.0.label>demagogische Sklavenbefreiung</VME_DemagogicSlaveEmancipation.stages.0.label>
+    <!-- EN: We ended up looking as the evil guys here... With such a display, it's unlikely anyone will freely want to join the colony. -->
+    <VME_DemagogicSlaveEmancipation.stages.0.description>Am Ende standen wir hier als die Bösen da ... Nach so einem Auftritt wird kaum jemand freiwillig der Kolonie beitreten wollen.</VME_DemagogicSlaveEmancipation.stages.0.description>
+    <!-- EN: freethinking slave emancipation -->
+    <VME_FreethinkingSlaveEmancipation.stages.0.label>freigeistige Sklavenbefreiung</VME_FreethinkingSlaveEmancipation.stages.0.label>
+    <!-- EN: Our leader's speech was clear and succint, explaining all the evils of slavery in a concise way. -->
+    <VME_FreethinkingSlaveEmancipation.stages.0.description>Die Rede unseres Anführers war klar und prägnant und erklärte alle Übel der Sklaverei auf den Punkt.</VME_FreethinkingSlaveEmancipation.stages.0.description>
+    <!-- EN: unshackling slave emancipation -->
+    <VME_UnshacklingSlaveEmancipation.stages.0.label>entfesselnde Sklavenbefreiung</VME_UnshacklingSlaveEmancipation.stages.0.label>
+    <!-- EN: Our leader's speech was very inspiring, detailing all the evils caused by slavery and the immense advantages of a free society. -->
+    <VME_UnshacklingSlaveEmancipation.stages.0.description>Die Rede unseres Anführers war sehr inspirierend. Sie schilderte alle Übel der Sklaverei und die immensen Vorteile einer freien Gesellschaft.</VME_UnshacklingSlaveEmancipation.stages.0.description>
+    <!-- EN: liberating slave emancipation -->
+    <VME_LiberatingSlaveEmancipation.stages.0.label>befreiende Sklavenbefreiung</VME_LiberatingSlaveEmancipation.stages.0.label>
+    <!-- EN: Our leader's speech was a masterclass in extolling the virtues of a free society, liberated for the shackles of slavery. -->
+    <VME_LiberatingSlaveEmancipation.stages.0.description>Die Rede unseres Anführers war eine Meisterleistung im Preisen der Tugenden einer freien Gesellschaft, befreit von den Fesseln der Sklaverei.</VME_LiberatingSlaveEmancipation.stages.0.description>
+    <!-- EN: amazing slave emancipation -->
+    <VME_AmazingSlaveEmancipation.stages.0.label>großartige Sklavenbefreiung</VME_AmazingSlaveEmancipation.stages.0.label>
+    <!-- EN: Legends will be told about our leader's speech, and how those words will resonate in the future, elevating the cause of emancipation. -->
+    <VME_AmazingSlaveEmancipation.stages.0.description>Über die Rede unseres Anführers wird man Legenden erzählen, und ihre Worte werden in der Zukunft nachhallen und die Sache der Emanzipation voranbringen.</VME_AmazingSlaveEmancipation.stages.0.description>
+</LanguageData>

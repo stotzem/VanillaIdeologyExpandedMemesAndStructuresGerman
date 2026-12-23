@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: required -->
+    <VME_Trading_Required.label>benötigt</VME_Trading_Required.label>
+    <!-- EN: It's important to trade and obtain wealth. -->
+    <VME_Trading_Required.description>Es ist wichtig, Handel zu treiben und Reichtum zu erlangen.</VME_Trading_Required.description>
+    <!-- EN: Recently traded -->
+    <VME_Trading_Required.comps.0.thoughtStageDescriptions.0>Kürzlich gehandelt</VME_Trading_Required.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: No recent trades -->
+    <VME_Trading_Required.comps.0.thoughtStageDescriptions.1>Lange nicht gehandelt</VME_Trading_Required.comps.0.thoughtStageDescriptions.1>
+</LanguageData>

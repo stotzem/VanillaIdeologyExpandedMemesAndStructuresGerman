@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: abhorrent -->
+    <VME_Firefighting_Abhorrent.label>verhasst</VME_Firefighting_Abhorrent.label>
+    <!-- EN: To snuff an open flame is a disgusting act. -->
+    <VME_Firefighting_Abhorrent.description>Eine offene Flamme zu ersticken, ist eine widerwärtige Tat.</VME_Firefighting_Abhorrent.description>
+    <!-- EN: preferred -->
+    <VME_Firefighting_Preferred.label>bevorzugt</VME_Firefighting_Preferred.label>
+    <!-- EN: There is nothing more exhilarating than extinguishing a dangerous fire. -->
+    <VME_Firefighting_Preferred.description>Nichts ist berauschender, als ein gefährliches Feuer zu löschen.</VME_Firefighting_Preferred.description>
+</LanguageData>

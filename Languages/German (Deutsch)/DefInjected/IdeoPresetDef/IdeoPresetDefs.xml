@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: human hive -->
+    <VME_Human_Hive.label>menschlicher Schwarm</VME_Human_Hive.label>
+    <!-- EN: Like clockwork, the lives of our fellow believers are ever intertwined. What causes one of us suffering causes all of us suffering and what brings us higher brings all of us higher. Together, we are one and we are strong. -->
+    <VME_Human_Hive.description>Wie ein Uhrwerk sind die Leben unserer Glaubensgenossen stets miteinander verwoben. Was einem von uns Leid bringt, bringt uns allen Leid, und was uns erhebt, erhebt uns alle. Gemeinsam sind wir eins, und wir sind stark.</VME_Human_Hive.description>
+    <!-- EN: egalitarian republic -->
+    <VME_Egalitarian_Republic.label>egalitäre Republik</VME_Egalitarian_Republic.label>
+    <!-- EN: Democracy, freedom, and equality. It’s nothing short of appalling that we should think any of these to be revocable privileges rather than basic rights. People's creeds, cultures, and character all deserve respect and representation. -->
+    <VME_Egalitarian_Republic.description>Demokratie, Freiheit und Gleichheit. Es ist geradezu ungeheuerlich, all das für widerrufliche Privilegien statt für Grundrechte zu halten. Die Überzeugungen, Kulturen und Eigenheiten der Menschen verdienen alle Respekt und Vertretung.</VME_Egalitarian_Republic.description>
+    <!-- EN: exalted gerontocracy -->
+    <VME_Exalted_Gerontocracy.label>erhabene Gerontokratie</VME_Exalted_Gerontocracy.label>
+    <!-- EN: Our heavenly clergy will guide us well, age is more than just the gaining of wisdom or wrinkle. With each passing year our elders become closer to god.\n\n&lt;color=#E5E54C&gt;Recommended Structure:&lt;/color&gt;\n - Any monotheistic. -->
+    <VME_Exalted_Gerontocracy.description>Unsere himmlischen Geistlichen werden uns gut leiten. Alter bedeutet mehr als nur Weisheit und Falten. Mit jedem Jahr kommen unsere Ältesten Gott näher.\n\n&lt;color=#E5E54C&gt;Empfohlene Struktur:&lt;/color&gt;\n - eine beliebige monotheistische.</VME_Exalted_Gerontocracy.description>
+    <!-- EN: factory drones -->
+    <VME_Factory_Drones.label>Fabrikdrohnen</VME_Factory_Drones.label>
+    <!-- EN: Work and cooperation breeds strength. We’ll sweat and bleed alike together, as a community, to reach an agreeable standard of living for all of us. -->
+    <VME_Factory_Drones.description>Arbeit und Zusammenarbeit machen stark. Gemeinsam schwitzen und bluten wir als Gemeinschaft, um uns allen einen ordentlichen Lebensstandard zu sichern.</VME_Factory_Drones.description>
+    <!-- EN: corporate overlords -->
+    <VME_Corporate_Overlords.label>Konzernherren</VME_Corporate_Overlords.label>
+    <!-- EN: Whether we're led by a board of directors or our savvy CEO we face the reality that money makes the Rimworld go 'round. By automating as much as we can and keeping a lean staff we can maximize our return quadrum over quadrum. -->
+    <VME_Corporate_Overlords.description>Ob uns ein Vorstand oder unser gewiefter CEO führt: Wir stellen uns der Wahrheit, dass Geld die Randwelt am Laufen hält. Indem wir so viel wie möglich automatisieren und das Personal schlank halten, maximieren wir unsere Rendite von Quartal zu Quartal.</VME_Corporate_Overlords.description>
+    <!-- EN: god-king radicals -->
+    <VME_GodKing_Radicals.label>Gottkönig-Radikale</VME_GodKing_Radicals.label>
+    <!-- EN: The steel fist of our King or Queen should never come into question, they shall want for nothing. If those who oppose us don't bend the knee we shall feed their legs to the hounds. -->
+    <VME_GodKing_Radicals.description>Die eiserne Faust unseres Königs oder unserer Königin darf niemals infrage gestellt werden, es soll ihnen an nichts fehlen. Wer sich uns widersetzt und nicht das Knie beugt, dessen Beine verfüttern wir an die Hunde.</VME_GodKing_Radicals.description>
+    <!-- EN: cosmic cultists -->
+    <VME_Cosmic_Cultists.label>kosmische Kultisten</VME_Cosmic_Cultists.label>
+    <!-- EN: The stars above sing to us, and we respond in kind. May their everlasting glow illuminate the threads of our fate which rest so wearily upon a most capricious spindle. Bathe oneself in the hallowed moonlight and let astral workings of the architects of fate guide you. -->
+    <VME_Cosmic_Cultists.description>Die Sterne über uns singen zu uns, und wir antworten ihnen. Möge ihr ewiges Leuchten die Fäden unseres Schicksals erhellen, die so müde auf einer höchst launischen Spindel ruhen. Bade im geheiligten Mondlicht und lass dich vom astralen Wirken der Schicksalsarchitekten leiten.</VME_Cosmic_Cultists.description>
+    <!-- EN: flame seers -->
+    <VME_Flame_Seers.label>Flammenseher</VME_Flame_Seers.label>
+    <!-- EN: In the beginning - There was flame, and from flame, came warmth, and from warmth, came life. Blessed are we to be enraptured in the gross incandescence of the sun above. -->
+    <VME_Flame_Seers.description>Am Anfang war die Flamme, und aus der Flamme kam Wärme, und aus der Wärme kam Leben. Gesegnet sind wir, entrückt in der gewaltigen Glut der Sonne über uns.</VME_Flame_Seers.description>
+    <!-- EN: dwarven artificers -->
+    <VME_Dwarven_Artificers.label>zwergische Kunstschmiede</VME_Dwarven_Artificers.label>
+    <!-- EN: No day is better spent than a day in a hot forge. With our hammers we will echo the roar of flame and the ringing of steel through our mountain halls. Should we put in ample work, our Forgefathers will reward us with a supper fungus in excess so that we may fuel our bodies, just as we fuel our kilns. -->
+    <VME_Dwarven_Artificers.description>Kein Tag ist besser verbracht als ein Tag an der heißen Esse. Mit unseren Hämmern lassen wir das Brüllen der Flammen und das Klingen des Stahls durch unsere Berghallen hallen. Arbeiten wir fleißig, belohnen uns unsere Schmiedeväter mit Pilzen im Überfluss, damit wir unsere Körper befeuern können, so wie wir unsere Öfen befeuern.</VME_Dwarven_Artificers.description>
+    <!-- EN: nordic matriarchy -->
+    <VME_Nordic_Matriarchy.label>nordisches Matriarchat</VME_Nordic_Matriarchy.label>
+    <!-- EN: It is by the flurry of snow and crashing of waves we lead our people to the afterlife. Die an honorable death or answer to our shield-maiden. -->
+    <VME_Nordic_Matriarchy.description>Im Schneegestöber und im Tosen der Wellen führen wir unser Volk ins Jenseits. Stirb einen ehrenvollen Tod oder steh unserer Schildmaid Rede und Antwort.</VME_Nordic_Matriarchy.description>
+    <!-- EN: steamworld ne'er-do-wells -->
+    <VME_Steamworld_Neerdowells.label>Steamworld-Taugenichtse</VME_Steamworld_Neerdowells.label>
+    <!-- EN: From saloon to stable we're honest muffalopokes and live by one simple rule. ‘You don't get to live a bad life and have good things happen to you’. ‘Course, not all of us seem too convinced... Just don’t let the long arm of the law catch up y’all, ya’ hear? -->
+    <VME_Steamworld_Neerdowells.description>Vom Saloon bis zum Stall sind wir ehrliche Muffalo-Treiber und leben nach einer einfachen Regel: "Wer ein schlechtes Leben führt, dem passiert nichts Gutes." Wobei nicht alle von uns so recht davon überzeugt zu sein scheinen ... Lasst euch bloß nicht vom langen Arm des Gesetzes erwischen, kapiert?</VME_Steamworld_Neerdowells.description>
+    <!-- EN: medieval monarchists -->
+    <VME_Medieval_Monarchists.label>mittelalterliche Monarchisten</VME_Medieval_Monarchists.label>
+    <!-- EN: Our sires and grandsires all followed the foresight and guidance of our King, long may he reign, and we shall do no different. Should another kingdom find it preferable to resort to bow and blade, we have no hesitation in making them our serfs. -->
+    <VME_Medieval_Monarchists.description>Unsere Väter und Großväter folgten alle der Weitsicht und Führung unseres Königs, möge er lange herrschen, und wir werden es ihnen gleichtun. Zieht ein anderes Königreich Bogen und Klinge vor, machen wir es ohne Zögern zu unseren Leibeigenen.</VME_Medieval_Monarchists.description>
+    <!-- EN: pleasure extremists -->
+    <VME_Pleasure_Extremists.label>Vergnügungsextremisten</VME_Pleasure_Extremists.label>
+    <!-- EN: Never shall our muscles ache with pain nor shall our hearts swell with sadness. We should embrace all pleasures, even forbidden carnal desires such as luxurious meat or risqué lusting should all be explored. -->
+    <VME_Pleasure_Extremists.description>Niemals sollen unsere Muskeln vor Schmerz pochen, niemals soll Trauer unsere Herzen schwellen lassen. Wir sollen alle Freuden annehmen, und selbst verbotene fleischliche Begierden wie üppiges Fleisch oder gewagte Lüste wollen erkundet werden.</VME_Pleasure_Extremists.description>
+    <!-- EN: eastern revivalists -->
+    <VME_Eastern_Revivalists.label>östliche Erneuerer</VME_Eastern_Revivalists.label>
+    <!-- EN: We are born without sin and should do our best to remain upon the path of many virtues. Respect the wisdom of the wind and those who have lived many summers to feel it caress their faces. Beyond all else, keep your blade near and combat prowess honed should those you once called brothers turn against you. -->
+    <VME_Eastern_Revivalists.description>Wir werden ohne Sünde geboren und sollten unser Bestes tun, auf dem Pfad der vielen Tugenden zu bleiben. Achte die Weisheit des Windes und derer, die viele Sommer erlebt haben, um ihn auf ihrem Gesicht zu spüren. Vor allem aber halte deine Klinge nah und dein Kampfgeschick scharf, falls sich jene gegen dich wenden, die du einst Brüder nanntest.</VME_Eastern_Revivalists.description>
+    <!-- EN: primitivistic nomads -->
+    <VME_Primitivistic_Nomads.label>primitivistische Nomaden</VME_Primitivistic_Nomads.label>
+    <!-- EN: For eons have our people wandered this world with little more than steed and saddle, traveling the roads less traveled with only the stars to guide them. From the frigid winter mutes to the teeming jungle canopies, we seek the same answers our ancestors once did. -->
+    <VME_Primitivistic_Nomads.description>Seit Äonen durchstreift unser Volk diese Welt mit kaum mehr als Ross und Sattel, auf wenig begangenen Wegen, nur von den Sternen geleitet. Von der eisigen Wintertundra bis zu den wimmelnden Baumkronen des Dschungels suchen wir dieselben Antworten wie einst unsere Vorfahren.</VME_Primitivistic_Nomads.description>
+    <!-- EN: pestilent doomsayers -->
+    <VME_Pestilent_Doomsayers.label>pestbringende Untergangspropheten</VME_Pestilent_Doomsayers.label>
+    <!-- EN: The body is a vessel for experimentation and mutation alike. Should one deligitantly push their flesh to its limits they shall be rewarded by the plague god with a most joyous farewell from this doomed world. -->
+    <VME_Pestilent_Doomsayers.description>Der Körper ist ein Gefäß für Experimente und Mutationen gleichermaßen. Wer sein Fleisch fleißig an seine Grenzen treibt, den belohnt der Seuchengott mit einem höchst freudigen Abschied von dieser verdammten Welt.</VME_Pestilent_Doomsayers.description>
+    <!-- EN: insectoid psykers -->
+    <VME_Insectoid_Psykers.label>insektoide Psioniker</VME_Insectoid_Psykers.label>
+    <!-- EN: Insects, while seen by most as vermin, are truthfully the most synchronized and organized society found in all of nature; only the truly blind would view them as below us. We can’t begin to unravel the boundless goals of the Insectoid Queen and her hives. We should seek to mimic them, so that we can further understand their ways. -->
+    <VME_Insectoid_Psykers.description>Insekten gelten den meisten als Ungeziefer, doch in Wahrheit sind sie die am besten abgestimmte und organisierte Gesellschaft der ganzen Natur. Nur wer wirklich blind ist, sieht sie unter uns. Die grenzenlosen Ziele der Insektoidenkönigin und ihrer Schwärme können wir nicht einmal ansatzweise ergründen. Wir sollten sie nachahmen, um ihre Wege besser zu verstehen.</VME_Insectoid_Psykers.description>
+    <!-- EN: mechanoid technocrat -->
+    <VME_Mechanoid_Technocrat.label>Mechanoiden-Technokraten</VME_Mechanoid_Technocrat.label>
+    <!-- EN: To think a creature capable of infinite stamina and free from the burdens of free thought is meant to serve mankind is beyond foolish. We can’t begin to unravel the boundless goals of the machine consciousness. We should seek to mimic them so that we can further placate their hostility. -->
+    <VME_Mechanoid_Technocrat.description>Zu glauben, ein Wesen mit unendlicher Ausdauer, frei von der Bürde freien Denkens, sei dazu bestimmt, der Menschheit zu dienen, ist mehr als töricht. Die grenzenlosen Ziele des Maschinenbewusstseins können wir nicht einmal ansatzweise ergründen. Wir sollten sie nachahmen, um ihre Feindseligkeit weiter zu besänftigen.</VME_Mechanoid_Technocrat.description>
+    <!-- EN: ecological fascists -->
+    <VME_Ecological_Fascists.label>Ökofaschisten</VME_Ecological_Fascists.label>
+    <!-- EN: Spare absolutely no one who dares to pollute or otherwise taint mother nature's soil with their pathetic existence. May our frail bodies give way to nourish the trees that loom over us. Respect the planet we walk or perish at the behest of our Seedseer. -->
+    <VME_Ecological_Fascists.description>Verschone niemanden, der es wagt, den Boden von Mutter Natur mit seiner erbärmlichen Existenz zu verschmutzen oder zu besudeln. Mögen unsere schwachen Körper vergehen, um die Bäume zu nähren, die über uns aufragen. Achte den Planeten, auf dem du wandelst, oder geh auf Geheiß unseres Saatsehers zugrunde.</VME_Ecological_Fascists.description>
+</LanguageData>

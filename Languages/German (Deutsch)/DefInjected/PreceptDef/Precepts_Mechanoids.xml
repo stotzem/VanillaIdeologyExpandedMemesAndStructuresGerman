@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: exalted -->
+    <VME_Mechanoids_Exalted.label>verherrlicht</VME_Mechanoids_Exalted.label>
+    <!-- EN: To destroy a mechanoid is a short-sighted and foolish act. -->
+    <VME_Mechanoids_Exalted.description>Einen Mechanoiden zu zerstören, ist kurzsichtig und töricht.</VME_Mechanoids_Exalted.description>
+    <!-- EN: despised -->
+    <VME_Mechanoids_Despised.label>verachtet</VME_Mechanoids_Despised.label>
+    <!-- EN: Mechanoids are an abomination, a reminder of man's hubris. -->
+    <VME_Mechanoids_Despised.description>Mechanoiden sind eine Abscheulichkeit, eine Erinnerung an die Hybris der Menschheit.</VME_Mechanoids_Despised.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: abhorrent -->
+    <VME_InsectMeatEating_Sacrilegious.label>verhasst</VME_InsectMeatEating_Sacrilegious.label>
+    <!-- EN: Eating the flesh of insects is vile and disgusting. -->
+    <VME_InsectMeatEating_Sacrilegious.description>Das Fleisch von Insekten zu essen, ist abstoßend und widerlich.</VME_InsectMeatEating_Sacrilegious.description>
+    <!-- EN: don't care -->
+    <VME_InsectMeatEating_DontCare.label>egal</VME_InsectMeatEating_DontCare.label>
+    <!-- EN: Insect meat is just another type of meat. -->
+    <VME_InsectMeatEating_DontCare.description>Insektenfleisch ist einfach eine weitere Fleischsorte.</VME_InsectMeatEating_DontCare.description>
+</LanguageData>

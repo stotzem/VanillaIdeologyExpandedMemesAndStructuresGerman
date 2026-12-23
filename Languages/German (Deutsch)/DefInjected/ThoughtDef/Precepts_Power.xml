@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: divine rule -->
+    <VME_Power_Exalted.stages.0.label>göttliche Herrschaft</VME_Power_Exalted.stages.0.label>
+    <!-- EN: My rule is supreme, akin to a god. -->
+    <VME_Power_Exalted.stages.0.description>Meine Herrschaft ist unumschränkt, gleich der eines Gottes.</VME_Power_Exalted.stages.0.description>
+    <!-- EN: in a position of power -->
+    <VME_Power_Desired.stages.0.label>in einer Machtposition</VME_Power_Desired.stages.0.label>
+    <!-- EN: I feel important and everyone looks up to me. -->
+    <VME_Power_Desired.stages.0.description>Ich fühle mich wichtig, und alle sehen zu mir auf.</VME_Power_Desired.stages.0.description>
+    <!-- EN: i am important -->
+    <VME_Power_Preferred.stages.0.label>ich bin wichtig</VME_Power_Preferred.stages.0.label>
+    <!-- EN: I feel reasonably important. -->
+    <VME_Power_Preferred.stages.0.description>Ich fühle mich einigermaßen wichtig.</VME_Power_Preferred.stages.0.description>
+</LanguageData>

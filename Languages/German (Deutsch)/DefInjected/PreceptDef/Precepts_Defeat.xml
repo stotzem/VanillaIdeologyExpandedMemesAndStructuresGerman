@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: dishonorable -->
+    <VME_Defeat_Dishonorable.label>ehrlos</VME_Defeat_Dishonorable.label>
+    <!-- EN: Suffering a setback on the battlefield is an insult to body, mind, and spirit.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - A colonist that is downed in combat by a humanlike enemy twice in less than 30 days will start requiring a ceremonial suicide ritual to cleanse his dishonor. Mechanoids and animals don't count for this. -->
+    <VME_Defeat_Dishonorable.description>Auf dem Schlachtfeld zu unterliegen, ist eine Beleidigung für Körper, Geist und Seele.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Wird ein Kolonist innerhalb von weniger als 30 Tagen zweimal im Kampf von einem menschenähnlichen Gegner niedergestreckt, verlangt er einen zeremoniellen Freitod, um seine Schande reinzuwaschen. Mechanoiden und Tiere zählen nicht.</VME_Defeat_Dishonorable.description>
+</LanguageData>

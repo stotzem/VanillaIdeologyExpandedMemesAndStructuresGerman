@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <VME_Travel_Desired.label>erwünscht</VME_Travel_Desired.label>
+    <!-- EN: It's important to travel the planet and never stay anywhere for too long. -->
+    <VME_Travel_Desired.description>Es ist wichtig, den Planeten zu bereisen und nirgendwo zu lange zu bleiben.</VME_Travel_Desired.description>
+    <!-- EN: Traveled (less than 5 days ago) -->
+    <VME_Travel_Desired.comps.0.thoughtStageDescriptions.0>Gereist (vor weniger als 5 Tagen)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Traveled (less than 10 days ago) -->
+    <VME_Travel_Desired.comps.0.thoughtStageDescriptions.1>Gereist (vor weniger als 10 Tagen)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Traveled (less than 15 days ago) -->
+    <VME_Travel_Desired.comps.0.thoughtStageDescriptions.2>Gereist (vor weniger als 15 Tagen)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Traveled (less than 60 days ago) -->
+    <VME_Travel_Desired.comps.0.thoughtStageDescriptions.3>Gereist (vor weniger als 60 Tagen)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: despised -->
+    <VME_Travel_Despised.label>verachtet</VME_Travel_Despised.label>
+    <!-- EN: Every moment spent away from home is a waste of time, traveling is pointless. -->
+    <VME_Travel_Despised.description>Jeder Moment fern der Heimat ist verschwendete Zeit. Reisen ist sinnlos.</VME_Travel_Despised.description>
+    <!-- EN: Traveled (less than 5 days ago) -->
+    <VME_Travel_Despised.comps.0.thoughtStageDescriptions.0>Gereist (vor weniger als 5 Tagen)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Traveled (less than 10 days ago) -->
+    <VME_Travel_Despised.comps.0.thoughtStageDescriptions.1>Gereist (vor weniger als 10 Tagen)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Traveled (less than 15 days ago) -->
+    <VME_Travel_Despised.comps.0.thoughtStageDescriptions.2>Gereist (vor weniger als 15 Tagen)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Traveled (less than 60 days ago) -->
+    <VME_Travel_Despised.comps.0.thoughtStageDescriptions.3>Gereist (vor weniger als 60 Tagen)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.3>
+</LanguageData>

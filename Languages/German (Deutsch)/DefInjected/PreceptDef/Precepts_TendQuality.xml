@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: increased -->
+    <VME_TendQuality_Increased.label>erhöht</VME_TendQuality_Increased.label>
+    <!-- EN: Tending wounds should be taken seriously. -->
+    <VME_TendQuality_Increased.description>Die Behandlung von Wunden sollte man ernst nehmen.</VME_TendQuality_Increased.description>
+</LanguageData>

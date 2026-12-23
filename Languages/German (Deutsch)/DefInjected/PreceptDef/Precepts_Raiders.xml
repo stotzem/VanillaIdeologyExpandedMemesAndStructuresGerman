@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Less than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+    <VME_Raiding_Honorable.comps.3.thoughtStageDescriptions.0>Weniger als {DAYSSINCELASTRAIDTHRESHOLD} Tage seit unserem letzten Überfall</VME_Raiding_Honorable.comps.3.thoughtStageDescriptions.0>
+    <!-- EN: More than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+    <VME_Raiding_Honorable.comps.3.thoughtStageDescriptions.1>Mehr als {DAYSSINCELASTRAIDTHRESHOLD} Tage seit unserem letzten Überfall</VME_Raiding_Honorable.comps.3.thoughtStageDescriptions.1>
+    <!-- EN: honorable -->
+    <VME_Raiding_Honorable.label>ehrenhaft</VME_Raiding_Honorable.label>
+    <!-- EN: Strength and honor can be achieved by raiding other settlements. -->
+    <VME_Raiding_Honorable.description>Stärke und Ehre lassen sich durch Überfälle auf andere Siedlungen erlangen.</VME_Raiding_Honorable.description>
+    <!-- EN: Less than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+    <VME_Raiding_Abhorrent.comps.3.thoughtStageDescriptions.0>Weniger als {DAYSSINCELASTRAIDTHRESHOLD} Tage seit unserem letzten Überfall</VME_Raiding_Abhorrent.comps.3.thoughtStageDescriptions.0>
+    <!-- EN: More than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+    <VME_Raiding_Abhorrent.comps.3.thoughtStageDescriptions.1>Mehr als {DAYSSINCELASTRAIDTHRESHOLD} Tage seit unserem letzten Überfall</VME_Raiding_Abhorrent.comps.3.thoughtStageDescriptions.1>
+    <!-- EN: abhorrent -->
+    <VME_Raiding_Abhorrent.label>verhasst</VME_Raiding_Abhorrent.label>
+    <!-- EN: It is shameful to attack or take from those weaker than you.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Any raid will trigger this precept. Even those with a defensive focus such as problem causers. Yes, it's tough. -->
+    <VME_Raiding_Abhorrent.description>Es ist schändlich, Schwächere anzugreifen oder ihnen etwas wegzunehmen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Jeder Überfall löst dieses Gebot aus, auch solche mit defensivem Ziel wie gegen Unruhestifter. Ja, das ist hart.</VME_Raiding_Abhorrent.description>
+</LanguageData>

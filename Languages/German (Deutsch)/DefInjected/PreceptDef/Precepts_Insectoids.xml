@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: exalted -->
+    <VME_Insectoids_Exalted.label>verherrlicht</VME_Insectoids_Exalted.label>
+    <!-- EN: Insects are not our enemies, only misunderstood. -->
+    <VME_Insectoids_Exalted.description>Insekten sind nicht unsere Feinde, nur missverstanden.</VME_Insectoids_Exalted.description>
+    <!-- EN: despised -->
+    <VME_Insectoids_Despised.label>verachtet</VME_Insectoids_Despised.label>
+    <!-- EN: Insects are our enemies, a plague that deserves to be exterminated. -->
+    <VME_Insectoids_Despised.description>Insekten sind unsere Feinde, eine Plage, die ausgerottet gehört.</VME_Insectoids_Despised.description>
+</LanguageData>

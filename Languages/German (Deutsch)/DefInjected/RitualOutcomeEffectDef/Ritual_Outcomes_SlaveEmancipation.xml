@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <VME_SlaveEmancipationOutcome.description>Je nach Qualität des Rituals erhalten die Teilnehmer für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.</VME_SlaveEmancipationOutcome.description>
+    <!-- EN: room impressiveness -->
+    <VME_SlaveEmancipationOutcome.comps.0.label>Raumeindruck</VME_SlaveEmancipationOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <VME_SlaveEmancipationOutcome.comps.1.label>Teilnehmerzahl</VME_SlaveEmancipationOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <VME_SlaveEmancipationOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</VME_SlaveEmancipationOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <VME_SlaveEmancipationOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</VME_SlaveEmancipationOutcome.comps.2.labelAbstract>
+    <!-- EN: Demagogic -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.0.label>Demagogisch</VME_SlaveEmancipationOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was horribly demagogic! We ended up looking as the evil guys here... With such a display, it's unlikely anyone will freely want to join the colony. -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.0.description>Das Ritual '{0}' war fürchterlich demagogisch! Am Ende standen wir hier als die Bösen da ... Nach so einem Auftritt wird kaum jemand freiwillig der Kolonie beitreten wollen.</VME_SlaveEmancipationOutcome.outcomeChances.0.description>
+    <!-- EN: Freethinking -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.1.label>Freigeistig</VME_SlaveEmancipationOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was a nice display of freethinking. Our leader's speech was clear and succint, explaining all the evils of slavery in a concise way. Participating slaves have a 25% chance of joining the colony. -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.1.description>Das Ritual '{0}' war ein schönes Zeichen freien Denkens. Die Rede unseres Anführers war klar und prägnant und erklärte alle Übel der Sklaverei auf den Punkt. Teilnehmende Sklaven treten mit 25 % Wahrscheinlichkeit der Kolonie bei.</VME_SlaveEmancipationOutcome.outcomeChances.1.description>
+    <!-- EN: Unshackling -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.2.label>Entfesselnd</VME_SlaveEmancipationOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was unshackling. Our leader's speech was very inspiring, detailing all the evils caused by slavery and the immense advantages of a free society. Participating slaves have a 50% chance of joining the colony. -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.2.description>Das Ritual '{0}' war entfesselnd. Die Rede unseres Anführers war sehr inspirierend. Sie schilderte alle Übel der Sklaverei und die immensen Vorteile einer freien Gesellschaft. Teilnehmende Sklaven treten mit 50 % Wahrscheinlichkeit der Kolonie bei.</VME_SlaveEmancipationOutcome.outcomeChances.2.description>
+    <!-- EN: Liberating -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.3.label>Befreiend</VME_SlaveEmancipationOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was liberating! Our leader's speech was a masterclass in extolling the virtues of a free society, liberated for the shackles of slavery. Participating slaves have a 75% chance of joining the colony. -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.3.description>Das Ritual '{0}' war befreiend! Die Rede unseres Anführers war eine Meisterleistung im Preisen der Tugenden einer freien Gesellschaft, befreit von den Fesseln der Sklaverei. Teilnehmende Sklaven treten mit 75 % Wahrscheinlichkeit der Kolonie bei.</VME_SlaveEmancipationOutcome.outcomeChances.3.description>
+    <!-- EN: Amazing -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.4.label>Großartig</VME_SlaveEmancipationOutcome.outcomeChances.4.label>
+    <!-- EN: The {0} was amazing! Legends will be told about our leader's speech, and how those words will resonate in the future, elevating the cause of emancipation. Participating slaves have a 100% chance of joining the colony. -->
+    <VME_SlaveEmancipationOutcome.outcomeChances.4.description>Das Ritual '{0}' war großartig! Über die Rede unseres Anführers wird man Legenden erzählen, und ihre Worte werden in der Zukunft nachhallen und die Sache der Emanzipation voranbringen. Teilnehmende Sklaven treten mit 100 % Wahrscheinlichkeit der Kolonie bei.</VME_SlaveEmancipationOutcome.outcomeChances.4.description>
+</LanguageData>

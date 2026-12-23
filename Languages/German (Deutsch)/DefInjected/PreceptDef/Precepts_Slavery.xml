@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: forbidden -->
+    <VME_Slavery_Forbidden.label>verboten</VME_Slavery_Forbidden.label>
+    <!-- EN: Slavery is a forbidden practice, and slaves deserve our respect. The only reason to purchase a slave is with intent to immediately free them. -->
+    <VME_Slavery_Forbidden.description>Sklaverei ist verboten, und Sklaven verdienen unseren Respekt. Der einzige Grund, einen Sklaven zu kaufen, ist, ihn sofort freizulassen.</VME_Slavery_Forbidden.description>
+    <!-- EN: Any slave in colony (until emancipated) -->
+    <VME_Slavery_Forbidden.comps.0.description>Sklaven in der Kolonie (bis zur Freilassung)</VME_Slavery_Forbidden.comps.0.description>
+</LanguageData>

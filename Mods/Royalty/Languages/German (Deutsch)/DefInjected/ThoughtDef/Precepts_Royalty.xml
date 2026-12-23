@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: royalty: yeoman -->
+    <VME_Royalty_Exalted.stages.0.label>Adel: Novize</VME_Royalty_Exalted.stages.0.label>
+    <!-- EN: royalty: acolyte -->
+    <VME_Royalty_Exalted.stages.1.label>Adel: Akolyth</VME_Royalty_Exalted.stages.1.label>
+    <!-- EN: royalty: knight -->
+    <VME_Royalty_Exalted.stages.2.label>Adel: Ritter</VME_Royalty_Exalted.stages.2.label>
+    <!-- EN: royalty: praetor -->
+    <VME_Royalty_Exalted.stages.3.label>Adel: Prätor</VME_Royalty_Exalted.stages.3.label>
+    <!-- EN: royalty: baron -->
+    <VME_Royalty_Exalted.stages.4.label>Adel: Baron</VME_Royalty_Exalted.stages.4.label>
+    <!-- EN: royalty: count -->
+    <VME_Royalty_Exalted.stages.5.label>Adel: Archon</VME_Royalty_Exalted.stages.5.label>
+    <!-- EN: royalty: archcount -->
+    <VME_Royalty_Exalted.stages.6.label>Adel: Erzgraf</VME_Royalty_Exalted.stages.6.label>
+    <!-- EN: royalty: marquess -->
+    <VME_Royalty_Exalted.stages.7.label>Adel: Marquis</VME_Royalty_Exalted.stages.7.label>
+    <!-- EN: royalty: duke -->
+    <VME_Royalty_Exalted.stages.8.label>Adel: Dominus</VME_Royalty_Exalted.stages.8.label>
+    <!-- EN: royalty: archduke -->
+    <VME_Royalty_Exalted.stages.9.label>Adel: Erzherzog</VME_Royalty_Exalted.stages.9.label>
+    <!-- EN: royalty: consul -->
+    <VME_Royalty_Exalted.stages.10.label>Adel: Konsul</VME_Royalty_Exalted.stages.10.label>
+    <!-- EN: royalty: magister -->
+    <VME_Royalty_Exalted.stages.11.label>Adel: Magister</VME_Royalty_Exalted.stages.11.label>
+    <!-- EN: royalty: despot -->
+    <VME_Royalty_Exalted.stages.12.label>Adel: Despot</VME_Royalty_Exalted.stages.12.label>
+    <!-- EN: royalty: stellarch -->
+    <VME_Royalty_Exalted.stages.13.label>Adel: Stellarch</VME_Royalty_Exalted.stages.13.label>
+    <!-- EN: royalty: high stellarch -->
+    <VME_Royalty_Exalted.stages.14.label>Adel: Hochstellarch</VME_Royalty_Exalted.stages.14.label>
+    <!-- EN: royalty -->
+    <VME_Royalty_Respected.stages.0.label>Adel</VME_Royalty_Respected.stages.0.label>
+    <!-- EN: royalty -->
+    <VME_Royalty_Disliked.stages.0.label>Adel</VME_Royalty_Disliked.stages.0.label>
+    <!-- EN: royalty: yeoman -->
+    <VME_Royalty_Hated.stages.0.label>Adel: Novize</VME_Royalty_Hated.stages.0.label>
+    <!-- EN: royalty: acolyte -->
+    <VME_Royalty_Hated.stages.1.label>Adel: Akolyth</VME_Royalty_Hated.stages.1.label>
+    <!-- EN: royalty: knight -->
+    <VME_Royalty_Hated.stages.2.label>Adel: Ritter</VME_Royalty_Hated.stages.2.label>
+    <!-- EN: royalty: praetor -->
+    <VME_Royalty_Hated.stages.3.label>Adel: Prätor</VME_Royalty_Hated.stages.3.label>
+    <!-- EN: royalty: baron -->
+    <VME_Royalty_Hated.stages.4.label>Adel: Baron</VME_Royalty_Hated.stages.4.label>
+    <!-- EN: royalty: count -->
+    <VME_Royalty_Hated.stages.5.label>Adel: Archon</VME_Royalty_Hated.stages.5.label>
+    <!-- EN: royalty: archcount -->
+    <VME_Royalty_Hated.stages.6.label>Adel: Erzgraf</VME_Royalty_Hated.stages.6.label>
+    <!-- EN: royalty: marquess -->
+    <VME_Royalty_Hated.stages.7.label>Adel: Marquis</VME_Royalty_Hated.stages.7.label>
+    <!-- EN: royalty: duke -->
+    <VME_Royalty_Hated.stages.8.label>Adel: Dominus</VME_Royalty_Hated.stages.8.label>
+    <!-- EN: royalty: archduke -->
+    <VME_Royalty_Hated.stages.9.label>Adel: Erzherzog</VME_Royalty_Hated.stages.9.label>
+    <!-- EN: royalty: consul -->
+    <VME_Royalty_Hated.stages.10.label>Adel: Konsul</VME_Royalty_Hated.stages.10.label>
+    <!-- EN: royalty: magister -->
+    <VME_Royalty_Hated.stages.11.label>Adel: Magister</VME_Royalty_Hated.stages.11.label>
+    <!-- EN: royalty: despot -->
+    <VME_Royalty_Hated.stages.12.label>Adel: Despot</VME_Royalty_Hated.stages.12.label>
+    <!-- EN: royalty: stellarch -->
+    <VME_Royalty_Hated.stages.13.label>Adel: Stellarch</VME_Royalty_Hated.stages.13.label>
+    <!-- EN: royalty: high stellarch -->
+    <VME_Royalty_Hated.stages.14.label>Adel: Hochstellarch</VME_Royalty_Hated.stages.14.label>
+</LanguageData>

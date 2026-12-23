@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Fine stone tiles in a corporate style for expressing economic status. Slow to construct. -->
+    <VME_CorporateFineTileSandstone.description>Feine Steinfliesen im korporativen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_CorporateFineTileSandstone.description>
+    <!-- EN: corporate fine sandstone tile -->
+    <VME_CorporateFineTileSandstone.label>korporative feine Fliese aus Sandstein</VME_CorporateFineTileSandstone.label>
+    <!-- EN: Fine stone tiles in a corporate style for expressing economic status. Slow to construct. -->
+    <VME_CorporateFineTileGranite.description>Feine Steinfliesen im korporativen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_CorporateFineTileGranite.description>
+    <!-- EN: corporate fine granite tile -->
+    <VME_CorporateFineTileGranite.label>korporative feine Fliese aus Granit</VME_CorporateFineTileGranite.label>
+    <!-- EN: Fine stone tiles in a corporate style for expressing economic status. Slow to construct. -->
+    <VME_CorporateFineTileLimestone.description>Feine Steinfliesen im korporativen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_CorporateFineTileLimestone.description>
+    <!-- EN: corporate fine limestone tile -->
+    <VME_CorporateFineTileLimestone.label>korporative feine Fliese aus Kalkstein</VME_CorporateFineTileLimestone.label>
+    <!-- EN: Fine stone tiles in a corporate style for expressing economic status. Slow to construct. -->
+    <VME_CorporateFineTileSlate.description>Feine Steinfliesen im korporativen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_CorporateFineTileSlate.description>
+    <!-- EN: corporate fine slate tile -->
+    <VME_CorporateFineTileSlate.label>korporative feine Fliese aus Schiefer</VME_CorporateFineTileSlate.label>
+    <!-- EN: Fine stone tiles in a corporate style for expressing economic status. Slow to construct. -->
+    <VME_CorporateFineTileMarble.description>Feine Steinfliesen im korporativen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_CorporateFineTileMarble.description>
+    <!-- EN: corporate fine marble tile -->
+    <VME_CorporateFineTileMarble.label>korporative feine Fliese aus Marmor</VME_CorporateFineTileMarble.label>
+    <!-- EN: Fine stone tiles in a shintao style for expressing economic status. Slow to construct. -->
+    <VME_ShintaoFineTileSandstone.description>Feine Steinfliesen im shintaoistischen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_ShintaoFineTileSandstone.description>
+    <!-- EN: shintao fine sandstone tile -->
+    <VME_ShintaoFineTileSandstone.label>shintaoistische feine Fliese aus Sandstein</VME_ShintaoFineTileSandstone.label>
+    <!-- EN: Fine stone tiles in a shintao style for expressing economic status. Slow to construct. -->
+    <VME_ShintaoFineTileGranite.description>Feine Steinfliesen im shintaoistischen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_ShintaoFineTileGranite.description>
+    <!-- EN: shintao fine granite tile -->
+    <VME_ShintaoFineTileGranite.label>shintaoistische feine Fliese aus Granit</VME_ShintaoFineTileGranite.label>
+    <!-- EN: Fine stone tiles in a shintao style for expressing economic status. Slow to construct. -->
+    <VME_ShintaoFineTileLimestone.description>Feine Steinfliesen im shintaoistischen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_ShintaoFineTileLimestone.description>
+    <!-- EN: shintao fine limestone tile -->
+    <VME_ShintaoFineTileLimestone.label>shintaoistische feine Fliese aus Kalkstein</VME_ShintaoFineTileLimestone.label>
+    <!-- EN: Fine stone tiles in a shintao style for expressing economic status. Slow to construct. -->
+    <VME_ShintaoFineTileSlate.description>Feine Steinfliesen im shintaoistischen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_ShintaoFineTileSlate.description>
+    <!-- EN: shintao fine slate tile -->
+    <VME_ShintaoFineTileSlate.label>shintaoistische feine Fliese aus Schiefer</VME_ShintaoFineTileSlate.label>
+    <!-- EN: Fine stone tiles in a shintao style for expressing economic status. Slow to construct. -->
+    <VME_ShintaoFineTileMarble.description>Feine Steinfliesen im shintaoistischen Stil, um wirtschaftlichen Status zur Schau zu stellen. Langsam zu bauen.</VME_ShintaoFineTileMarble.description>
+    <!-- EN: shintao fine marble tile -->
+    <VME_ShintaoFineTileMarble.label>shintaoistische feine Fliese aus Marmor</VME_ShintaoFineTileMarble.label>
+    <!-- EN: shintao red carpet -->
+    <VME_ShintaoCarpetRed.label>shintaoistischer Teppich (rot)</VME_ShintaoCarpetRed.label>
+    <!-- EN: Plush carpet in a lovely rose hue. -->
+    <VME_ShintaoCarpetRed.description>Plüschiger Teppich in einem schönen Rosenton.</VME_ShintaoCarpetRed.description>
+    <!-- EN: shintao green carpet -->
+    <VME_ShintaoCarpetGreen.label>shintaoistischer Teppich (grün)</VME_ShintaoCarpetGreen.label>
+    <!-- EN: Naturalistic-feeling green carpet. Earth tones, dude. -->
+    <VME_ShintaoCarpetGreen.description>Naturverbundener grüner Teppich. Erdtöne, Alter.</VME_ShintaoCarpetGreen.description>
+    <!-- EN: shintao blue carpet -->
+    <VME_ShintaoCarpetBlue.label>shintaoistischer Teppich (blau)</VME_ShintaoCarpetBlue.label>
+    <!-- EN: Toe-hugging plush carpet in a cool blue color. -->
+    <VME_ShintaoCarpetBlue.description>Zehenschmeichelnder Plüschteppich in kühlem Blau.</VME_ShintaoCarpetBlue.description>
+    <!-- EN: shintao cream carpet -->
+    <VME_ShintaoCarpetCream.label>shintaoistischer Teppich (Creme)</VME_ShintaoCarpetCream.label>
+    <!-- EN: Inviting cream-colored carpet. -->
+    <VME_ShintaoCarpetCream.description>Einladender cremefarbener Teppich.</VME_ShintaoCarpetCream.description>
+    <!-- EN: shintao dark carpet -->
+    <VME_ShintaoCarpetDark.label>shintaoistischer Teppich (dunkel)</VME_ShintaoCarpetDark.label>
+    <!-- EN: Professional-looking dark gray carpet. -->
+    <VME_ShintaoCarpetDark.description>Professionell wirkender dunkelgrauer Teppich.</VME_ShintaoCarpetDark.description>
+    <!-- EN: fine shintao burgundy carpet -->
+    <VME_ShintaoCarpetFineBurgundy.label>feiner shintaoistischer Teppich (burgundrot)</VME_ShintaoCarpetFineBurgundy.label>
+    <!-- EN: Classic burgundy carpet for that classic rich look. -->
+    <VME_ShintaoCarpetFineBurgundy.description>Klassischer burgundroter Teppich für den klassisch reichen Look.</VME_ShintaoCarpetFineBurgundy.description>
+    <!-- EN: fine shintao indigo carpet -->
+    <VME_ShintaoCarpetFineIndigo.label>feiner shintaoistischer Teppich (purpur)</VME_ShintaoCarpetFineIndigo.label>
+    <!-- EN: Soft and silky indigo carpet, for that extra sense of pomp. -->
+    <VME_ShintaoCarpetFineIndigo.description>Weicher, seidiger purpurner Teppich für extra viel Prunk.</VME_ShintaoCarpetFineIndigo.description>
+    <!-- EN: fine shintao white carpet -->
+    <VME_ShintaoCarpetFineWhite.label>feiner shintaoistischer Teppich (weiß)</VME_ShintaoCarpetFineWhite.label>
+    <!-- EN: Sublime white carpet, glimmering with subtle patterns. -->
+    <VME_ShintaoCarpetFineWhite.description>Erhabener weißer Teppich, schimmernd mit feinen Mustern.</VME_ShintaoCarpetFineWhite.description>
+</LanguageData>

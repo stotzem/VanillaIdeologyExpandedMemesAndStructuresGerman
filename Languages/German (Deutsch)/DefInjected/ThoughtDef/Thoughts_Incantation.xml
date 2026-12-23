@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: squamous incantation -->
+    <VME_SquamousIncantation.stages.0.label>schuppige Beschwörung</VME_SquamousIncantation.stages.0.label>
+    <!-- EN: An indescribably hideous gibbering! I'd even describe it as squamous, but I don't even know what that is! An unutterable word! -->
+    <VME_SquamousIncantation.stages.0.description>Ein unbeschreiblich grässliches Geplapper! Ich würde es sogar schuppig nennen, aber ich weiß nicht einmal, was das heißt! Ein unaussprechliches Wort!</VME_SquamousIncantation.stages.0.description>
+    <!-- EN: accursed incantation -->
+    <VME_AccursedIncantation.stages.0.label>verfluchte Beschwörung</VME_AccursedIncantation.stages.0.label>
+    <!-- EN: A litany of dark morbidities expressed in crime, perversion, and insanity. -->
+    <VME_AccursedIncantation.stages.0.description>Eine Litanei dunkler Morbiditäten, ausgedrückt in Verbrechen, Perversion und Wahnsinn.</VME_AccursedIncantation.stages.0.description>
+    <!-- EN: blasphemous incantation -->
+    <VME_BlasphemousIncantation.stages.0.label>blasphemische Beschwörung</VME_BlasphemousIncantation.stages.0.label>
+    <!-- EN: A promise of hidden and fathomless worlds of strange life which pulsate in the gulfs beyond the stars and press hideously upon our own globe in unholy dimensions which only the dead and the moonstruck can glimpse. -->
+    <VME_BlasphemousIncantation.stages.0.description>Das Versprechen verborgener, unergründlicher Welten fremdartigen Lebens, die in den Abgründen jenseits der Sterne pulsieren und in unheiligen Dimensionen grässlich auf unsere eigene Welt drücken, die nur die Toten und die Mondsüchtigen erblicken können.</VME_BlasphemousIncantation.stages.0.description>
+    <!-- EN: loathsome incantation -->
+    <VME_LoathsomeIncantation.stages.0.label>abscheuliche Beschwörung</VME_LoathsomeIncantation.stages.0.label>
+    <!-- EN: We live on a placid island of ignorance in the midst of black seas of infinity, and it was not meant that we should voyage far. -->
+    <VME_LoathsomeIncantation.stages.0.description>Wir leben auf einer friedlichen Insel der Unwissenheit inmitten schwarzer Meere der Unendlichkeit, und es war nicht vorgesehen, dass wir weit hinausfahren.</VME_LoathsomeIncantation.stages.0.description>
+</LanguageData>

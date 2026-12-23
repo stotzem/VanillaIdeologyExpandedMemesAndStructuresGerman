@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: party host -->
+    <VME_IdeoRole_PartyHost.label>Partygastgeber</VME_IdeoRole_PartyHost.label>
+    <!-- EN: A most jovial hooligan incapable of understanding that not all times can be party time. A party leader is able to throw an amazing party at any time. However, they will find themselves needing about twice the recreation time as the normal person to be happy on a day-to-day basis. -->
+    <VME_IdeoRole_PartyHost.description>Ein überaus fröhlicher Krawallbruder, der nicht begreift, dass nicht immer Partyzeit sein kann. Ein Partygastgeber kann jederzeit eine großartige Party schmeißen, braucht aber etwa doppelt so viel Entspannung wie ein normaler Mensch, um im Alltag glücklich zu sein.</VME_IdeoRole_PartyHost.description>
+</LanguageData>

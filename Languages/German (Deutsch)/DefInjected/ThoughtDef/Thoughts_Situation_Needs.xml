@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: anonymity violated -->
+    <VME_NeedAnonymity.stages.0.label>Anonymität verletzt</VME_NeedAnonymity.stages.0.label>
+    <!-- EN: They know everything, I’m an open book, entirely vulnerable and without a shred of nuance. -->
+    <VME_NeedAnonymity.stages.0.description>Sie wissen alles über mich. Ich bin ein offenes Buch, völlig verletzlich, ohne jedes Geheimnis.</VME_NeedAnonymity.stages.0.description>
+    <!-- EN: anonymity compromised -->
+    <VME_NeedAnonymity.stages.1.label>Anonymität gefährdet</VME_NeedAnonymity.stages.1.label>
+    <!-- EN: My identity has been deeply compromised, I’m so ashamed by the attention I’ve garnered for myself. -->
+    <VME_NeedAnonymity.stages.1.description>Meine Identität ist schwer kompromittiert. Ich schäme mich so für die Aufmerksamkeit, die ich auf mich gezogen habe.</VME_NeedAnonymity.stages.1.description>
+    <!-- EN: anonymity threatened -->
+    <VME_NeedAnonymity.stages.2.label>Anonymität bedroht</VME_NeedAnonymity.stages.2.label>
+    <!-- EN: This can’t be allowed to continue, if I keep this behavior up I’ll be exposed. -->
+    <VME_NeedAnonymity.stages.2.description>So kann das nicht weitergehen. Wenn ich mich weiter so verhalte, werde ich bloßgestellt.</VME_NeedAnonymity.stages.2.description>
+    <!-- EN: completely anonymous -->
+    <VME_NeedAnonymity.stages.3.label>völlig anonym</VME_NeedAnonymity.stages.3.label>
+    <!-- EN: I feel so much more comfortable like this. I don’t even think they know my name or face. -->
+    <VME_NeedAnonymity.stages.3.description>So fühle ich mich viel wohler. Ich glaube, sie kennen nicht einmal meinen Namen oder mein Gesicht.</VME_NeedAnonymity.stages.3.description>
+</LanguageData>

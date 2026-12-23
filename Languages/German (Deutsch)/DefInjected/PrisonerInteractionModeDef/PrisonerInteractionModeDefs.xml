@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: interrogate -->
+    <VFEA_Interrogate.label>verhören</VFEA_Interrogate.label>
+    <!-- EN: Wardens will use various methods to extract information about nearby locations of interest from the prisoner. -->
+    <VFEA_Interrogate.description>Wärter versuchen mit verschiedenen Methoden, dem Gefangenen Informationen über interessante Orte in der Nähe zu entlocken.</VFEA_Interrogate.description>
+</LanguageData>

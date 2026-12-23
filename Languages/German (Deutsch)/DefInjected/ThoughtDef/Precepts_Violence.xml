@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: attacked person -->
+    <VME_Violence_Honorable.stages.0.label>Person angegriffen</VME_Violence_Honorable.stages.0.label>
+    <!-- EN: I used deadly force on an adversary. -->
+    <VME_Violence_Honorable.stages.0.description>Ich habe tödliche Gewalt gegen einen Widersacher eingesetzt.</VME_Violence_Honorable.stages.0.description>
+    <!-- EN: attacked person -->
+    <VME_Violence_Disapproved.stages.0.label>Person angegriffen</VME_Violence_Disapproved.stages.0.label>
+    <!-- EN: I used deadly force on an adversary. -->
+    <VME_Violence_Disapproved.stages.0.description>Ich habe tödliche Gewalt gegen einen Widersacher eingesetzt.</VME_Violence_Disapproved.stages.0.description>
+    <!-- EN: attacked person -->
+    <VME_Violence_Abhorrent.stages.0.label>Person angegriffen</VME_Violence_Abhorrent.stages.0.label>
+    <!-- EN: I used deadly force on an adversary. I'm so ashamed. -->
+    <VME_Violence_Abhorrent.stages.0.description>Ich habe tödliche Gewalt gegen einen Widersacher eingesetzt. Ich schäme mich so.</VME_Violence_Abhorrent.stages.0.description>
+</LanguageData>

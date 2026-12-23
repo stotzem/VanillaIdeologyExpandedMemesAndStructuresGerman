@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: make a dessert -->
+    <VME_MakeADessert.label>Dessert zubereiten</VME_MakeADessert.label>
+    <!-- EN: Targets a meal to turn it into a dessert. -->
+    <VME_MakeADessert.description>Verwandelt die gewählte Mahlzeit in ein Dessert.</VME_MakeADessert.description>
+</LanguageData>

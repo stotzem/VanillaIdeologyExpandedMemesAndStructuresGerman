@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: conversion ritual (leader) -->
+    <VME_LeaderConversionRitual.label>Bekehrungsritual (Anführer)</VME_LeaderConversionRitual.label>
+    <!-- EN: Try to persuade someone to adopt your beliefs. If it goes well, they will lose some certainty in their ideoligion and may convert. If it backfires, they will gain certainty in their old beliefs.\n\nTo start this ritual at a specific place, select a ritual spot or matching altar/ideogram. -->
+    <VME_LeaderConversionRitual.description>Versuche, eine Person von deinem Glauben zu überzeugen. Wenn es gut läuft, wird der Glaube der Person an ihre eigene Ideologie reduziert und die Person ggf. bekehrt. Wenn es schiefläuft, wird der Glaube der Person an ihre eigene Ideologie erhöht.\n\nUm dieses Ritual an einem bestimmten Ort zu starten, wähle einen Ritualplatz oder einen passenden Altar/Ideogramm.</VME_LeaderConversionRitual.description>
+    <!-- EN: convert (leader) -->
+    <VME_LeaderConvert.label>Bekehren (Anführer)</VME_LeaderConvert.label>
+    <!-- EN: Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability. -->
+    <VME_LeaderConvert.description>Versuche, eine Person zur Ideologie des Redners zu bekehren. Dadurch sinkt der Glaube der Person an ihre eigene Ideologie. Das Ausmaß hängt vom Verhandlungsgeschick des Redners ab.</VME_LeaderConvert.description>
+    <!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
+    <VME_LeaderConvert.comps.0.successMessage>{INITIATOR_labelShort} hat {RECIPIENT_labelShort} zur Ideologie '{IDEO}' bekehrt.</VME_LeaderConvert.comps.0.successMessage>
+    <!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
+    <VME_LeaderConvert.comps.0.failMessage>{INITIATOR_labelShort} konnte {RECIPIENT_labelShort} nicht bekehren. {RECIPIENT_labelShort} ist darüber verärgert, aber {RECIPIENT_possessive} Glaube fiel von {CERTAINTYBEFORE} auf {CERTAINTYAFTER}.</VME_LeaderConvert.comps.0.failMessage>
+    <!-- EN: preach health (leader) -->
+    <VME_LeaderPreachHealth.label>Gesundheit predigen (Anführer)</VME_LeaderPreachHealth.label>
+    <!-- EN: Preach moral strength to a sick or wounded person through the concepts of your ideology. This will improve their rate of wound healing and immunity gain. -->
+    <VME_LeaderPreachHealth.description>Predige einer kranken oder verletzten Person moralische Stärke mithilfe der Vorstellungen deiner Ideologie. Diese Fähigkeit beschleunigt ihre Wundheilung und Immunisierung.</VME_LeaderPreachHealth.description>
+    <!-- EN: reassure (leader) -->
+    <VME_LeaderReassure.label>Glaube festigen (Anführer)</VME_LeaderReassure.label>
+    <!-- EN: Increase someone's certainty in their own beliefs. The regained certainty is based on the speaker's negotiation ability. -->
+    <VME_LeaderReassure.description>Erhöhe den Glauben einer Person an ihre eigene Ideologie. Die Menge der Erhöhung hängt vom Verhandlungsgeschick des Redners ab.</VME_LeaderReassure.description>
+    <!-- EN: {INITIATOR_labelShort} has reassured {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} certainty in {IDEO} from {BEFORECERTAINTY} to {AFTERCERTAINTY}. -->
+    <VME_LeaderReassure.comps.0.successMessage>{INITIATOR_labelShort} hat den Glauben von {RECIPIENT_labelShort} an die Ideologie '{IDEO}' von {BEFORECERTAINTY} auf {AFTERCERTAINTY} erhöht.</VME_LeaderReassure.comps.0.successMessage>
+    <!-- EN: Counsel (leader) -->
+    <VME_LeaderCounsel.label>Beraten (Anführer)</VME_LeaderCounsel.label>
+    <!-- EN: Offer counsel to a person to cancel the effect of a sad memory. The chance of success depends on the speaker's social skills and their relationship with the listener. -->
+    <VME_LeaderCounsel.description>Berate eine Person, um den Effekt einer traurigen Erinnerung zu neutralisieren. Die Erfolgschance hängt von den sozialen Fertigkeiten des Redners und seiner Beziehung zur Person ab.</VME_LeaderCounsel.description>
+    <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, canceling the mood impact of {2}. -->
+    <VME_LeaderCounsel.comps.0.successMessage>{INITIATOR_labelShort} hat {RECIPIENT_labelShort} erfolgreich beraten und dabei den Stimmungseffekt von {2} neutralisiert.</VME_LeaderCounsel.comps.0.successMessage>
+    <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} mood by {MOODBONUS}. -->
+    <VME_LeaderCounsel.comps.0.successMessageNoNegativeThought>{INITIATOR_labelShort} hat {RECIPIENT_labelShort} erfolgreich beraten und dabei {RECIPIENT_possessive}e Stimmung um {MOODBONUS} verbessert.</VME_LeaderCounsel.comps.0.successMessageNoNegativeThought>
+    <!-- EN: {INITIATOR_labelShort} botched the attempt to counsel {RECIPIENT_labelShort}. {RECIPIENT_labelShort} has become upset. -->
+    <VME_LeaderCounsel.comps.0.failMessage>{INITIATOR_labelShort} hat die Beratung von {RECIPIENT_labelShort} verbockt. {RECIPIENT_labelShort} ist verärgert.</VME_LeaderCounsel.comps.0.failMessage>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <VME_BookReading_Desired.label>erwünscht</VME_BookReading_Desired.label>
+    <!-- EN: It’s important to soak up every bit of information we can, how else are we supposed to learn? Most books are even quite entertaining to boot. -->
+    <VME_BookReading_Desired.description>Es ist wichtig, jedes bisschen Wissen aufzusaugen, wie sollten wir sonst lernen? Die meisten Bücher sind obendrein ziemlich unterhaltsam.</VME_BookReading_Desired.description>
+    <!-- EN: disliked -->
+    <VME_BookReading_Disliked.label>unbeliebt</VME_BookReading_Disliked.label>
+    <!-- EN: Reading is just such a chore. We retain nothing from it. -->
+    <VME_BookReading_Disliked.description>Lesen ist einfach so mühsam. Wir behalten nichts davon.</VME_BookReading_Disliked.description>
+</LanguageData>

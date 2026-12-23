@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: exalted -->
+    <VME_Illness_Exalted.label>verherrlicht</VME_Illness_Exalted.label>
+    <!-- EN: To be sick is to be blessed. -->
+    <VME_Illness_Exalted.description>Krank zu sein heißt, gesegnet zu sein.</VME_Illness_Exalted.description>
+    <!-- EN: preferred -->
+    <VME_Illness_Preferred.label>bevorzugt</VME_Illness_Preferred.label>
+    <!-- EN: Being sick gives you an excuse to lie down and work less. -->
+    <VME_Illness_Preferred.description>Wer krank ist, hat eine Ausrede, sich hinzulegen und weniger zu arbeiten.</VME_Illness_Preferred.description>
+    <!-- EN: indifferent -->
+    <VME_Illness_Indifferent.label>gleichgültig</VME_Illness_Indifferent.label>
+    <!-- EN: Illness is just another fact of life. -->
+    <VME_Illness_Indifferent.description>Krankheit gehört einfach zum Leben dazu.</VME_Illness_Indifferent.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: slower -->
+    <VME_CraftingSpeed_Slower.label>langsamer</VME_CraftingSpeed_Slower.label>
+    <!-- EN: A craftmaster must never rush, lest the quality of the product suffer. -->
+    <VME_CraftingSpeed_Slower.description>Ein Handwerksmeister darf sich nie hetzen, sonst leidet die Qualität des Produkts.</VME_CraftingSpeed_Slower.description>
+    <!-- EN: slower for manual -->
+    <VME_CraftingSpeed_SlowerForManual.label>langsamer bei Handarbeit</VME_CraftingSpeed_SlowerForManual.label>
+    <!-- EN: We should not waste our precious lives toiling away in mindless manual labour.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Non-electric work table speed: x75%. -->
+    <VME_CraftingSpeed_SlowerForManual.description>Wir sollten unser kostbares Leben nicht mit stumpfer Handarbeit vergeuden.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Geschwindigkeit nicht-elektrischer Werkbänke: x75%.</VME_CraftingSpeed_SlowerForManual.description>
+    <!-- EN: faster for manual -->
+    <VME_CraftingSpeed_FasterForManual.label>schneller bei Handarbeit</VME_CraftingSpeed_FasterForManual.label>
+    <!-- EN: Manual labour is our expertise and we enjoy engaging in it.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Non-electric work table speed: x125%. -->
+    <VME_CraftingSpeed_FasterForManual.description>Handarbeit ist unsere Stärke, und wir tun sie gern.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Geschwindigkeit nicht-elektrischer Werkbänke: x125%.</VME_CraftingSpeed_FasterForManual.description>
+</LanguageData>

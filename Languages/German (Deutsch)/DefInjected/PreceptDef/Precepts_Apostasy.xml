@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: accepted -->
+    <VME_Apostasy_Accepted.label>akzeptiert</VME_Apostasy_Accepted.label>
+    <!-- EN: We should not feel bound to our current ideology. -->
+    <VME_Apostasy_Accepted.description>Wir sollten uns nicht an unsere aktuelle Ideologie gebunden fühlen.</VME_Apostasy_Accepted.description>
+    <!-- EN: despicable -->
+    <Apostasy_Despicable.label>verabscheuungswürdig</Apostasy_Despicable.label>
+    <!-- EN: Being coerced or otherwise manipulated into following a different belief is a despicable act. -->
+    <Apostasy_Despicable.description>Zu einem anderen Glauben gezwungen oder anderweitig verleitet zu werden, ist eine verabscheuungswürdige Tat.</Apostasy_Despicable.description>
+    <!-- EN: Changed ideoligion -->
+    <Apostasy_Despicable.comps.0.description>Ideologie gewechselt</Apostasy_Despicable.comps.0.description>
+</LanguageData>

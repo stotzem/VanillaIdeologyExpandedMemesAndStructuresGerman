@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: read a book -->
+    <VME_BookReading_Desired.stages.0.label>hat ein Buch gelesen</VME_BookReading_Desired.stages.0.label>
+    <!-- EN: Reading a good book is like nourishing the mind. -->
+    <VME_BookReading_Desired.stages.0.description>Ein gutes Buch zu lesen ist wie Nahrung für den Geist.</VME_BookReading_Desired.stages.0.description>
+    <!-- EN: read a book -->
+    <VME_BookReading_Disliked.stages.0.label>hat ein Buch gelesen</VME_BookReading_Disliked.stages.0.label>
+    <!-- EN: I hate reading. I was forced to read this book and hated every second of it. -->
+    <VME_BookReading_Disliked.stages.0.description>Ich hasse Lesen. Ich musste dieses Buch lesen und habe jede Sekunde davon gehasst.</VME_BookReading_Disliked.stages.0.description>
+</LanguageData>

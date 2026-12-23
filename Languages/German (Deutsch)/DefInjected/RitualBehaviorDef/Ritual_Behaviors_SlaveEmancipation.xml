@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: speaker -->
+    <VME_SlaveEmancipationBehavior.roles.0.label>Redner</VME_SlaveEmancipationBehavior.roles.0.label>
+    <!-- EN: slaves -->
+    <VME_SlaveEmancipationBehavior.roles.1.label>Sklaven</VME_SlaveEmancipationBehavior.roles.1.label>
+    <!-- EN: slaves -->
+    <VME_SlaveEmancipationBehavior.roles.1.categoryLabel>Sklaven</VME_SlaveEmancipationBehavior.roles.1.categoryLabel>
+    <!-- EN: slaves -->
+    <VME_SlaveEmancipationBehavior.roles.1.missingDesc>Sklaven</VME_SlaveEmancipationBehavior.roles.1.missingDesc>
+    <!-- EN: Participants -->
+    <VME_SlaveEmancipationBehavior.spectatorsLabel>Teilnehmer</VME_SlaveEmancipationBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <VME_SlaveEmancipationBehavior.spectatorGerund>teilnehmen</VME_SlaveEmancipationBehavior.spectatorGerund>
+</LanguageData>

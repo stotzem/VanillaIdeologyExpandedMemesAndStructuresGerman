@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality and as long as it is positive, between 1 and 6 trade caravans arrive from friendly factions. Also, depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.\n\nIf Microelectronics has been researched, you will need to have at least 200 silver near a valid trading beacon for the fair to work properly, or else participants will receive a "cheap trading fair" mood penalty. -->
+    <VME_TradingFairRitualOutcome.description>Je nach Qualität des Rituals treffen, sofern das Ergebnis positiv ist, 1 bis 6 Handelskarawanen befreundeter Fraktionen ein. Außerdem erhalten die Teilnehmer je nach Qualität für {MOODDAYS} Tage zwischen {MINMOOD} und {MAXMOOD} Stimmung.\n\nIst Mikroelektronik erforscht, brauchst du mindestens 200 Silber in der Nähe einer gültigen Handelsbake, damit die Messe richtig funktioniert. Andernfalls erhalten die Teilnehmer den Stimmungsabzug "wir wollten knausern".</VME_TradingFairRitualOutcome.description>
+    <!-- EN: trading fair organizer present -->
+    <VME_TradingFairRitualOutcome.comps.0.label>Messeorganisator anwesend</VME_TradingFairRitualOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <VME_TradingFairRitualOutcome.comps.1.label>Teilnehmerzahl</VME_TradingFairRitualOutcome.comps.1.label>
+    <!-- EN: Poorly Organized -->
+    <VME_TradingFairRitualOutcome.outcomeChances.0.label>Schlecht organisiert</VME_TradingFairRitualOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was very poorly organized! With such a low quality effort, no additional caravans will be attracted to our settlement... -->
+    <VME_TradingFairRitualOutcome.outcomeChances.0.description>Das Ritual '{0}' war sehr schlecht organisiert! Mit so wenig Mühe werden keine zusätzlichen Karawanen zu unserer Siedlung gelockt ...</VME_TradingFairRitualOutcome.outcomeChances.0.description>
+    <!-- EN: Unexciting -->
+    <VME_TradingFairRitualOutcome.outcomeChances.1.label>Unspektakulär</VME_TradingFairRitualOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was unexciting. Some exciting transactions took place, but the majority of it was boring business talk. Luckily, it was interesting enough to attract a caravan to our settlement, which should arrive soon. -->
+    <VME_TradingFairRitualOutcome.outcomeChances.1.description>Das Ritual '{0}' war unspektakulär. Ein paar spannende Geschäfte wurden abgeschlossen, aber das meiste war langweiliges Geschäftsgerede. Zum Glück war es interessant genug, um eine Karawane anzulocken, die bald eintreffen sollte.</VME_TradingFairRitualOutcome.outcomeChances.1.description>
+    <!-- EN: Well Organized -->
+    <VME_TradingFairRitualOutcome.outcomeChances.2.label>Gut organisiert</VME_TradingFairRitualOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was very well organized. There was a lot of back and forth and networking. Luckily, at least three caravans will be attracted to our settlement, which should arrive soon. -->
+    <VME_TradingFairRitualOutcome.outcomeChances.2.description>Das Ritual '{0}' war sehr gut organisiert. Es wurde viel verhandelt und Kontakte geknüpft. Zum Glück werden mindestens drei Karawanen angelockt, die bald eintreffen sollten.</VME_TradingFairRitualOutcome.outcomeChances.2.description>
+    <!-- EN: Wondrous -->
+    <VME_TradingFairRitualOutcome.outcomeChances.3.label>Wundervoll</VME_TradingFairRitualOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was a wondrous event! We discussed exciting and innovative economical paradigms, and our settlement will be renowned as a center of finance learning. With such a display, at least six caravans will be attracted to our settlement, and they should arrive soon. -->
+    <VME_TradingFairRitualOutcome.outcomeChances.3.description>Das Ritual '{0}' war ein wundervolles Ereignis! Wir haben spannende, innovative Wirtschaftsmodelle besprochen, und unsere Siedlung wird als Zentrum der Finanzlehre berühmt werden. Nach so einem Auftritt werden mindestens sechs Karawanen angelockt, die bald eintreffen sollten.</VME_TradingFairRitualOutcome.outcomeChances.3.description>
+</LanguageData>

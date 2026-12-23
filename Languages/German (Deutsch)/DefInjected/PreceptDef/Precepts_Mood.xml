@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: dictated by stars -->
+    <VME_Mood_DictatedByStars.label>von den Sternen bestimmt</VME_Mood_DictatedByStars.label>
+    <!-- EN: The stars will guide us.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - After every Divine the Stars ritual, a solar eclipse or an aurora, mood will randomly change between -30 and +30. -->
+    <VME_Mood_DictatedByStars.description>Die Sterne werden uns leiten.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Nach jedem Ritual "Sterne deuten", jeder Sonnenfinsternis und jedem Polarlicht ändert sich die Stimmung zufällig um einen Wert zwischen -30 und +30.</VME_Mood_DictatedByStars.description>
+    <!-- EN: Stars are aligned -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.0>Die Sterne stehen günstig</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Stars are perfect -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.1>Die Sterne stehen perfekt</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Stars are excellent -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.2>Die Sterne stehen hervorragend</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Stars are good -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.3>Die Sterne stehen gut</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Stars are indifferent -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.4>Die Sterne sind gleichgültig</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: Stars are bad -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.5>Die Sterne stehen schlecht</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.5>
+    <!-- EN: Stars are not on my side -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.6>Die Sterne sind nicht auf meiner Seite</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.6>
+    <!-- EN: Stars are a bad omen -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.7>Die Sterne sind ein böses Omen</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.7>
+    <!-- EN: Stars are aligned… against me -->
+    <VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.8>Die Sterne stehen günstig … gegen mich</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions.8>
+    <!-- EN: shared -->
+    <VME_Mood_Shared.label>geteilt</VME_Mood_Shared.label>
+    <!-- EN: Empathy is a quality we must all strive to possess. We bear each other's burdens as well as each other's jubilations.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - If the average colony mood is happy, colonists receive a positive thought, and vice versa. -->
+    <VME_Mood_Shared.description>Empathie ist eine Eigenschaft, nach der wir alle streben müssen. Wir tragen gemeinsam unsere Lasten und teilen unseren Jubel.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Ist die durchschnittliche Stimmung der Kolonie gut, erhalten Kolonisten einen positiven Gedanken, andernfalls einen negativen.</VME_Mood_Shared.description>
+    <!-- EN: Average colony mood is positive -->
+    <VME_Mood_Shared.comps.0.thoughtStageDescriptions.0>Durchschnittliche Koloniestimmung ist positiv</VME_Mood_Shared.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Average colony mood is negative -->
+    <VME_Mood_Shared.comps.0.thoughtStageDescriptions.1>Durchschnittliche Koloniestimmung ist negativ</VME_Mood_Shared.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: low spirits -->
+    <VME_Mood_LowExpectations.label>niedergeschlagen</VME_Mood_LowExpectations.label>
+    <!-- EN: We are stranded on a lost, forgotten planet on the Rim. Things can hardly get worse. -->
+    <VME_Mood_LowExpectations.description>Wir sind auf einem verlorenen, vergessenen Planeten am Rand gestrandet. Schlimmer kann es kaum werden.</VME_Mood_LowExpectations.description>
+    <!-- EN: normal -->
+    <VME_Mood_Normal.label>normal</VME_Mood_Normal.label>
+    <!-- EN: I'm fine, thanks. -->
+    <VME_Mood_Normal.description>Mir geht's gut, danke.</VME_Mood_Normal.description>
+    <!-- EN: high spirits -->
+    <VME_Mood_HighExpectations.label>hochgestimmt</VME_Mood_HighExpectations.label>
+    <!-- EN: The whole world is ours to explore and enjoy. -->
+    <VME_Mood_HighExpectations.description>Die ganze Welt gehört uns, um sie zu erkunden und zu genießen.</VME_Mood_HighExpectations.description>
+</LanguageData>

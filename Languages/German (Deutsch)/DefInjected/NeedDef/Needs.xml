@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: anonymity -->
+    <VME_Anonymity.label>Anonymität</VME_Anonymity.label>
+    <!-- EN: Anonymity reflects on how secretive a person finds their identity and personality to be. A pawn with this belief will feel happier when it’s high and unhappy when it’s nearing depletion. Anonymity slowly rises over time and any social interaction or exposed facial features will lower it. -->
+    <VME_Anonymity.description>Anonymität zeigt, wie verborgen eine Person ihre Identität und Persönlichkeit hält. Wer diesen Glauben teilt, ist glücklicher, wenn der Wert hoch ist, und unglücklich, wenn er fast aufgebraucht ist. Anonymität steigt mit der Zeit langsam an; jede soziale Interaktion und jedes unverhüllte Gesicht senkt sie.</VME_Anonymity.description>
+    <!-- EN: corruption -->
+    <VME_Corruption.label>Verderbnis</VME_Corruption.label>
+    <!-- EN: Corruption reflects a person's desire to give in to the dark, eldritch, and possibly even violent desires deeply embedded within them; a mildly corrupt pawn cannot lose ideological certainty. Corruption slowly fades daily, but can be paused by nearby obelisks and increased by incantation rituals. Upon reaching 100 corruption a pawn will immediately begin mentally breaking, and upon reaching 0 a pawn will easily be swayed to any other ideoligion -->
+    <VME_Corruption.description>Verderbnis zeigt, wie sehr eine Person den dunklen, unheimlichen und womöglich gewalttätigen Begierden tief in ihrem Inneren nachgeben will. Eine leicht verdorbene Person kann keinen Glauben an ihre Ideologie verlieren. Verderbnis sinkt jeden Tag langsam, nahe Obelisken halten sie an, und Beschwörungsrituale steigern sie. Bei 100 Verderbnis erleidet die Person sofort einen Nervenzusammenbruch, bei 0 lässt sie sich leicht zu jeder anderen Ideologie bekehren.</VME_Corruption.description>
+</LanguageData>

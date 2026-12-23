@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: install fleshcrafted arm -->
+    <VME_InstallFleshcraftedArm.label>fleischgeformten Arm implantieren</VME_InstallFleshcraftedArm.label>
+    <!-- EN: Install a fleshcrafted arm. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedArm.description>Implantiere einen fleischgeformten Arm. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedArm.description>
+    <!-- EN: Installing fleshcrafted arm. -->
+    <VME_InstallFleshcraftedArm.jobString>Implantiert fleischgeformten Arm.</VME_InstallFleshcraftedArm.jobString>
+    <!-- EN: install fleshcrafted hand -->
+    <VME_InstallFleshcraftedHand.label>fleischgeformte Hand implantieren</VME_InstallFleshcraftedHand.label>
+    <!-- EN: Install a fleshcrafted hand. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedHand.description>Implantiere eine fleischgeformte Hand. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedHand.description>
+    <!-- EN: Installing fleshcrafted hand. -->
+    <VME_InstallFleshcraftedHand.jobString>Implantiert fleischgeformte Hand.</VME_InstallFleshcraftedHand.jobString>
+    <!-- EN: install fleshcrafted finger -->
+    <VME_InstallFleshcraftedFinger.label>fleischgeformten Finger implantieren</VME_InstallFleshcraftedFinger.label>
+    <!-- EN: Install a fleshcrafted finger. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedFinger.description>Implantiere einen fleischgeformten Finger. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedFinger.description>
+    <!-- EN: Installing fleshcrafted finger. -->
+    <VME_InstallFleshcraftedFinger.jobString>Implantiert fleischgeformten Finger.</VME_InstallFleshcraftedFinger.jobString>
+    <!-- EN: install fleshcrafted toe -->
+    <VME_InstallFleshcraftedToe.label>fleischgeformten Zeh implantieren</VME_InstallFleshcraftedToe.label>
+    <!-- EN: Install a fleshcrafted toe. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedToe.description>Implantiere einen fleischgeformten Zeh. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedToe.description>
+    <!-- EN: Installing fleshcrafted toe. -->
+    <VME_InstallFleshcraftedToe.jobString>Implantiert fleischgeformten Zeh.</VME_InstallFleshcraftedToe.jobString>
+    <!-- EN: install fleshcrafted foot -->
+    <VME_InstallFleshcraftedFoot.label>fleischgeformten Fuß implantieren</VME_InstallFleshcraftedFoot.label>
+    <!-- EN: Install a fleshcrafted foot. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedFoot.description>Implantiere einen fleischgeformten Fuß. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedFoot.description>
+    <!-- EN: Installing fleshcrafted foot. -->
+    <VME_InstallFleshcraftedFoot.jobString>Implantiert fleischgeformten Fuß.</VME_InstallFleshcraftedFoot.jobString>
+    <!-- EN: install fleshcrafted leg -->
+    <VME_InstallFleshcraftedLeg.label>fleischgeformtes Bein implantieren</VME_InstallFleshcraftedLeg.label>
+    <!-- EN: Install a fleshcrafted leg. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedLeg.description>Implantiere ein fleischgeformtes Bein. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedLeg.description>
+    <!-- EN: Installing fleshcrafted leg. -->
+    <VME_InstallFleshcraftedLeg.jobString>Implantiert fleischgeformtes Bein.</VME_InstallFleshcraftedLeg.jobString>
+    <!-- EN: install fleshcrafted heart -->
+    <VME_InstallFleshcraftedHeart.label>fleischgeformtes Herz implantieren</VME_InstallFleshcraftedHeart.label>
+    <!-- EN: Install a fleshcrafted heart. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedHeart.description>Implantiere ein fleischgeformtes Herz. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedHeart.description>
+    <!-- EN: Installing fleshcrafted heart. -->
+    <VME_InstallFleshcraftedHeart.jobString>Implantiert fleischgeformtes Herz.</VME_InstallFleshcraftedHeart.jobString>
+    <!-- EN: install fleshcrafted lung -->
+    <VME_InstallFleshcraftedLung.label>fleischgeformte Lunge implantieren</VME_InstallFleshcraftedLung.label>
+    <!-- EN: Install a fleshcrafted lung. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedLung.description>Implantiere eine fleischgeformte Lunge. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedLung.description>
+    <!-- EN: Installing fleshcrafted lung. -->
+    <VME_InstallFleshcraftedLung.jobString>Implantiert fleischgeformte Lunge.</VME_InstallFleshcraftedLung.jobString>
+    <!-- EN: install fleshcrafted kidney -->
+    <VME_InstallFleshcraftedKidney.label>fleischgeformte Niere implantieren</VME_InstallFleshcraftedKidney.label>
+    <!-- EN: Install a fleshcrafted kidney. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedKidney.description>Implantiere eine fleischgeformte Niere. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedKidney.description>
+    <!-- EN: Installing fleshcrafted kidney. -->
+    <VME_InstallFleshcraftedKidney.jobString>Implantiert fleischgeformte Niere.</VME_InstallFleshcraftedKidney.jobString>
+    <!-- EN: install fleshcrafted liver -->
+    <VME_InstallFleshcraftedLiver.label>fleischgeformte Leber implantieren</VME_InstallFleshcraftedLiver.label>
+    <!-- EN: Install a fleshcrafted liver. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedLiver.description>Implantiere eine fleischgeformte Leber. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedLiver.description>
+    <!-- EN: Installing fleshcrafted liver. -->
+    <VME_InstallFleshcraftedLiver.jobString>Implantiert fleischgeformte Leber.</VME_InstallFleshcraftedLiver.jobString>
+    <!-- EN: install fleshcrafted eye -->
+    <VME_InstallFleshcraftedEye.label>fleischgeformtes Auge implantieren</VME_InstallFleshcraftedEye.label>
+    <!-- EN: Install a fleshcrafted eye. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedEye.description>Implantiere ein fleischgeformtes Auge. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedEye.description>
+    <!-- EN: Installing fleshcrafted eye. -->
+    <VME_InstallFleshcraftedEye.jobString>Implantiert fleischgeformtes Auge.</VME_InstallFleshcraftedEye.jobString>
+    <!-- EN: install fleshcrafted ear -->
+    <VME_InstallFleshcraftedEar.label>fleischgeformtes Ohr implantieren</VME_InstallFleshcraftedEar.label>
+    <!-- EN: Install a fleshcrafted ear. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedEar.description>Implantiere ein fleischgeformtes Ohr. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedEar.description>
+    <!-- EN: Installing fleshcrafted ear. -->
+    <VME_InstallFleshcraftedEar.jobString>Implantiert fleischgeformtes Ohr.</VME_InstallFleshcraftedEar.jobString>
+    <!-- EN: install fleshcrafted nose -->
+    <VME_InstallFleshcraftedNose.label>fleischgeformte Nase implantieren</VME_InstallFleshcraftedNose.label>
+    <!-- EN: Install a fleshcrafted nose. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedNose.description>Implantiere eine fleischgeformte Nase. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedNose.description>
+    <!-- EN: Installing fleshcrafted nose. -->
+    <VME_InstallFleshcraftedNose.jobString>Implantiert fleischgeformte Nase.</VME_InstallFleshcraftedNose.jobString>
+    <!-- EN: install fleshcrafted jaw -->
+    <VME_InstallFleshcraftedJaw.label>fleischgeformten Kiefer implantieren</VME_InstallFleshcraftedJaw.label>
+    <!-- EN: Install a fleshcrafted jaw. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedJaw.description>Implantiere einen fleischgeformten Kiefer. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedJaw.description>
+    <!-- EN: Installing fleshcrafted jaw. -->
+    <VME_InstallFleshcraftedJaw.jobString>Implantiert fleischgeformten Kiefer.</VME_InstallFleshcraftedJaw.jobString>
+    <!-- EN: install fleshcrafted stomach -->
+    <VME_InstallFleshcraftedStomach.label>fleischgeformten Magen implantieren</VME_InstallFleshcraftedStomach.label>
+    <!-- EN: Install a fleshcrafted stomach. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedStomach.description>Implantiere einen fleischgeformten Magen. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedStomach.description>
+    <!-- EN: Installing fleshcrafted stomach. -->
+    <VME_InstallFleshcraftedStomach.jobString>Implantiert fleischgeformten Magen.</VME_InstallFleshcraftedStomach.jobString>
+    <!-- EN: install fleshcrafted tongue -->
+    <VME_InstallFleshcraftedTongue.label>fleischgeformte Zunge implantieren</VME_InstallFleshcraftedTongue.label>
+    <!-- EN: Install a fleshcrafted tongue. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedTongue.description>Implantiere eine fleischgeformte Zunge. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedTongue.description>
+    <!-- EN: Installing fleshcrafted tongue. -->
+    <VME_InstallFleshcraftedTongue.jobString>Implantiert fleischgeformte Zunge.</VME_InstallFleshcraftedTongue.jobString>
+    <!-- EN: install fleshcrafted spine -->
+    <VME_InstallFleshcraftedSpine.label>fleischgeformte Wirbelsäule implantieren</VME_InstallFleshcraftedSpine.label>
+    <!-- EN: Install a fleshcrafted spine. This can be safely installed in colonists following a Fleshcrafting ideoligion, but will cause infections due to organ rejection in others. -->
+    <VME_InstallFleshcraftedSpine.description>Implantiere eine fleischgeformte Wirbelsäule. Kann Kolonisten mit einer Ideologie der Fleischformung gefahrlos eingesetzt werden, verursacht bei anderen jedoch Infektionen durch Organabstoßung.</VME_InstallFleshcraftedSpine.description>
+    <!-- EN: Installing fleshcrafted spine. -->
+    <VME_InstallFleshcraftedSpine.jobString>Implantiert fleischgeformte Wirbelsäule.</VME_InstallFleshcraftedSpine.jobString>
+</LanguageData>

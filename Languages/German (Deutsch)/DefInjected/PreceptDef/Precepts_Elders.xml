@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: despised -->
+    <VME_Elders_Despised.label>verachtet</VME_Elders_Despised.label>
+    <!-- EN: What is this, a retirement home? -->
+    <VME_Elders_Despised.description>Was soll das hier sein, ein Altersheim?</VME_Elders_Despised.description>
+    <!-- EN: Elder (more than 65 years) -->
+    <VME_Elders_Despised.comps.0.thoughtStageDescriptions.0>Älteste (über 65 Jahre)</VME_Elders_Despised.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Youth (less than 25 years) -->
+    <VME_Elders_Despised.comps.0.thoughtStageDescriptions.1>Jugend (unter 25 Jahre)</VME_Elders_Despised.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: respected -->
+    <VME_Elders_Respected.label>respektiert</VME_Elders_Respected.label>
+    <!-- EN: Our elders are to be respected. -->
+    <VME_Elders_Respected.description>Unsere Ältesten verdienen Respekt.</VME_Elders_Respected.description>
+    <!-- EN: Elder (more than 65 years) -->
+    <VME_Elders_Respected.comps.0.thoughtStageDescriptions.0>Älteste (über 65 Jahre)</VME_Elders_Respected.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: holy -->
+    <VME_Elders_Holy.label>heilig</VME_Elders_Holy.label>
+    <!-- EN: Our elders are to be respected and revered, and never shall we expect them to do hard work.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists older than 65 will not do dumb labor. -->
+    <VME_Elders_Holy.description>Unsere Ältesten verdienen Respekt und Verehrung, und niemals sollen wir von ihnen harte Arbeit verlangen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten über 65 verrichten keine einfache Arbeit.</VME_Elders_Holy.description>
+    <!-- EN: Elder (more than 65 years) -->
+    <VME_Elders_Holy.comps.0.thoughtStageDescriptions.0>Älteste (über 65 Jahre)</VME_Elders_Holy.comps.0.thoughtStageDescriptions.0>
+</LanguageData>

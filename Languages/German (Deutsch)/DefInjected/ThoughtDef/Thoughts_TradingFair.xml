@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: poorly organized trading fair -->
+    <VME_PoorlyOrganizedTradingFair.stages.0.label>schlecht organisierte Handelsmesse</VME_PoorlyOrganizedTradingFair.stages.0.label>
+    <!-- EN: With such a low quality effort, no additional caravans will be attracted to our settlement... -->
+    <VME_PoorlyOrganizedTradingFair.stages.0.description>Mit so wenig Mühe werden keine zusätzlichen Karawanen zu unserer Siedlung gelockt ...</VME_PoorlyOrganizedTradingFair.stages.0.description>
+    <!-- EN: unexciting trading fair -->
+    <VME_UnexcitingTradingFair.stages.0.label>unspektakuläre Handelsmesse</VME_UnexcitingTradingFair.stages.0.label>
+    <!-- EN: Some exciting transactions took place, but the majority of it was boring business talk. -->
+    <VME_UnexcitingTradingFair.stages.0.description>Ein paar spannende Geschäfte wurden abgeschlossen, aber das meiste war langweiliges Geschäftsgerede.</VME_UnexcitingTradingFair.stages.0.description>
+    <!-- EN: well organized trading fair -->
+    <VME_WellOrganizedTradingFair.stages.0.label>gut organisierte Handelsmesse</VME_WellOrganizedTradingFair.stages.0.label>
+    <!-- EN: There was a lot of back and forth and networking. -->
+    <VME_WellOrganizedTradingFair.stages.0.description>Es wurde viel verhandelt und Kontakte geknüpft.</VME_WellOrganizedTradingFair.stages.0.description>
+    <!-- EN: wondrous trading fair -->
+    <VME_WondrousTradingFair.stages.0.label>wundervolle Handelsmesse</VME_WondrousTradingFair.stages.0.label>
+    <!-- EN: We discussed exciting and innovative economical paradigms, and our settlement will be renowned as a center of finance learning. -->
+    <VME_WondrousTradingFair.stages.0.description>Wir haben spannende, innovative Wirtschaftsmodelle besprochen, und unsere Siedlung wird als Zentrum der Finanzlehre berühmt werden.</VME_WondrousTradingFair.stages.0.description>
+    <!-- EN: we tried to be cheap -->
+    <VME_CheapTradingFair.stages.0.label>wir wollten knausern</VME_CheapTradingFair.stages.0.label>
+    <!-- EN: We tried to organize a trading fair without spending any money on it. It is shameful to be so cheap. -->
+    <VME_CheapTradingFair.stages.0.description>Wir haben versucht, eine Handelsmesse zu veranstalten, ohne Geld dafür auszugeben. Es ist beschämend, so knauserig zu sein.</VME_CheapTradingFair.stages.0.description>
+</LanguageData>

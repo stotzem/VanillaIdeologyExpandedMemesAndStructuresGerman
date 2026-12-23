@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: loved -->
+    <VME_Recreation_Loved.label>geliebt</VME_Recreation_Loved.label>
+    <!-- EN: Recreation should be enjoyed to the fullest.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Colonists gain recreation at 50% the speed when using any Joy buildings.\n - Increases by 50% the mood buff acquired by colonists after a party. -->
+    <VME_Recreation_Loved.description>Entspannung sollte in vollen Zügen genossen werden.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Kolonisten gewinnen an Entspannungsgebäuden Entspannung nur mit 50 % der Geschwindigkeit.\n - Der Stimmungsbonus nach einer Party steigt um 50 %.</VME_Recreation_Loved.description>
+    <!-- EN: normal -->
+    <VME_Recreation_Normal.label>normal</VME_Recreation_Normal.label>
+    <!-- EN: Recreation is an important part of life. -->
+    <VME_Recreation_Normal.description>Entspannung ist ein wichtiger Teil des Lebens.</VME_Recreation_Normal.description>
+    <!-- EN: disapproved -->
+    <VME_Recreation_Disapproved.label>missbilligt</VME_Recreation_Disapproved.label>
+    <!-- EN: Recreation is a waste of time.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Colonists get -5 mood for half a day after doing a recreation job. -->
+    <VME_Recreation_Disapproved.description>Entspannung ist Zeitverschwendung.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Kolonisten erhalten für einen halben Tag -5 Stimmung, nachdem sie sich entspannt haben.</VME_Recreation_Disapproved.description>
+</LanguageData>

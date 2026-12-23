@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: participated in raid -->
+    <VME_ParticipatedInRaid_Honorable.stages.0.label>an Überfall beteiligt</VME_ParticipatedInRaid_Honorable.stages.0.label>
+    <!-- EN: I participated in a raid. Through conquest, we bring honor to our colony. -->
+    <VME_ParticipatedInRaid_Honorable.stages.0.description>Ich war an einem Überfall beteiligt. Durch Eroberung bringen wir unserer Kolonie Ehre.</VME_ParticipatedInRaid_Honorable.stages.0.description>
+    <!-- EN: recent conquest -->
+    <VME_RecentConquest_Honorable.stages.0.label>kürzliche Eroberung</VME_RecentConquest_Honorable.stages.0.label>
+    <!-- EN: We recently raided another faction. Through conquest, we bring honor to our colony. -->
+    <VME_RecentConquest_Honorable.stages.0.description>Wir haben kürzlich eine andere Fraktion überfallen. Durch Eroberung bringen wir unserer Kolonie Ehre.</VME_RecentConquest_Honorable.stages.0.description>
+    <!-- EN: no recent conquest -->
+    <VME_RecentConquest_Honorable.stages.1.label>keine Eroberung</VME_RecentConquest_Honorable.stages.1.label>
+    <!-- EN: It's been far too long since we raided anyone, we should attack a settlement soon. -->
+    <VME_RecentConquest_Honorable.stages.1.description>Wir haben schon viel zu lange niemanden mehr überfallen. Wir sollten bald eine Siedlung angreifen.</VME_RecentConquest_Honorable.stages.1.description>
+    <!-- EN: participated in raid -->
+    <VME_ParticipatedInRaid_Abhorrent.stages.0.label>an Überfall beteiligt</VME_ParticipatedInRaid_Abhorrent.stages.0.label>
+    <!-- EN: I participated in a raid. How could I do that? I'm ashamed. -->
+    <VME_ParticipatedInRaid_Abhorrent.stages.0.description>Ich war an einem Überfall beteiligt. Wie konnte ich nur? Ich schäme mich.</VME_ParticipatedInRaid_Abhorrent.stages.0.description>
+    <!-- EN: recent conquest -->
+    <VME_RecentConquest_Abhorrent.stages.0.label>kürzliche Eroberung</VME_RecentConquest_Abhorrent.stages.0.label>
+    <!-- EN: We recently raided another faction. This is horrible and brings shame to our colony. -->
+    <VME_RecentConquest_Abhorrent.stages.0.description>Wir haben kürzlich eine andere Fraktion überfallen. Das ist grauenhaft und bringt Schande über unsere Kolonie.</VME_RecentConquest_Abhorrent.stages.0.description>
+    <!-- EN: no recent conquest -->
+    <VME_RecentConquest_Abhorrent.stages.1.label>keine Eroberung</VME_RecentConquest_Abhorrent.stages.1.label>
+    <!-- EN: It's been a long time since we raided anyone. This is as it should be, we are not bullies. -->
+    <VME_RecentConquest_Abhorrent.stages.1.description>Wir haben schon lange niemanden mehr überfallen. So soll es sein, wir sind keine Tyrannen.</VME_RecentConquest_Abhorrent.stages.1.description>
+</LanguageData>

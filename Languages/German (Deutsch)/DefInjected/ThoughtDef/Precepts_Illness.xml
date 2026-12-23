@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: sick -->
+    <VME_Illness_Exalted.stages.0.label>krank</VME_Illness_Exalted.stages.0.label>
+    <!-- EN: I've been blessed, bacteria shall breed in my veins. -->
+    <VME_Illness_Exalted.stages.0.description>Ich wurde gesegnet. Bakterien sollen in meinen Adern gedeihen.</VME_Illness_Exalted.stages.0.description>
+    <!-- EN: wants to be sick -->
+    <VME_Illness_Exalted.stages.1.label>will krank sein</VME_Illness_Exalted.stages.1.label>
+    <!-- EN: I hope I get sick again soon. -->
+    <VME_Illness_Exalted.stages.1.description>Ich hoffe, ich werde bald wieder krank.</VME_Illness_Exalted.stages.1.description>
+    <!-- EN: sick -->
+    <VME_Illness_Preferred.stages.0.label>krank</VME_Illness_Preferred.stages.0.label>
+    <!-- EN: I am sick. A perfect excuse to take it easy. -->
+    <VME_Illness_Preferred.stages.0.description>Ich bin krank. Die perfekte Ausrede, es ruhig angehen zu lassen.</VME_Illness_Preferred.stages.0.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: defeated in combat -->
+    <VME_Defeat_Dishonorable.stages.0.label>im Kampf besiegt</VME_Defeat_Dishonorable.stages.0.label>
+    <!-- EN: I was defeated in combat, this brings me great dishonor. -->
+    <VME_Defeat_Dishonorable.stages.0.description>Ich wurde im Kampf besiegt. Das bringt große Schande über mich.</VME_Defeat_Dishonorable.stages.0.description>
+    <!-- EN: defeated in combat twice -->
+    <VME_SecondDefeat_Dishonorable.stages.0.label>zweimal im Kampf besiegt</VME_SecondDefeat_Dishonorable.stages.0.label>
+    <!-- EN: I was defeated in combat again, my dishonor is immeasurable. -->
+    <VME_SecondDefeat_Dishonorable.stages.0.description>Ich wurde erneut im Kampf besiegt. Meine Schande ist unermesslich.</VME_SecondDefeat_Dishonorable.stages.0.description>
+</LanguageData>

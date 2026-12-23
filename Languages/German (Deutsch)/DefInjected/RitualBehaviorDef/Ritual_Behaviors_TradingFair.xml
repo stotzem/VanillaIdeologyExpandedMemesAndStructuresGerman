@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: trading fair organizer -->
+    <VME_TradingFairRitualBehaviour.roles.0.label>Messeorganisator</VME_TradingFairRitualBehaviour.roles.0.label>
+    <!-- EN: Participants -->
+    <VME_TradingFairRitualBehaviour.spectatorsLabel>Teilnehmer</VME_TradingFairRitualBehaviour.spectatorsLabel>
+    <!-- EN: participate -->
+    <VME_TradingFairRitualBehaviour.spectatorGerund>teilnehmen</VME_TradingFairRitualBehaviour.spectatorGerund>
+</LanguageData>

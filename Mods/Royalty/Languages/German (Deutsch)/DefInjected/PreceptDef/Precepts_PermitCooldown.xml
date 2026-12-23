@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: lowered -->
+    <VME_PermitCooldown_Lowered.label>verringert</VME_PermitCooldown_Lowered.label>
+    <!-- EN: Royalty demands swift action; thus, the cooldown of permits is lessened, allowing for a more rapid response to the ever-changing whims of noble desire. -->
+    <VME_PermitCooldown_Lowered.description>Der Adel verlangt schnelles Handeln. Daher ist die Abklingzeit von Ermächtigungen kürzer, was eine schnellere Reaktion auf die stets wechselnden Launen adliger Wünsche erlaubt.</VME_PermitCooldown_Lowered.description>
+    <!-- EN: increased -->
+    <VME_PermitCooldown_Increased.label>erhöht</VME_PermitCooldown_Increased.label>
+    <!-- EN: Patience is a virtue, and now a necessity, as the cooldown of permits is doubled. Time crawls as the court awaits the next invocation of royal privilege. -->
+    <VME_PermitCooldown_Increased.description>Geduld ist eine Tugend und nun eine Notwendigkeit, denn die Abklingzeit von Ermächtigungen ist verdoppelt. Die Zeit kriecht dahin, während der Hof auf die nächste Inanspruchnahme königlicher Vorrechte wartet.</VME_PermitCooldown_Increased.description>
+</LanguageData>

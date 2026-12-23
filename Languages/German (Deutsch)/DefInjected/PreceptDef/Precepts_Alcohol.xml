@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: demanded -->
+    <VME_Alcohol_Demanded.label>gefordert</VME_Alcohol_Demanded.label>
+    <!-- EN: Inebriation is central to a good life. -->
+    <VME_Alcohol_Demanded.description>Der Rausch ist das Herzstück eines guten Lebens.</VME_Alcohol_Demanded.description>
+    <!-- EN: Missing alcohol (3 days) -->
+    <VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.0>Alkohol fehlt (3 Tage)</VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: No alcohol (5 days) -->
+    <VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.1>Kein Alkohol (5 Tage)</VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Needs alcohol (10 days) -->
+    <VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.2>Braucht Alkohol (10 Tage)</VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Craves alcohol (15 days) -->
+    <VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.3>Giert nach Alkohol (15 Tage)</VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Demands alcohol (30 days) -->
+    <VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.4>Fordert Alkohol (30 Tage)</VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: desired -->
+    <VME_Alcohol_Desired.label>erwünscht</VME_Alcohol_Desired.label>
+    <!-- EN: Drinking is just plain fun, though not in excess. -->
+    <VME_Alcohol_Desired.description>Trinken macht einfach Spaß, solange es nicht ausartet.</VME_Alcohol_Desired.description>
+    <!-- EN: Missing alcohol (3 days) -->
+    <VME_Alcohol_Desired.comps.0.thoughtStageDescriptions.0>Alkohol fehlt (3 Tage)</VME_Alcohol_Desired.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Desiring a drink (5 days) -->
+    <VME_Alcohol_Desired.comps.0.thoughtStageDescriptions.1>Sehnt sich nach einem Drink (5 Tage)</VME_Alcohol_Desired.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Wanting a drink (10 days or more) -->
+    <VME_Alcohol_Desired.comps.0.thoughtStageDescriptions.2>Will einen Drink (10 Tage oder mehr)</VME_Alcohol_Desired.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: mild abstinence -->
+    <VME_Alcohol_MildAbstinence.label>leichte Abstinenz</VME_Alcohol_MildAbstinence.label>
+    <!-- EN: Alcohol is okay when consumed in small dosages, but it is better to stay away from it as long as possible. -->
+    <VME_Alcohol_MildAbstinence.description>In kleinen Mengen ist Alkohol in Ordnung, aber man hält sich besser so lange wie möglich davon fern.</VME_Alcohol_MildAbstinence.description>
+    <!-- EN: Consumed alcohol -->
+    <VME_Alcohol_MildAbstinence.comps.0.thoughtStageDescriptions.0>Alkohol getrunken</VME_Alcohol_MildAbstinence.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Abstained from alcohol -->
+    <VME_Alcohol_MildAbstinence.comps.0.thoughtStageDescriptions.1>Auf Alkohol verzichtet</VME_Alcohol_MildAbstinence.comps.0.thoughtStageDescriptions.1>
+</LanguageData>

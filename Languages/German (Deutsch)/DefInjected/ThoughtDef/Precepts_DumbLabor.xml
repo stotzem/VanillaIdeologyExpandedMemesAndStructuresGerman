@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: did dumb labor -->
+    <VME_DumbLabor_Exalted.stages.0.label>einfache Arbeit verrichtet</VME_DumbLabor_Exalted.stages.0.label>
+    <!-- EN: I had to do dumb labor. I am an excellent example of the working class. -->
+    <VME_DumbLabor_Exalted.stages.0.description>Ich musste einfache Arbeit verrichten. Ich bin ein hervorragendes Vorbild der Arbeiterklasse.</VME_DumbLabor_Exalted.stages.0.description>
+    <!-- EN: did dumb labor -->
+    <VME_DumbLabor_Liked.stages.0.label>einfache Arbeit verrichtet</VME_DumbLabor_Liked.stages.0.label>
+    <!-- EN: I had to do dumb labor. Broke a sweat but it was some honest work. -->
+    <VME_DumbLabor_Liked.stages.0.description>Ich musste einfache Arbeit verrichten. Ich bin ins Schwitzen gekommen, aber es war ehrliche Arbeit.</VME_DumbLabor_Liked.stages.0.description>
+    <!-- EN: did dumb labor -->
+    <VME_DumbLabor_Disliked.stages.0.label>einfache Arbeit verrichtet</VME_DumbLabor_Disliked.stages.0.label>
+    <!-- EN: I had to do dumb labor. So exhausting. -->
+    <VME_DumbLabor_Disliked.stages.0.description>Ich musste einfache Arbeit verrichten. So anstrengend.</VME_DumbLabor_Disliked.stages.0.description>
+    <!-- EN: did dumb labor -->
+    <VME_DumbLabor_Horrible.stages.0.label>einfache Arbeit verrichtet</VME_DumbLabor_Horrible.stages.0.label>
+    <!-- EN: I had to do dumb labor. It’s horrible. I don’t want it. -->
+    <VME_DumbLabor_Horrible.stages.0.description>Ich musste einfache Arbeit verrichten. Das ist grauenhaft. Ich will das nicht.</VME_DumbLabor_Horrible.stages.0.description>
+</LanguageData>
