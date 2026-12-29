@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: crayfish (adept catch) -->
+    <VCEF_CrayfishItem.label>Flusskrebs (geschickter Fang)</VCEF_CrayfishItem.label>
+    <!-- EN: Raw crayfish. Crayfish are freshwater crustaceans resembling small lobsters (to which they are related). Some species are found in brooks and streams, where fresh water is running, while others thrive in swamps, ditches, and paddy fields.\n\nThis is an adept catch and provides double nutrition than other fish in their size category. -->
+    <VCEF_CrayfishItem.description>Roher Flusskrebs. Flusskrebse sind Süßwasserkrebse, die kleinen Hummern ähneln, mit denen sie verwandt sind. Manche Arten leben in Bächen und Flüssen mit fließendem Wasser, andere gedeihen in Sümpfen, Gräben und Reisfeldern.\n\nDies ist ein geschickter Fang und liefert doppelt so viel Nährwert wie andere Fische derselben Größe.</VCEF_CrayfishItem.description>
+    <!-- EN: butterfish (adept catch) -->
+    <VCEF_ButterFishItem.label>Butterfisch (geschickter Fang)</VCEF_ButterFishItem.label>
+    <!-- EN: Raw Atlantic butterfish. The Atlantic butterfish is distinguished by its very thin, deep body, resembling a flounder on edge. It earned its buttery name from its high oil content.\n\nThis is an adept catch and provides double nutrition than other fish in their size category. -->
+    <VCEF_ButterFishItem.description>Roher Atlantischer Butterfisch. Er ist an seinem sehr dünnen, hohen Körper zu erkennen und ähnelt einer hochkant gestellten Flunder. Seinen Namen verdankt er seinem hohen Fettgehalt.\n\nDies ist ein geschickter Fang und liefert doppelt so viel Nährwert wie andere Fische derselben Größe.</VCEF_ButterFishItem.description>
+    <!-- EN: freshwater stingray (adept catch) -->
+    <VCEF_FreshwaterStingrayItem.label>Süßwasserstechrochen (geschickter Fang)</VCEF_FreshwaterStingrayItem.label>
+    <!-- EN: Raw freshwater stingray. Freshwater stingrays are one of the only rays inhabiting freshwater rather than saltwater. Though docile animals, they were responsiblein old Earth for more injuries to humans each year than any other Amazonian species.\n\nThis is an adept catch and provides double nutrition than other fish in their size category. -->
+    <VCEF_FreshwaterStingrayItem.description>Roher Süßwasserstechrochen. Süßwasserstechrochen gehören zu den wenigen Rochen, die im Süßwasser statt im Salzwasser leben. Obwohl sie friedlich sind, verletzten sie auf der alten Erde jedes Jahr mehr Menschen als jede andere Art des Amazonas.\n\nDies ist ein geschickter Fang und liefert doppelt so viel Nährwert wie andere Fische derselben Größe.</VCEF_FreshwaterStingrayItem.description>
+    <!-- EN: flying fish (adept catch) -->
+    <VCEF_FlyingFishItem.label>Fliegender Fisch (geschickter Fang)</VCEF_FlyingFishItem.label>
+    <!-- EN: Raw flying fish. While they cannot fly in the same way a bird does, flying fish can make powerful, self-propelled leaps out of the water where their long wing-like fins enable gliding for considerable distances above the water's surface.\n\nThis is an adept catch and provides double nutrition than other fish in their size category. -->
+    <VCEF_FlyingFishItem.description>Roher Fliegender Fisch. Fliegende Fische können zwar nicht wie Vögel fliegen, aber aus eigener Kraft weit aus dem Wasser springen. Mit ihren langen, flügelartigen Flossen gleiten sie dann beträchtliche Strecken über die Wasseroberfläche.\n\nDies ist ein geschickter Fang und liefert doppelt so viel Nährwert wie andere Fische derselben Größe.</VCEF_FlyingFishItem.description>
+    <!-- EN: arapaima (adept catch) -->
+    <VCEF_ArapaimaItem.label>Arapaima (geschickter Fang)</VCEF_ArapaimaItem.label>
+    <!-- EN: Raw arapaima. On old Earth, it was among the world's largest freshwater fish, reaching as much as 3 m in length. It was an important food fish.\n\nThis is an adept catch and provides double nutrition than other fish in their size category. -->
+    <VCEF_ArapaimaItem.description>Roher Arapaima. Auf der alten Erde gehörte er mit bis zu 3 m Länge zu den größten Süßwasserfischen der Welt. Er war ein wichtiger Speisefisch.\n\nDies ist ein geschickter Fang und liefert doppelt so viel Nährwert wie andere Fische derselben Größe.</VCEF_ArapaimaItem.description>
+    <!-- EN: shortfin mako shark (adept catch) -->
+    <VCEF_ShortfinMakoSharkItem.label>Kurzflossen-Mako (geschickter Fang)</VCEF_ShortfinMakoSharkItem.label>
+    <!-- EN: Raw shortfin mako shark. A large, predatory shark that lives in the open ocean and is often considered the fastest shark. It is known for its incredible leaping ability and can be observed jumping to extreme heights (out of the water) when hunting.\n\nThis is an adept catch and provides double nutrition than other fish in their size category. -->
+    <VCEF_ShortfinMakoSharkItem.description>Roher Kurzflossen-Mako. Ein großer Raubhai, der im offenen Ozean lebt und oft als schnellster Hai gilt. Er ist für seine unglaubliche Sprungkraft bekannt und schnellt bei der Jagd extrem hoch aus dem Wasser.\n\nDies ist ein geschickter Fang und liefert doppelt so viel Nährwert wie andere Fische derselben Größe.</VCEF_ShortfinMakoSharkItem.description>
+    <!-- EN: small fishing trap -->
+    <VME_SmallFishingTrap.label>kleine Fischfalle</VME_SmallFishingTrap.label>
+    <!-- EN: A primitive, though quite ingenious barricade made of wooden stick and netting meant to entrap incoming fish and leave them with no way out. Fish traps are eventually destroyed by the currents and struggling fish, and will need replacing.\n\nThis is a small trap that will only catch small sized fish. -->
+    <VME_SmallFishingTrap.description>Eine primitive, aber recht raffinierte Sperre aus Holzstöcken und Netzen, die hineinschwimmende Fische einschließt und ihnen keinen Ausweg lässt. Strömung und zappelnde Fische zerstören Fischfallen mit der Zeit, sodass sie ersetzt werden müssen.\n\nDies ist eine kleine Falle, die nur kleine Fische fängt.</VME_SmallFishingTrap.description>
+    <!-- EN: medium fishing trap -->
+    <VME_MediumFishingTrap.label>mittelgroße Fischfalle</VME_MediumFishingTrap.label>
+    <!-- EN: A primitive, though quite ingenious barricade made of wooden stick and netting meant to entrap incoming fish and leave them with no way out. Fish traps are eventually destroyed by the currents and struggling fish, and will need replacing.\n\nThis is a medium trap that will only catch medium sized fish. -->
+    <VME_MediumFishingTrap.description>Eine primitive, aber recht raffinierte Sperre aus Holzstöcken und Netzen, die hineinschwimmende Fische einschließt und ihnen keinen Ausweg lässt. Strömung und zappelnde Fische zerstören Fischfallen mit der Zeit, sodass sie ersetzt werden müssen.\n\nDies ist eine mittelgroße Falle, die nur mittelgroße Fische fängt.</VME_MediumFishingTrap.description>
+    <!-- EN: large fishing trap -->
+    <VME_LargeFishingTrap.label>große Fischfalle</VME_LargeFishingTrap.label>
+    <!-- EN: A primitive, though quite ingenious barricade made of wooden stick and netting meant to entrap incoming fish and leave them with no way out. Fish traps are eventually destroyed by the currents and struggling fish, and will need replacing.\n\nThis is a large trap that will only catch large sized fish. -->
+    <VME_LargeFishingTrap.description>Eine primitive, aber recht raffinierte Sperre aus Holzstöcken und Netzen, die hineinschwimmende Fische einschließt und ihnen keinen Ausweg lässt. Strömung und zappelnde Fische zerstören Fischfallen mit der Zeit, sodass sie ersetzt werden müssen.\n\nDies ist eine große Falle, die nur große Fische fängt.</VME_LargeFishingTrap.description>
+</LanguageData>

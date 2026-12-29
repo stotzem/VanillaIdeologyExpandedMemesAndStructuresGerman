@@ -6,6 +6,9 @@
         <li IfModActive="Sarg.AlphaMemes">Mods/AlphaMemes</li>
         <li IfModActive="VanillaExpanded.VCookE, VanillaExpanded.VCookE_copy">Mods/VanillaCookingExpanded</li>
         <li IfModActive="VanillaExpanded.VCEF, VanillaExpanded.VCEF_copy">Mods/VanillaFishingExpanded</li>
+        <li IfModActiveAll="VanillaExpanded.VCEF,Ludeon.RimWorld.Odyssey">Mods/VanillaFishingExpandedOdyssey</li>
+        <li IfModActiveAll="VanillaExpanded.VCEF_copy,Ludeon.RimWorld.Odyssey">Mods/VanillaFishingExpandedOdyssey</li>
+        <li IfModActive="VanillaExpanded.VCEF, VanillaExpanded.VCEF_copy" IfModNotActive="Ludeon.RimWorld.Odyssey">Mods/VanillaFishingExpandedNoOdyssey</li>
         <li IfModActive="VanillaExpanded.VBooksE, VanillaExpanded.VBooksE_copy">Mods/VanillaBooksExpanded</li>
     </v1.7>
 </loadFolders>
